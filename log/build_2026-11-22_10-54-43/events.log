@@ -1,0 +1,221 @@
+[0.000000] (-) TimerEvent: {}
+[0.000311] (-) JobUnselected: {'identifier': 'behaviortree_ros2'}
+[0.000679] (-) JobUnselected: {'identifier': 'btcpp_ros2_interfaces'}
+[0.000739] (-) JobUnselected: {'identifier': 'btcpp_ros2_samples'}
+[0.000777] (-) JobUnselected: {'identifier': 'gazebo_bbox_plugin'}
+[0.000814] (-) JobUnselected: {'identifier': 'kb_interface'}
+[0.000849] (-) JobUnselected: {'identifier': 'navi_interfaces'}
+[0.000887] (-) JobUnselected: {'identifier': 'navigation_pkg'}
+[0.001210] (-) JobUnselected: {'identifier': 'robot_swiss_knife_msgs'}
+[0.001255] (world_perception) JobQueued: {'identifier': 'world_perception', 'dependencies': OrderedDict()}
+[0.001427] (world_perception) JobStarted: {'identifier': 'world_perception'}
+[0.019758] (world_perception) JobProgress: {'identifier': 'world_perception', 'progress': 'cmake'}
+[0.022005] (world_perception) JobProgress: {'identifier': 'world_perception', 'progress': 'build'}
+[0.023016] (world_perception) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lucita/ssy236_ws/build/world_perception', '--', '-j32', '-l32'], 'cwd': '/home/lucita/ssy236_ws/build/world_perception', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('USER', 'lucita'), ('GIT_ASKPASS', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/lib:/home/lucita/ssy236_ws/install/navi_interfaces/lib:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin/lib:/home/lucita/ssy236_ws/install/behaviortree_ros2/lib:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/lucita'), ('OLDPWD', '/home/lucita/ssy236_ws'), ('TERM_PROGRAM_VERSION', '1.147.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-2487d28c-5e32-4a2b-9ded-1eb7f4c639ea.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucita/ssy236_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucita'), ('NAME', 'LAPTOP-L0FM8CDI'), ('WSL_INTEROP', '/run/WSL/475_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Tailscale/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/Go/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/lucita/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/lucita/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/lucita/AppData/Roaming/npm:/mnt/c/Users/lucita/go/bin:/snap/bin:/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/lucita/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-2ec20002830f229f.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/lucita/.vscode-server/data/User/workspaceStorage/d6f1891992cba241524ab5e67938df93/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-82b1ad41fe.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lucita/ssy236_ws/install/kb_interface:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lucita/ssy236_ws/build/world_perception'), ('COPILOT_DEBUG_NONCE', '7ff223ff45964093db1575de4888a811'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucita/ssy236_ws/install/kb_interface/lib/python3.10/site-packages:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/navi_interfaces/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.099726] (-) TimerEvent: {}
+[0.200714] (-) TimerEvent: {}
+[0.222667] (world_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target direct_perception_node\x1b[0m\n'}
+[0.235448] (world_perception) StdoutLine: {'line': b'[  2%] Built target world_perception__cpp\n'}
+[0.236290] (world_perception) StdoutLine: {'line': b'[  4%] Built target world_perception__rs\n'}
+[0.252294] (world_perception) StdoutLine: {'line': b'[ 13%] Built target world_perception__rosidl_generator_c\n'}
+[0.254199] (world_perception) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_symlink_world_perception\n'}
+[0.283516] (world_perception) StdoutLine: {'line': b'[ 21%] Built target world_perception__rosidl_typesupport_introspection_cpp\n'}
+[0.284408] (world_perception) StdoutLine: {'line': b'[ 30%] Built target world_perception__rosidl_typesupport_cpp\n'}
+[0.287821] (world_perception) StdoutLine: {'line': b'[ 39%] Built target world_perception__rosidl_typesupport_fastrtps_cpp\n'}
+[0.298309] (world_perception) StdoutLine: {'line': b'[ 65%] Built target world_perception__rosidl_typesupport_c\n'}
+[0.298654] (world_perception) StdoutLine: {'line': b'[ 65%] Built target world_perception__rosidl_typesupport_fastrtps_c\n'}
+[0.298718] (world_perception) StdoutLine: {'line': b'[ 65%] Built target world_perception__rosidl_typesupport_introspection_c\n'}
+[0.300810] (-) TimerEvent: {}
+[0.301929] (world_perception) StdoutLine: {'line': b'[ 69%] Built target direct_perception_node\n'}
+[0.334284] (world_perception) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o\x1b[0m\n'}
+[0.335470] (world_perception) StdoutLine: {'line': b'[ 71%] Built target world_perception\n'}
+[0.335725] (world_perception) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/perception_node.dir/src/perception_node.cpp.o\x1b[0m\n'}
+[0.383635] (world_perception) StdoutLine: {'line': b'[ 76%] Built target world_perception__py\n'}
+[0.401160] (-) TimerEvent: {}
+[0.433745] (world_perception) StdoutLine: {'line': b'[ 82%] Built target world_perception__rosidl_generator_py\n'}
+[0.478582] (world_perception) StdoutLine: {'line': b'[ 91%] Built target world_perception__rosidl_typesupport_c__pyext\n'}
+[0.478812] (world_perception) StdoutLine: {'line': b'[ 91%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.479010] (world_perception) StdoutLine: {'line': b'[ 95%] Built target world_perception__rosidl_typesupport_introspection_c__pyext\n'}
+[0.501294] (-) TimerEvent: {}
+[0.553195] (world_perception) StdoutLine: {'line': b'running egg_info\n'}
+[0.554299] (world_perception) StdoutLine: {'line': b'writing world_perception.egg-info/PKG-INFO\n'}
+[0.554929] (world_perception) StdoutLine: {'line': b'writing dependency_links to world_perception.egg-info/dependency_links.txt\n'}
+[0.555394] (world_perception) StdoutLine: {'line': b'writing top-level names to world_perception.egg-info/top_level.txt\n'}
+[0.561710] (world_perception) StdoutLine: {'line': b"reading manifest file 'world_perception.egg-info/SOURCES.txt'\n"}
+[0.562884] (world_perception) StdoutLine: {'line': b"writing manifest file 'world_perception.egg-info/SOURCES.txt'\n"}
+[0.601536] (-) TimerEvent: {}
+[0.617335] (world_perception) StdoutLine: {'line': b'[ 95%] Built target ament_cmake_python_build_world_perception_egg\n'}
+[0.701871] (-) TimerEvent: {}
+[0.802594] (-) TimerEvent: {}
+[0.903239] (-) TimerEvent: {}
+[1.003924] (-) TimerEvent: {}
+[1.104763] (-) TimerEvent: {}
+[1.205450] (-) TimerEvent: {}
+[1.306410] (-) TimerEvent: {}
+[1.407209] (-) TimerEvent: {}
+[1.508011] (-) TimerEvent: {}
+[1.608904] (-) TimerEvent: {}
+[1.709754] (-) TimerEvent: {}
+[1.810508] (-) TimerEvent: {}
+[1.911234] (-) TimerEvent: {}
+[2.012093] (-) TimerEvent: {}
+[2.112915] (-) TimerEvent: {}
+[2.213757] (-) TimerEvent: {}
+[2.314388] (-) TimerEvent: {}
+[2.414986] (-) TimerEvent: {}
+[2.515695] (-) TimerEvent: {}
+[2.616474] (-) TimerEvent: {}
+[2.717150] (-) TimerEvent: {}
+[2.817712] (-) TimerEvent: {}
+[2.918567] (-) TimerEvent: {}
+[3.019241] (-) TimerEvent: {}
+[3.120046] (-) TimerEvent: {}
+[3.221210] (-) TimerEvent: {}
+[3.321929] (-) TimerEvent: {}
+[3.422578] (-) TimerEvent: {}
+[3.523428] (-) TimerEvent: {}
+[3.624111] (-) TimerEvent: {}
+[3.724928] (-) TimerEvent: {}
+[3.826245] (-) TimerEvent: {}
+[3.927536] (-) TimerEvent: {}
+[4.028955] (-) TimerEvent: {}
+[4.130480] (-) TimerEvent: {}
+[4.231224] (-) TimerEvent: {}
+[4.331962] (-) TimerEvent: {}
+[4.432834] (-) TimerEvent: {}
+[4.533680] (-) TimerEvent: {}
+[4.634764] (-) TimerEvent: {}
+[4.735730] (-) TimerEvent: {}
+[4.836893] (-) TimerEvent: {}
+[4.938383] (-) TimerEvent: {}
+[5.039336] (-) TimerEvent: {}
+[5.140559] (-) TimerEvent: {}
+[5.242146] (-) TimerEvent: {}
+[5.343323] (-) TimerEvent: {}
+[5.444774] (-) TimerEvent: {}
+[5.545762] (-) TimerEvent: {}
+[5.646764] (-) TimerEvent: {}
+[5.748167] (-) TimerEvent: {}
+[5.849510] (-) TimerEvent: {}
+[5.950429] (-) TimerEvent: {}
+[6.051797] (-) TimerEvent: {}
+[6.152898] (-) TimerEvent: {}
+[6.253900] (-) TimerEvent: {}
+[6.354860] (-) TimerEvent: {}
+[6.455571] (-) TimerEvent: {}
+[6.556411] (-) TimerEvent: {}
+[6.562563] (world_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid MapGenerationNode::update_object(std::shared_ptr<world_perception::srv::UpdateObject_Request_<std::allocator<void> > >, std::shared_ptr<world_perception::srv::UpdateObject_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.563257] (world_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:43:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kbreak statement not within loop or switch\n'}
+[6.563476] (world_perception) StderrLine: {'line': b'   43 |     \x1b[01;31m\x1b[Kbreak\x1b[m\x1b[K;\n'}
+[6.563544] (world_perception) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[6.656732] (-) TimerEvent: {}
+[6.757383] (-) TimerEvent: {}
+[6.858310] (-) TimerEvent: {}
+[6.959253] (-) TimerEvent: {}
+[7.060113] (-) TimerEvent: {}
+[7.160924] (-) TimerEvent: {}
+[7.261813] (-) TimerEvent: {}
+[7.362554] (-) TimerEvent: {}
+[7.463330] (-) TimerEvent: {}
+[7.564051] (-) TimerEvent: {}
+[7.664963] (-) TimerEvent: {}
+[7.765540] (-) TimerEvent: {}
+[7.866275] (-) TimerEvent: {}
+[7.967160] (-) TimerEvent: {}
+[8.067944] (-) TimerEvent: {}
+[8.168969] (-) TimerEvent: {}
+[8.269589] (-) TimerEvent: {}
+[8.370235] (-) TimerEvent: {}
+[8.471029] (-) TimerEvent: {}
+[8.480029] (world_perception) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/map_generation_node.dir/build.make:76: CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o] Error 1\n'}
+[8.480985] (world_perception) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:642: CMakeFiles/map_generation_node.dir/all] Error 2\n'}
+[8.481297] (world_perception) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[8.571465] (-) TimerEvent: {}
+[8.672362] (-) TimerEvent: {}
+[8.772851] (-) TimerEvent: {}
+[8.873693] (-) TimerEvent: {}
+[8.974557] (-) TimerEvent: {}
+[9.075196] (-) TimerEvent: {}
+[9.175881] (-) TimerEvent: {}
+[9.276574] (-) TimerEvent: {}
+[9.377265] (-) TimerEvent: {}
+[9.478112] (-) TimerEvent: {}
+[9.578761] (-) TimerEvent: {}
+[9.679456] (-) TimerEvent: {}
+[9.780240] (-) TimerEvent: {}
+[9.880970] (-) TimerEvent: {}
+[9.981712] (-) TimerEvent: {}
+[10.082419] (-) TimerEvent: {}
+[10.183443] (-) TimerEvent: {}
+[10.284639] (-) TimerEvent: {}
+[10.385488] (-) TimerEvent: {}
+[10.486269] (-) TimerEvent: {}
+[10.587156] (-) TimerEvent: {}
+[10.688245] (-) TimerEvent: {}
+[10.789108] (-) TimerEvent: {}
+[10.889937] (-) TimerEvent: {}
+[10.990747] (-) TimerEvent: {}
+[11.091624] (-) TimerEvent: {}
+[11.192462] (-) TimerEvent: {}
+[11.293392] (-) TimerEvent: {}
+[11.394195] (-) TimerEvent: {}
+[11.495009] (-) TimerEvent: {}
+[11.595901] (-) TimerEvent: {}
+[11.696721] (-) TimerEvent: {}
+[11.797372] (-) TimerEvent: {}
+[11.898230] (-) TimerEvent: {}
+[11.998895] (-) TimerEvent: {}
+[12.099596] (-) TimerEvent: {}
+[12.200447] (-) TimerEvent: {}
+[12.301342] (-) TimerEvent: {}
+[12.401908] (-) TimerEvent: {}
+[12.502434] (-) TimerEvent: {}
+[12.603173] (-) TimerEvent: {}
+[12.703968] (-) TimerEvent: {}
+[12.804410] (-) TimerEvent: {}
+[12.904929] (-) TimerEvent: {}
+[13.005402] (-) TimerEvent: {}
+[13.105913] (-) TimerEvent: {}
+[13.206359] (-) TimerEvent: {}
+[13.306960] (-) TimerEvent: {}
+[13.407768] (-) TimerEvent: {}
+[13.508431] (-) TimerEvent: {}
+[13.609230] (-) TimerEvent: {}
+[13.709956] (-) TimerEvent: {}
+[13.810389] (-) TimerEvent: {}
+[13.910969] (-) TimerEvent: {}
+[14.011695] (-) TimerEvent: {}
+[14.112396] (-) TimerEvent: {}
+[14.213122] (-) TimerEvent: {}
+[14.313915] (-) TimerEvent: {}
+[14.414465] (-) TimerEvent: {}
+[14.515004] (-) TimerEvent: {}
+[14.615440] (-) TimerEvent: {}
+[14.715923] (-) TimerEvent: {}
+[14.816803] (-) TimerEvent: {}
+[14.917466] (-) TimerEvent: {}
+[15.018218] (-) TimerEvent: {}
+[15.118850] (-) TimerEvent: {}
+[15.219589] (-) TimerEvent: {}
+[15.320341] (-) TimerEvent: {}
+[15.420797] (-) TimerEvent: {}
+[15.521458] (-) TimerEvent: {}
+[15.622330] (-) TimerEvent: {}
+[15.723145] (-) TimerEvent: {}
+[15.823742] (-) TimerEvent: {}
+[15.845253] (world_perception) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable perception_node\x1b[0m\n'}
+[15.923997] (-) TimerEvent: {}
+[16.024735] (-) TimerEvent: {}
+[16.125677] (-) TimerEvent: {}
+[16.226293] (-) TimerEvent: {}
+[16.327072] (-) TimerEvent: {}
+[16.427938] (-) TimerEvent: {}
+[16.528990] (-) TimerEvent: {}
+[16.630014] (-) TimerEvent: {}
+[16.730904] (-) TimerEvent: {}
+[16.831798] (-) TimerEvent: {}
+[16.872005] (world_perception) StdoutLine: {'line': b'[ 97%] Built target perception_node\n'}
+[16.874997] (world_perception) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[16.880094] (world_perception) CommandEnded: {'returncode': 2}
+[16.920989] (world_perception) JobEnded: {'identifier': 'world_perception', 'rc': 2}
+[16.933420] (-) EventReactorShutdown: {}

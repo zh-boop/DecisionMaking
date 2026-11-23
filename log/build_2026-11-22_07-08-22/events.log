@@ -1,0 +1,266 @@
+[0.000000] (-) TimerEvent: {}
+[0.000510] (-) JobUnselected: {'identifier': 'behaviortree_ros2'}
+[0.000569] (-) JobUnselected: {'identifier': 'btcpp_ros2_interfaces'}
+[0.000608] (-) JobUnselected: {'identifier': 'btcpp_ros2_samples'}
+[0.000789] (-) JobUnselected: {'identifier': 'gazebo_bbox_plugin'}
+[0.001024] (-) JobUnselected: {'identifier': 'kb_interface'}
+[0.001078] (-) JobUnselected: {'identifier': 'navi_interfaces'}
+[0.001112] (-) JobUnselected: {'identifier': 'navigation_pkg'}
+[0.001149] (-) JobUnselected: {'identifier': 'robot_swiss_knife_msgs'}
+[0.001185] (world_perception) JobQueued: {'identifier': 'world_perception', 'dependencies': OrderedDict()}
+[0.001225] (world_perception) JobStarted: {'identifier': 'world_perception'}
+[0.008962] (world_perception) JobProgress: {'identifier': 'world_perception', 'progress': 'cmake'}
+[0.009673] (world_perception) JobProgress: {'identifier': 'world_perception', 'progress': 'build'}
+[0.010431] (world_perception) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lucita/ssy236_ws/build/world_perception', '--', '-j32', '-l32'], 'cwd': '/home/lucita/ssy236_ws/build/world_perception', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('USER', 'lucita'), ('GIT_ASKPASS', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/lib:/home/lucita/ssy236_ws/install/navi_interfaces/lib:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin/lib:/home/lucita/ssy236_ws/install/behaviortree_ros2/lib:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/lucita'), ('OLDPWD', '/home/lucita/ssy236_ws/src/world_perception'), ('TERM_PROGRAM_VERSION', '1.147.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0ddd1577-8a5f-4611-9fa4-d57b93967b42.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucita/ssy236_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucita'), ('NAME', 'LAPTOP-L0FM8CDI'), ('WSL_INTEROP', '/run/WSL/475_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Tailscale/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/Go/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/lucita/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/lucita/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/lucita/AppData/Roaming/npm:/mnt/c/Users/lucita/go/bin:/snap/bin:/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/lucita/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-2ec20002830f229f.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/lucita/.vscode-server/data/User/workspaceStorage/d6f1891992cba241524ab5e67938df93/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-82b1ad41fe.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lucita/ssy236_ws/install/kb_interface:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lucita/ssy236_ws/build/world_perception'), ('COPILOT_DEBUG_NONCE', '7ff223ff45964093db1575de4888a811'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucita/ssy236_ws/install/kb_interface/lib/python3.10/site-packages:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/navi_interfaces/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.060222] (world_perception) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target direct_perception_node\x1b[0m\n'}
+[0.068896] (world_perception) StdoutLine: {'line': b'[  2%] Built target world_perception__rs\n'}
+[0.069463] (world_perception) StdoutLine: {'line': b'[  4%] Built target world_perception__cpp\n'}
+[0.070706] (world_perception) StdoutLine: {'line': b'[ 13%] Built target world_perception__rosidl_generator_c\n'}
+[0.076476] (world_perception) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_symlink_world_perception\n'}
+[0.078847] (world_perception) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o\x1b[0m\n'}
+[0.091701] (world_perception) StdoutLine: {'line': b'[ 23%] Built target world_perception__rosidl_typesupport_fastrtps_cpp\n'}
+[0.092021] (world_perception) StdoutLine: {'line': b'[ 32%] Built target world_perception__rosidl_typesupport_introspection_cpp\n'}
+[0.092615] (world_perception) StdoutLine: {'line': b'[ 41%] Built target world_perception__rosidl_typesupport_cpp\n'}
+[0.096074] (world_perception) StdoutLine: {'line': b'[ 50%] Built target world_perception__rosidl_typesupport_introspection_c\n'}
+[0.096399] (world_perception) StdoutLine: {'line': b'[ 58%] Built target world_perception__rosidl_typesupport_c\n'}
+[0.096996] (world_perception) StdoutLine: {'line': b'[ 67%] Built target world_perception__rosidl_typesupport_fastrtps_c\n'}
+[0.099809] (-) TimerEvent: {}
+[0.115841] (world_perception) StdoutLine: {'line': b'[ 69%] Built target world_perception\n'}
+[0.116035] (world_perception) StdoutLine: {'line': b'[ 71%] Built target map_generation_node\n'}
+[0.116219] (world_perception) StdoutLine: {'line': b'[ 76%] Built target perception_node\n'}
+[0.137561] (world_perception) StdoutLine: {'line': b'[ 78%] Built target world_perception__py\n'}
+[0.159630] (world_perception) StdoutLine: {'line': b'[ 84%] Built target world_perception__rosidl_generator_py\n'}
+[0.180759] (world_perception) StdoutLine: {'line': b'[ 93%] Built target world_perception__rosidl_typesupport_introspection_c__pyext\n'}
+[0.180960] (world_perception) StdoutLine: {'line': b'[ 93%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.181491] (world_perception) StdoutLine: {'line': b'[ 97%] Built target world_perception__rosidl_typesupport_c__pyext\n'}
+[0.200490] (-) TimerEvent: {}
+[0.246851] (world_perception) StdoutLine: {'line': b'running egg_info\n'}
+[0.247375] (world_perception) StdoutLine: {'line': b'writing world_perception.egg-info/PKG-INFO\n'}
+[0.247758] (world_perception) StdoutLine: {'line': b'writing dependency_links to world_perception.egg-info/dependency_links.txt\n'}
+[0.247932] (world_perception) StdoutLine: {'line': b'writing top-level names to world_perception.egg-info/top_level.txt\n'}
+[0.249047] (world_perception) StdoutLine: {'line': b"reading manifest file 'world_perception.egg-info/SOURCES.txt'\n"}
+[0.249559] (world_perception) StdoutLine: {'line': b"writing manifest file 'world_perception.egg-info/SOURCES.txt'\n"}
+[0.270339] (world_perception) StdoutLine: {'line': b'[ 97%] Built target ament_cmake_python_build_world_perception_egg\n'}
+[0.300741] (-) TimerEvent: {}
+[0.402837] (-) TimerEvent: {}
+[0.507191] (-) TimerEvent: {}
+[0.611056] (-) TimerEvent: {}
+[0.711666] (-) TimerEvent: {}
+[0.814538] (-) TimerEvent: {}
+[0.918780] (-) TimerEvent: {}
+[1.022825] (-) TimerEvent: {}
+[1.126835] (-) TimerEvent: {}
+[1.228704] (-) TimerEvent: {}
+[1.329199] (-) TimerEvent: {}
+[1.429635] (-) TimerEvent: {}
+[1.533484] (-) TimerEvent: {}
+[1.637761] (-) TimerEvent: {}
+[1.738260] (-) TimerEvent: {}
+[1.824066] (world_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DirectPerceptionNode::model_state_cb(const ModelStates&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.824429] (world_perception) StderrLine: {'line': b'\x1b[01m\x1b[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:33:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.824547] (world_perception) StderrLine: {'line': b'   33 |     for (int i = 0; \x1b[01;35m\x1b[Ki < model_count\x1b[m\x1b[K; i++)\n'}
+[1.824615] (world_perception) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.838435] (-) TimerEvent: {}
+[1.938929] (-) TimerEvent: {}
+[2.039440] (-) TimerEvent: {}
+[2.142686] (-) TimerEvent: {}
+[2.245190] (-) TimerEvent: {}
+[2.348504] (-) TimerEvent: {}
+[2.451666] (-) TimerEvent: {}
+[2.554828] (-) TimerEvent: {}
+[2.658136] (-) TimerEvent: {}
+[2.762224] (-) TimerEvent: {}
+[2.866232] (-) TimerEvent: {}
+[2.970388] (-) TimerEvent: {}
+[3.074587] (-) TimerEvent: {}
+[3.175945] (-) TimerEvent: {}
+[3.280203] (-) TimerEvent: {}
+[3.384570] (-) TimerEvent: {}
+[3.485167] (-) TimerEvent: {}
+[3.589227] (-) TimerEvent: {}
+[3.693522] (-) TimerEvent: {}
+[3.797766] (-) TimerEvent: {}
+[3.901826] (-) TimerEvent: {}
+[4.006114] (-) TimerEvent: {}
+[4.110464] (-) TimerEvent: {}
+[4.214728] (-) TimerEvent: {}
+[4.318941] (-) TimerEvent: {}
+[4.423282] (-) TimerEvent: {}
+[4.527588] (-) TimerEvent: {}
+[4.631036] (-) TimerEvent: {}
+[4.735313] (-) TimerEvent: {}
+[4.839359] (-) TimerEvent: {}
+[4.943613] (-) TimerEvent: {}
+[5.047931] (-) TimerEvent: {}
+[5.152005] (-) TimerEvent: {}
+[5.255345] (-) TimerEvent: {}
+[5.355805] (-) TimerEvent: {}
+[5.456832] (-) TimerEvent: {}
+[5.557318] (-) TimerEvent: {}
+[5.657718] (-) TimerEvent: {}
+[5.760849] (-) TimerEvent: {}
+[5.865016] (-) TimerEvent: {}
+[5.910520] (world_perception) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable direct_perception_node\x1b[0m\n'}
+[5.967186] (-) TimerEvent: {}
+[6.067604] (-) TimerEvent: {}
+[6.168586] (-) TimerEvent: {}
+[6.243403] (world_perception) StdoutLine: {'line': b'[100%] Built target direct_perception_node\n'}
+[6.253125] (world_perception) CommandEnded: {'returncode': 0}
+[6.254024] (world_perception) JobProgress: {'identifier': 'world_perception', 'progress': 'install'}
+[6.261350] (world_perception) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lucita/ssy236_ws/build/world_perception'], 'cwd': '/home/lucita/ssy236_ws/build/world_perception', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('USER', 'lucita'), ('GIT_ASKPASS', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/lib:/home/lucita/ssy236_ws/install/navi_interfaces/lib:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin/lib:/home/lucita/ssy236_ws/install/behaviortree_ros2/lib:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/lucita'), ('OLDPWD', '/home/lucita/ssy236_ws/src/world_perception'), ('TERM_PROGRAM_VERSION', '1.147.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0ddd1577-8a5f-4611-9fa4-d57b93967b42.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('_colcon_cd_root', '/opt/ros/humble/'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lucita/ssy236_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lucita'), ('NAME', 'LAPTOP-L0FM8CDI'), ('WSL_INTEROP', '/run/WSL/475_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share/pal_gazebo_worlds/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Tailscale/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/Go/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/lucita/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/lucita/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/lucita/AppData/Roaming/npm:/mnt/c/Users/lucita/go/bin:/snap/bin:/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/lucita/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/lucita/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/copilot-shim'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/lucita/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-2ec20002830f229f.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/lucita/.vscode-server/data/User/workspaceStorage/d6f1891992cba241524ab5e67938df93/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-82b1ad41fe.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/lucita/ssy236_ws/install/kb_interface:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/lucita/ssy236_ws/build/world_perception'), ('COPILOT_DEBUG_NONCE', '7ff223ff45964093db1575de4888a811'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/lucita/ssy236_ws/install/kb_interface/lib/python3.10/site-packages:/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/navi_interfaces/local/lib/python3.10/dist-packages:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/lucita/ssy236_ws/install/robot_swiss_knife_msgs:/home/lucita/ssy236_ws/install/navigation_pkg:/home/lucita/ssy236_ws/install/navi_interfaces:/home/lucita/ssy236_ws/install/gazebo_bbox_plugin:/home/lucita/ssy236_ws/install/btcpp_ros2_samples:/home/lucita/ssy236_ws/install/behaviortree_ros2:/home/lucita/ssy236_ws/install/btcpp_ros2_interfaces:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[6.267448] (world_perception) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.268034] (world_perception) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.268671] (-) TimerEvent: {}
+[6.269308] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/rosidl_interfaces/world_perception\n'}
+[6.278825] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__functions.h\n'}
+[6.286244] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__struct.h\n'}
+[6.294478] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__type_support.h\n'}
+[6.301904] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/object.h\n'}
+[6.309252] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.317788] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__functions.h\n'}
+[6.325491] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__struct.h\n'}
+[6.332793] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__type_support.h\n'}
+[6.340459] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/update_object.h\n'}
+[6.348653] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/library_path.sh\n'}
+[6.356350] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/library_path.dsv\n'}
+[6.363496] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_fastrtps_c.h\n'}
+[6.368912] (-) TimerEvent: {}
+[6.370818] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.378066] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_fastrtps_c.h\n'}
+[6.386834] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_introspection_c.h\n'}
+[6.394463] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.402599] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_introspection_c.h\n'}
+[6.410334] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__builder.hpp\n'}
+[6.417518] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__struct.hpp\n'}
+[6.424536] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__traits.hpp\n'}
+[6.432015] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__type_support.hpp\n'}
+[6.439428] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/object.hpp\n'}
+[6.446745] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.453896] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__builder.hpp\n'}
+[6.460698] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__struct.hpp\n'}
+[6.468303] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__traits.hpp\n'}
+[6.469025] (-) TimerEvent: {}
+[6.476769] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__type_support.hpp\n'}
+[6.485691] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/update_object.hpp\n'}
+[6.495005] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.503079] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.512283] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.520536] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.529390] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.538224] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/pythonpath.sh\n'}
+[6.546230] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/pythonpath.dsv\n'}
+[6.556434] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[6.564591] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[6.569299] (-) TimerEvent: {}
+[6.572727] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[6.580738] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[6.590608] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/__init__.py\n'}
+[6.598385] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_c.c\n'}
+[6.606284] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.614871] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.622718] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/libworld_perception__rosidl_generator_py.so\n'}
+[6.631119] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/__init__.py\n'}
+[6.639221] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object.py\n'}
+[6.646951] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object_s.c\n'}
+[6.655271] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/__init__.py\n'}
+[6.663122] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object.py\n'}
+[6.669656] (-) TimerEvent: {}
+[6.671349] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object_s.c\n'}
+[6.680210] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.689502] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.698772] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.708309] (world_perception) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.708596] (world_perception) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.708763] (world_perception) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.709741] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/Cargo.toml\n'}
+[6.720600] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/build.rs\n'}
+[6.729071] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/lib.rs\n'}
+[6.737479] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/msg.rs\n'}
+[6.746835] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/msg/rmw.rs\n'}
+[6.755668] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/srv.rs\n'}
+[6.763356] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/srv/rmw.rs\n'}
+[6.769735] (-) TimerEvent: {}
+[6.770948] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/msg/Object.idl\n'}
+[6.778309] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject.idl\n'}
+[6.787055] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/msg/Object.msg\n'}
+[6.794571] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject.srv\n'}
+[6.801206] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject_Request.msg\n'}
+[6.808655] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject_Response.msg\n'}
+[6.816388] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/direct_perception_node\n'}
+[6.823114] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/map_generation_node\n'}
+[6.829509] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/perception_node\n'}
+[6.836485] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/direct_perception.launch.py\n'}
+[6.842864] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/pal_gazebo.launch.py\n'}
+[6.849365] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/perception.launch.py\n'}
+[6.856629] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/tiago_gazebo.launch.py\n'}
+[6.863963] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/worlds/custom_world.world\n'}
+[6.869995] (-) TimerEvent: {}
+[6.870508] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/package_run_dependencies/world_perception\n'}
+[6.877099] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/parent_prefix_path/world_perception\n'}
+[6.883770] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/ament_prefix_path.sh\n'}
+[6.892012] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/ament_prefix_path.dsv\n'}
+[6.898898] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/path.sh\n'}
+[6.905978] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/path.dsv\n'}
+[6.912980] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.bash\n'}
+[6.920177] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.sh\n'}
+[6.927446] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.zsh\n'}
+[6.934821] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.dsv\n'}
+[6.942407] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/package.dsv\n'}
+[6.950860] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/packages/world_perception\n'}
+[6.958704] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake-extras.cmake\n'}
+[6.966869] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.970115] (-) TimerEvent: {}
+[6.975057] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.983742] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.993747] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.001857] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.010202] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.017951] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[7.025847] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perceptionConfig.cmake\n'}
+[7.033366] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perceptionConfig-version.cmake\n'}
+[7.041546] (world_perception) StdoutLine: {'line': b'-- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/package.xml\n'}
+[7.048907] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_c.so\n'}
+[7.049519] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_c.so" to ""\n'}
+[7.049597] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_c.so\n'}
+[7.049921] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[7.050070] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_c.so\n'}
+[7.050518] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_c.so" to ""\n'}
+[7.050801] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_c.so\n'}
+[7.051077] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_c.so" to ""\n'}
+[7.051254] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_cpp.so\n'}
+[7.051579] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[7.051712] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_cpp.so\n'}
+[7.052191] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[7.052394] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_cpp.so\n'}
+[7.052731] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_cpp.so" to ""\n'}
+[7.070939] (-) TimerEvent: {}
+[7.087529] (world_perception) StdoutLine: {'line': b"Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception'...\n"}
+[7.087876] (world_perception) StdoutLine: {'line': b"Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/__init__.py'...\n"}
+[7.087928] (world_perception) StdoutLine: {'line': b"Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg'...\n"}
+[7.087968] (world_perception) StdoutLine: {'line': b"Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/__init__.py'...\n"}
+[7.088013] (world_perception) StdoutLine: {'line': b"Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object.py'...\n"}
+[7.088052] (world_perception) StdoutLine: {'line': b"Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv'...\n"}
+[7.088087] (world_perception) StdoutLine: {'line': b"Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/__init__.py'...\n"}
+[7.088123] (world_perception) StdoutLine: {'line': b"Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object.py'...\n"}
+[7.091432] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_py.so\n'}
+[7.091919] (world_perception) StdoutLine: {'line': b'-- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_py.so" to ""\n'}
+[7.092107] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cExport.cmake\n'}
+[7.092251] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.092433] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.092732] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.092926] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.093168] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.093373] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cExport.cmake\n'}
+[7.093590] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.093935] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cppExport.cmake\n'}
+[7.094195] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.094340] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.094585] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.094798] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.094991] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cppExport.cmake\n'}
+[7.095302] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.095583] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_pyExport.cmake\n'}
+[7.095875] (world_perception) StdoutLine: {'line': b'-- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.097701] (world_perception) CommandEnded: {'returncode': 0}
+[7.115248] (world_perception) JobEnded: {'identifier': 'world_perception', 'rc': 0}
+[7.116488] (-) EventReactorShutdown: {}

@@ -1,0 +1,181 @@
+[0.013s] Invoking command in '/home/lucita/ssy236_ws/build/world_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32
+[0.059s] [35m[1mConsolidate compiler generated dependencies of target direct_perception_node[0m
+[0.068s] [  2%] Built target world_perception__rs
+[0.068s] [  4%] Built target world_perception__cpp
+[0.070s] [ 13%] Built target world_perception__rosidl_generator_c
+[0.075s] [ 13%] Built target ament_cmake_python_symlink_world_perception
+[0.078s] [ 15%] [32mBuilding CXX object CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o[0m
+[0.091s] [ 23%] Built target world_perception__rosidl_typesupport_fastrtps_cpp
+[0.091s] [ 32%] Built target world_perception__rosidl_typesupport_introspection_cpp
+[0.091s] [ 41%] Built target world_perception__rosidl_typesupport_cpp
+[0.095s] [ 50%] Built target world_perception__rosidl_typesupport_introspection_c
+[0.095s] [ 58%] Built target world_perception__rosidl_typesupport_c
+[0.096s] [ 67%] Built target world_perception__rosidl_typesupport_fastrtps_c
+[0.115s] [ 69%] Built target world_perception
+[0.115s] [ 71%] Built target map_generation_node
+[0.115s] [ 76%] Built target perception_node
+[0.137s] [ 78%] Built target world_perception__py
+[0.159s] [ 84%] Built target world_perception__rosidl_generator_py
+[0.180s] [ 93%] Built target world_perception__rosidl_typesupport_introspection_c__pyext
+[0.180s] [ 93%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext
+[0.180s] [ 97%] Built target world_perception__rosidl_typesupport_c__pyext
+[0.246s] running egg_info
+[0.246s] writing world_perception.egg-info/PKG-INFO
+[0.247s] writing dependency_links to world_perception.egg-info/dependency_links.txt
+[0.247s] writing top-level names to world_perception.egg-info/top_level.txt
+[0.248s] reading manifest file 'world_perception.egg-info/SOURCES.txt'
+[0.248s] writing manifest file 'world_perception.egg-info/SOURCES.txt'
+[0.269s] [ 97%] Built target ament_cmake_python_build_world_perception_egg
+[1.823s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In member function ‘[01m[Kvoid DirectPerceptionNode::model_state_cb(const ModelStates&)[m[K’:
+[1.823s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:33:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[1.823s]    33 |     for (int i = 0; [01;35m[Ki < model_count[m[K; i++)
+[1.823s]       |                     [01;35m[K~~^~~~~~~~~~~~~[m[K
+[5.910s] [100%] [32m[1mLinking CXX executable direct_perception_node[0m
+[6.242s] [100%] Built target direct_perception_node
+[6.252s] Invoked command in '/home/lucita/ssy236_ws/build/world_perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32
+[6.261s] Invoking command in '/home/lucita/ssy236_ws/build/world_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --install /home/lucita/ssy236_ws/build/world_perception
+[6.266s] -- Install configuration: ""
+[6.267s] -- Execute custom install script
+[6.268s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/rosidl_interfaces/world_perception
+[6.278s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__functions.h
+[6.285s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__struct.h
+[6.293s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__type_support.h
+[6.301s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/object.h
+[6.308s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_generator_c__visibility_control.h
+[6.317s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__functions.h
+[6.324s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__struct.h
+[6.332s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__type_support.h
+[6.339s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/update_object.h
+[6.348s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/library_path.sh
+[6.355s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/library_path.dsv
+[6.363s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_fastrtps_c.h
+[6.370s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.377s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_fastrtps_c.h
+[6.386s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_introspection_c.h
+[6.393s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.401s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_introspection_c.h
+[6.409s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__builder.hpp
+[6.416s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__struct.hpp
+[6.423s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__traits.hpp
+[6.431s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__type_support.hpp
+[6.438s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/object.hpp
+[6.446s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.453s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__builder.hpp
+[6.460s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__struct.hpp
+[6.467s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__traits.hpp
+[6.476s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__type_support.hpp
+[6.485s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/update_object.hpp
+[6.494s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_fastrtps_cpp.hpp
+[6.502s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.511s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_fastrtps_cpp.hpp
+[6.519s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/msg/detail/object__rosidl_typesupport_introspection_cpp.hpp
+[6.528s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/include/world_perception/world_perception/srv/detail/update_object__rosidl_typesupport_introspection_cpp.hpp
+[6.537s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/pythonpath.sh
+[6.545s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/pythonpath.dsv
+[6.555s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/PKG-INFO
+[6.563s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/SOURCES.txt
+[6.572s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/dependency_links.txt
+[6.580s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception-1.0.0-py3.10.egg-info/top_level.txt
+[6.590s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/__init__.py
+[6.597s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_c.c
+[6.605s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.614s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/_world_perception_s.ep.rosidl_typesupport_introspection_c.c
+[6.622s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/libworld_perception__rosidl_generator_py.so
+[6.630s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/__init__.py
+[6.638s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object.py
+[6.646s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object_s.c
+[6.654s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/__init__.py
+[6.662s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object.py
+[6.670s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object_s.c
+[6.679s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.689s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.698s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.707s] -- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.707s] -- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.708s] -- Up-to-date symlink: /home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/world_perception_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.709s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/Cargo.toml
+[6.719s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/build.rs
+[6.728s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/lib.rs
+[6.736s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/msg.rs
+[6.746s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/msg/rmw.rs
+[6.755s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/srv.rs
+[6.762s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/rust/src/srv/rmw.rs
+[6.770s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/msg/Object.idl
+[6.777s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject.idl
+[6.786s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/msg/Object.msg
+[6.794s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject.srv
+[6.800s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject_Request.msg
+[6.808s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/srv/UpdateObject_Response.msg
+[6.815s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/direct_perception_node
+[6.822s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/map_generation_node
+[6.828s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/lib/world_perception/perception_node
+[6.835s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/direct_perception.launch.py
+[6.842s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/pal_gazebo.launch.py
+[6.848s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/perception.launch.py
+[6.856s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/launch/tiago_gazebo.launch.py
+[6.863s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/worlds/custom_world.world
+[6.869s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/package_run_dependencies/world_perception
+[6.876s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/parent_prefix_path/world_perception
+[6.883s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/ament_prefix_path.sh
+[6.891s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/ament_prefix_path.dsv
+[6.898s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/path.sh
+[6.905s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/environment/path.dsv
+[6.912s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.bash
+[6.919s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.sh
+[6.926s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.zsh
+[6.934s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/local_setup.dsv
+[6.941s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/package.dsv
+[6.950s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/ament_index/resource_index/packages/world_perception
+[6.958s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake-extras.cmake
+[6.966s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.974s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.983s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_libraries-extras.cmake
+[6.993s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/ament_cmake_export_targets-extras.cmake
+[7.001s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[7.009s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[7.017s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[7.025s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perceptionConfig.cmake
+[7.032s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perceptionConfig-version.cmake
+[7.041s] -- Symlinking: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/package.xml
+[7.048s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_c.so
+[7.048s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_c.so" to ""
+[7.048s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_c.so
+[7.049s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_c.so" to ""
+[7.049s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_c.so
+[7.049s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_c.so" to ""
+[7.050s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_c.so
+[7.050s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_c.so" to ""
+[7.050s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_cpp.so
+[7.050s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_fastrtps_cpp.so" to ""
+[7.050s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_cpp.so
+[7.051s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_introspection_cpp.so" to ""
+[7.051s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_cpp.so
+[7.052s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_typesupport_cpp.so" to ""
+[7.087s] Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception'...
+[7.087s] Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/__init__.py'...
+[7.087s] Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg'...
+[7.087s] Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/__init__.py'...
+[7.087s] Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/msg/_object.py'...
+[7.087s] Listing '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv'...
+[7.087s] Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/__init__.py'...
+[7.087s] Compiling '/home/lucita/ssy236_ws/install/world_perception/local/lib/python3.10/dist-packages/world_perception/srv/_update_object.py'...
+[7.090s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_py.so
+[7.091s] -- Set runtime path of "/home/lucita/ssy236_ws/install/world_perception/lib/libworld_perception__rosidl_generator_py.so" to ""
+[7.091s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cExport.cmake
+[7.091s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cExport-noconfig.cmake
+[7.091s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cExport.cmake
+[7.092s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[7.092s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cExport.cmake
+[7.092s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[7.092s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cExport.cmake
+[7.093s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cExport-noconfig.cmake
+[7.093s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_cppExport.cmake
+[7.093s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cppExport.cmake
+[7.093s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[7.093s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cppExport.cmake
+[7.094s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[7.094s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cppExport.cmake
+[7.094s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/world_perception__rosidl_typesupport_cppExport-noconfig.cmake
+[7.095s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_pyExport.cmake
+[7.095s] -- Installing: /home/lucita/ssy236_ws/install/world_perception/share/world_perception/cmake/export_world_perception__rosidl_generator_pyExport-noconfig.cmake
+[7.097s] Invoked command in '/home/lucita/ssy236_ws/build/world_perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --install /home/lucita/ssy236_ws/build/world_perception

@@ -1,0 +1,8 @@
+digraph G {
+"world" -> "turtle1"[label=" Broadcaster: default_authority\nAverage rate: 62.71\nBuffer length: 5.023\nMost recent transform: 1795292330.278515\nOldest transform: 1795292325.255399\n"];
+"world" -> "turtle2"[label=" Broadcaster: default_authority\nAverage rate: 62.711\nBuffer length: 5.023\nMost recent transform: 1795292330.278556\nOldest transform: 1795292325.255504\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1795292330.2821083"[ shape=plaintext ] ;
+}->"world";
+}

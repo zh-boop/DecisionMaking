@@ -1,0 +1,4 @@
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In member function ‘[01m[Kvoid DirectPerceptionNode::model_state_cb(const ModelStates&)[m[K’:
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:33:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   33 |     for (int i = 0; [01;35m[Ki < model_count[m[K; i++)
+      |                     [01;35m[K~~^~~~~~~~~~~~~[m[K

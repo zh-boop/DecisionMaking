@@ -1,0 +1,37 @@
+[35m[1mConsolidate compiler generated dependencies of target direct_perception_node[0m
+[  2%] Built target world_perception__cpp
+[  4%] Built target world_perception__rs
+[ 13%] Built target world_perception__rosidl_generator_c
+[ 13%] Built target ament_cmake_python_symlink_world_perception
+[ 21%] Built target world_perception__rosidl_typesupport_introspection_cpp
+[ 30%] Built target world_perception__rosidl_typesupport_cpp
+[ 39%] Built target world_perception__rosidl_typesupport_fastrtps_cpp
+[ 65%] Built target world_perception__rosidl_typesupport_c
+[ 65%] Built target world_perception__rosidl_typesupport_fastrtps_c
+[ 65%] Built target world_perception__rosidl_typesupport_introspection_c
+[ 69%] Built target direct_perception_node
+[ 71%] [32mBuilding CXX object CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o[0m
+[ 71%] Built target world_perception
+[ 73%] [32mBuilding CXX object CMakeFiles/perception_node.dir/src/perception_node.cpp.o[0m
+[ 76%] Built target world_perception__py
+[ 82%] Built target world_perception__rosidl_generator_py
+[ 91%] Built target world_perception__rosidl_typesupport_c__pyext
+[ 91%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext
+[ 95%] Built target world_perception__rosidl_typesupport_introspection_c__pyext
+running egg_info
+writing world_perception.egg-info/PKG-INFO
+writing dependency_links to world_perception.egg-info/dependency_links.txt
+writing top-level names to world_perception.egg-info/top_level.txt
+reading manifest file 'world_perception.egg-info/SOURCES.txt'
+writing manifest file 'world_perception.egg-info/SOURCES.txt'
+[ 95%] Built target ament_cmake_python_build_world_perception_egg
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:[m[K In member function ‘[01m[Kvoid MapGenerationNode::update_object(std::shared_ptr<world_perception::srv::UpdateObject_Request_<std::allocator<void> > >, std::shared_ptr<world_perception::srv::UpdateObject_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:43:5:[m[K [01;31m[Kerror: [m[Kbreak statement not within loop or switch
+   43 |     [01;31m[Kbreak[m[K;
+      |     [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/map_generation_node.dir/build.make:76: CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:642: CMakeFiles/map_generation_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 97%] [32m[1mLinking CXX executable perception_node[0m
+[ 97%] Built target perception_node
+gmake: *** [Makefile:146: all] Error 2

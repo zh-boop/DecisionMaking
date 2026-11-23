@@ -1,0 +1,8 @@
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:[m[K In member function ‘[01m[Kvoid MapGenerationNode::update_object(std::shared_ptr<world_perception::srv::UpdateObject_Request_<std::allocator<void> > >, std::shared_ptr<world_perception::srv::UpdateObject_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/lucita/ssy236_ws/src/world_perception/src/map_generation_node.cpp:43:5:[m[K [01;31m[Kerror: [m[Kbreak statement not within loop or switch
+   43 |     [01;31m[Kbreak[m[K;
+      |     [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/map_generation_node.dir/build.make:76: CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:642: CMakeFiles/map_generation_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

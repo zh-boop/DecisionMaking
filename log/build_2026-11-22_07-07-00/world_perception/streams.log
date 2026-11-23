@@ -1,0 +1,54 @@
+[0.011s] Invoking command in '/home/lucita/ssy236_ws/build/world_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32
+[0.053s] [35m[1mConsolidate compiler generated dependencies of target direct_perception_node[0m
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_generator_c[0m
+[0.062s] [  2%] Built target world_perception__cpp
+[0.064s] [  4%] Built target world_perception__rs
+[0.068s] [ 13%] Built target world_perception__rosidl_generator_c
+[0.071s] [ 13%] Built target ament_cmake_python_symlink_world_perception
+[0.072s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_fastrtps_cpp[0m
+[0.073s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_cpp[0m
+[0.073s] [ 15%] [32mBuilding CXX object CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o[0m
+[0.074s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_introspection_cpp[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_c[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_introspection_c[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_fastrtps_c[0m
+[0.087s] [ 26%] Built target world_perception__rosidl_typesupport_fastrtps_cpp
+[0.087s] [ 41%] Built target world_perception__rosidl_typesupport_introspection_cpp
+[0.087s] [ 41%] Built target world_perception__rosidl_typesupport_cpp
+[0.090s] [ 50%] Built target world_perception__rosidl_typesupport_c
+[0.091s] [ 58%] Built target world_perception__rosidl_typesupport_introspection_c
+[0.092s] [ 67%] Built target world_perception__rosidl_typesupport_fastrtps_c
+[0.096s] [35m[1mConsolidate compiler generated dependencies of target map_generation_node[0m
+[0.097s] [35m[1mConsolidate compiler generated dependencies of target perception_node[0m
+[0.112s] [ 67%] Built target world_perception
+[0.115s] [ 71%] Built target map_generation_node
+[0.117s] [ 76%] Built target perception_node
+[0.133s] [ 78%] Built target world_perception__py
+[0.143s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_generator_py[0m
+[0.158s] [ 84%] Built target world_perception__rosidl_generator_py
+[0.169s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.169s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_introspection_c__pyext[0m
+[0.169s] [35m[1mConsolidate compiler generated dependencies of target world_perception__rosidl_typesupport_c__pyext[0m
+[0.183s] [ 97%] Built target world_perception__rosidl_typesupport_introspection_c__pyext
+[0.183s] [ 97%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext
+[0.184s] [ 97%] Built target world_perception__rosidl_typesupport_c__pyext
+[0.267s] running egg_info
+[0.267s] writing world_perception.egg-info/PKG-INFO
+[0.268s] writing dependency_links to world_perception.egg-info/dependency_links.txt
+[0.268s] writing top-level names to world_perception.egg-info/top_level.txt
+[0.270s] reading manifest file 'world_perception.egg-info/SOURCES.txt'
+[0.270s] writing manifest file 'world_perception.egg-info/SOURCES.txt'
+[0.292s] [ 97%] Built target ament_cmake_python_build_world_perception_egg
+[2.360s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In constructor ‘[01m[KDirectPerceptionNode::DirectPerceptionNode(const rclcpp::NodeOptions&)[m[K’:
+[2.361s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:16:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodle_state_sub[m[K’ was not declared in this scope; did you mean ‘[01m[Kmodel_state_sub[m[K’?
+[2.361s]    16 |     [01;31m[Kmodle_state_sub[m[K = this->create_subscription<gazebo_msgs::msg::ModelStates>(
+[2.361s]       |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.361s]       |     [32m[Kmodel_state_sub[m[K
+[2.367s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In member function ‘[01m[Kvoid DirectPerceptionNode::model_state_cb(const ModelStates&)[m[K’:
+[2.367s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:33:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[2.367s]    33 |     for (int i = 0; [01;35m[Ki < model_count[m[K; i++)
+[2.367s]       |                     [01;35m[K~~^~~~~~~~~~~~~[m[K
+[4.019s] gmake[2]: *** [CMakeFiles/direct_perception_node.dir/build.make:76: CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o] Error 1
+[4.019s] gmake[1]: *** [CMakeFiles/Makefile2:615: CMakeFiles/direct_perception_node.dir/all] Error 2
+[4.020s] gmake: *** [Makefile:146: all] Error 2
+[4.024s] Invoked command in '/home/lucita/ssy236_ws/build/world_perception' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32

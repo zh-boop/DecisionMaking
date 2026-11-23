@@ -1,0 +1,140 @@
+[0.027s] Invoking command in '/home/lucita/ssy236_ws/build/world_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake /home/lucita/ssy236_ws/src/world_perception -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lucita/ssy236_ws/install/world_perception
+[0.258s] -- The C compiler identification is GNU 11.4.0
+[0.633s] -- The CXX compiler identification is GNU 11.4.0
+[0.909s] -- Detecting C compiler ABI info
+[1.046s] -- Detecting C compiler ABI info - done
+[1.050s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.051s] -- Detecting C compile features
+[1.052s] -- Detecting C compile features - done
+[1.056s] -- Detecting CXX compiler ABI info
+[1.205s] -- Detecting CXX compiler ABI info - done
+[1.209s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.210s] -- Detecting CXX compile features
+[1.210s] -- Detecting CXX compile features - done
+[1.225s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.359s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.424s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.488s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.496s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.510s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.664s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.723s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[1.811s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.816s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.687s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.411s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.858s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.951s] -- Looking for pthread.h
+[5.064s] -- Looking for pthread.h - found
+[5.065s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.167s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.168s] -- Found Threads: TRUE  
+[5.240s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[5.257s] -- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)
+[5.302s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[5.316s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[5.787s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[6.012s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.292s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.372s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.377s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.604s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.604s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.604s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.604s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[6.620s] -- Found PythonExtra: .so  
+[6.783s] -- Configuring done
+[6.858s] -- Generating done
+[6.875s] -- Build files have been written to: /home/lucita/ssy236_ws/build/world_perception
+[6.888s] Invoked command in '/home/lucita/ssy236_ws/build/world_perception' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake /home/lucita/ssy236_ws/src/world_perception -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lucita/ssy236_ws/install/world_perception
+[6.890s] Invoking command in '/home/lucita/ssy236_ws/build/world_perception': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32
+[6.931s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.941s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.941s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[6.941s] [  8%] [32mBuilding CXX object CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o[0m
+[6.951s] [  8%] Built target ament_cmake_python_symlink_world_perception
+[7.140s] [  8%] Built target world_perception__rs
+[7.182s] [  8%] Built target world_perception__cpp
+[7.186s] running egg_info
+[7.187s] creating world_perception.egg-info
+[7.188s] writing world_perception.egg-info/PKG-INFO
+[7.189s] writing dependency_links to world_perception.egg-info/dependency_links.txt
+[7.189s] writing top-level names to world_perception.egg-info/top_level.txt
+[7.189s] writing manifest file 'world_perception.egg-info/SOURCES.txt'
+[7.194s] reading manifest file 'world_perception.egg-info/SOURCES.txt'
+[7.195s] writing manifest file 'world_perception.egg-info/SOURCES.txt'
+[7.195s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.195s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.195s] [ 15%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.210s] [ 19%] [32mBuilding C object CMakeFiles/world_perception__rosidl_generator_c.dir/rosidl_generator_c/world_perception/srv/detail/update_object__functions.c.o[0m
+[7.211s] [ 19%] [32mBuilding C object CMakeFiles/world_perception__rosidl_generator_c.dir/rosidl_generator_c/world_perception/msg/detail/object__functions.c.o[0m
+[7.234s] [ 19%] Built target ament_cmake_python_build_world_perception_egg
+[7.274s] [ 21%] [32m[1mLinking C shared library libworld_perception__rosidl_generator_c.so[0m
+[7.372s] [ 21%] Built target world_perception__rosidl_generator_c
+[7.382s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.382s] [ 26%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[7.382s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[7.392s] [ 30%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/world_perception/msg/object__type_support.cpp.o[0m
+[7.392s] [ 32%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/world_perception/srv/update_object__type_support.cpp.o[0m
+[7.407s] [ 34%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/world_perception/srv/detail/update_object__type_support.cpp.o[0m
+[7.407s] [ 36%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/world_perception/msg/detail/object__type_support.cpp.o[0m
+[7.429s] [ 41%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/world_perception/srv/detail/dds_fastrtps/update_object__type_support.cpp.o[0m
+[7.429s] [ 41%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/world_perception/msg/detail/dds_fastrtps/object__type_support.cpp.o[0m
+[7.589s] [ 45%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_c.dir/rosidl_typesupport_c/world_perception/msg/object__type_support.cpp.o[0m
+[7.589s] [ 45%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_c.dir/rosidl_typesupport_c/world_perception/srv/update_object__type_support.cpp.o[0m
+[7.620s] [ 47%] [32mBuilding C object CMakeFiles/world_perception__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/world_perception/srv/detail/update_object__type_support.c.o[0m
+[7.623s] [ 50%] [32mBuilding C object CMakeFiles/world_perception__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/world_perception/msg/detail/object__type_support.c.o[0m
+[7.636s] [ 52%] [32m[1mLinking CXX shared library libworld_perception__rosidl_typesupport_c.so[0m
+[7.637s] [ 54%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/world_perception/msg/detail/object__type_support_c.cpp.o[0m
+[7.637s] [ 56%] [32mBuilding CXX object CMakeFiles/world_perception__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/world_perception/srv/detail/update_object__type_support_c.cpp.o[0m
+[7.666s] [ 58%] [32m[1mLinking C shared library libworld_perception__rosidl_typesupport_introspection_c.so[0m
+[7.675s] [ 60%] [32m[1mLinking CXX shared library libworld_perception__rosidl_typesupport_cpp.so[0m
+[7.725s] [ 60%] Built target world_perception__rosidl_typesupport_c
+[7.740s] [ 60%] Built target world_perception__rosidl_typesupport_introspection_c
+[7.767s] [ 63%] [32m[1mLinking CXX shared library libworld_perception__rosidl_typesupport_introspection_cpp.so[0m
+[7.767s] [ 63%] Built target world_perception__rosidl_typesupport_cpp
+[7.789s] [ 65%] [32mBuilding CXX object CMakeFiles/perception_node.dir/src/perception_node.cpp.o[0m
+[7.789s] [ 67%] [32mBuilding CXX object CMakeFiles/map_generation_node.dir/src/map_generation_node.cpp.o[0m
+[7.813s] [ 69%] [32m[1mLinking CXX shared library libworld_perception__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.895s] [ 71%] [32m[1mLinking CXX shared library libworld_perception__rosidl_typesupport_fastrtps_c.so[0m
+[7.964s] [ 71%] Built target world_perception__rosidl_typesupport_introspection_cpp
+[7.973s] [ 71%] Built target world_perception__rosidl_typesupport_fastrtps_cpp
+[8.024s] [ 71%] Built target world_perception__rosidl_typesupport_fastrtps_c
+[8.047s] [ 71%] Built target world_perception
+[8.072s] [ 73%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.387s] [ 73%] Built target world_perception__py
+[8.412s] [ 76%] [32mBuilding C object CMakeFiles/world_perception__rosidl_generator_py.dir/rosidl_generator_py/world_perception/msg/_object_s.c.o[0m
+[8.412s] [ 78%] [32mBuilding C object CMakeFiles/world_perception__rosidl_generator_py.dir/rosidl_generator_py/world_perception/srv/_update_object_s.c.o[0m
+[8.548s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/world_perception/libworld_perception__rosidl_generator_py.so[0m
+[8.660s] [ 80%] Built target world_perception__rosidl_generator_py
+[8.687s] [ 86%] [32mBuilding C object CMakeFiles/world_perception__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/world_perception/_world_perception_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.687s] [ 86%] [32mBuilding C object CMakeFiles/world_perception__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/world_perception/_world_perception_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[8.687s] [ 86%] [32mBuilding C object CMakeFiles/world_perception__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/world_perception/_world_perception_s.ep.rosidl_typesupport_c.c.o[0m
+[8.793s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/world_perception/world_perception_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.793s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/world_perception/world_perception_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.794s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/world_perception/world_perception_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[8.866s] [ 93%] Built target world_perception__rosidl_typesupport_fastrtps_c__pyext
+[8.866s] [ 93%] Built target world_perception__rosidl_typesupport_c__pyext
+[8.872s] [ 93%] Built target world_perception__rosidl_typesupport_introspection_c__pyext
+[9.478s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In constructor ‘[01m[KDirectPerceptionNode::DirectPerceptionNode(const rclcpp::NodeOptions&)[m[K’:
+[9.478s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:16:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass DirectPerceptionNode[m[K’ has no member named ‘[01m[Kmodle_state_sub[m[K’; did you mean ‘[01m[Kmodel_state_sub[m[K’?
+[9.479s]    16 |     this->[01;31m[Kmodle_state_sub[m[K = this->create_subscription<gazebo_msgs::msg::ModelStates>(
+[9.479s]       |           [01;31m[K^~~~~~~~~~~~~~~[m[K
+[9.479s]       |           [32m[Kmodel_state_sub[m[K
+[9.485s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:[m[K In member function ‘[01m[Kvoid DirectPerceptionNode::model_state_cb(const ModelStates&)[m[K’:
+[9.486s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/direct_perception_node.cpp:33:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[9.486s]    33 |     for (int i = 0; [01;35m[Ki < model_count[m[K; i++)
+[9.486s]       |                     [01;35m[K~~^~~~~~~~~~~~~[m[K
+[10.207s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/perception_node.cpp:[m[K In member function ‘[01m[Kvoid PerceptionNode::model_state_cb(const ModelStates&)[m[K’:
+[10.208s] [01m[K/home/lucita/ssy236_ws/src/world_perception/src/perception_node.cpp:36:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmodel_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[10.208s]    36 |     unsigned int [01;35m[Kmodel_count[m[K = model_state_msg.name.size();
+[10.208s]       |                  [01;35m[K^~~~~~~~~~~[m[K
+[11.461s] gmake[2]: *** [CMakeFiles/direct_perception_node.dir/build.make:76: CMakeFiles/direct_perception_node.dir/src/direct_perception_node.cpp.o] Error 1
+[11.461s] gmake[1]: *** [CMakeFiles/Makefile2:615: CMakeFiles/direct_perception_node.dir/all] Error 2
+[11.461s] gmake[1]: *** Waiting for unfinished jobs....
+[11.761s] [ 95%] [32m[1mLinking CXX executable map_generation_node[0m
+[12.027s] [ 95%] Built target map_generation_node
+[14.524s] [ 97%] [32m[1mLinking CXX executable perception_node[0m
+[14.894s] [ 97%] Built target perception_node
+[14.895s] gmake: *** [Makefile:146: all] Error 2
+[14.897s] Invoked command in '/home/lucita/ssy236_ws/build/world_perception' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lucita/ssy236_ws/install/kb_interface:/opt/ros/humble /usr/bin/cmake --build /home/lucita/ssy236_ws/build/world_perception -- -j32 -l32
