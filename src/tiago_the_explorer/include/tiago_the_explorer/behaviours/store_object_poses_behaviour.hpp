@@ -35,7 +35,7 @@ public:
 
     NodeStatus tick() override;
 private:
-    void get_current_robot_pose();
+    bool get_current_robot_pose();
 
     rclcpp::Node::SharedPtr node;
     std::unique_ptr<tf2_ros::StaticTransformBroadcaster> tf_broadcaster;

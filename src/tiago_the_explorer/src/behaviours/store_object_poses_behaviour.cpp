@@ -27,7 +27,12 @@ NodeStatus StoreObjectPosesBehaviour::tick()
 
     // Use the robot's current pose as a proxy for each visible object,
     // since the robot cannot occupy the object's own location.
-    this->get_current_robot_pose();
+    // Do not publish anything if the robot pose is unavailable, since a
+    // static transform is latched and an invalid (0,0) pose would persist.
+    if (!this->get_current_robot_pose())
+    {
+        return NodeStatus::FAILURE;
+    }
 
     const auto stamp = this->node->now();
     for (const auto& obj : visible_objects)
@@ -51,7 +56,7 @@ NodeStatus StoreObjectPosesBehaviour::tick()
     return NodeStatus::SUCCESS;
 }
 
-void StoreObjectPosesBehaviour::get_current_robot_pose()
+bool StoreObjectPosesBehaviour::get_current_robot_pose()
 {
     try
     {
@@ -59,11 +64,12 @@ void StoreObjectPosesBehaviour::get_current_robot_pose()
         this->current_robot_pose.position.x = this->transform_stamped.transform.translation.x;
         this->current_robot_pose.position.y = this->transform_stamped.transform.translation.y;
         this->current_robot_pose.orientation = this->transform_stamped.transform.rotation;
+        return true;
     }
     catch (const tf2::TransformException & ex)
     {
         RCLCPP_INFO( this->node->get_logger(), "Could not transform base_link to map: %s", ex.what());
-        return;
+        return false;
     }
 }
 
