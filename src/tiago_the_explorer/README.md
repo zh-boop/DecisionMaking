@@ -7,9 +7,7 @@ ROS 2 package for the TIAGo robot in Gazebo. The robot first explores the enviro
 then patrols indefinitely between the discovered objects using the ROS 2 navigation stack.
 
 ## Demonstration videos
-
-- **Exploration:** https://youtu.be/pe3FrUmmfwY
-- **NavigateToObject (patrolling):** https://youtu.be/0rEu1-mTotE
+https://youtu.be/2FdgeuaCFuI
 
 ## Behaviour tree design
 
