@@ -75,12 +75,12 @@ Vessel/Beverage → BigTable/Bowl/CokeCan`), 4 object properties (`onTopOf`,
 individuals. This exceeds the required "≥6 subclasses, ≥3 parent levels".
 
 ### 3.2 Prolog predicates (subtask 2)
-`tests/prolog.pl` defines four predicates that mirror the ontology
+`docs/prolog.pl` defines four predicates that mirror the ontology
 relations — `on_top_of/2`, `near_to/2`, `has_type/2`, `located_at/2` — plus the
 `likely_found/2` rule. Test manually with:
 
 ```bash
-swipl -s ~/ssy236_ws/tests/prolog.pl
+swipl -s ~/ssy236_ws/docs/prolog.pl
 ?- likely_found(bowl, X).
 ```
 
@@ -131,11 +131,16 @@ sample being scored never took part in the model that predicts it. This
 measures generalisation instead of re-scoring the training data. A confusion
 matrix and accuracy are published on `/learning_evaluation`. The observations
 contain a little noise (one bowl seen on the `cafe_table`), so the held-out
-accuracy is a realistic value (`0.867 (13/15)` in the verification run) rather
-than a trivial `1.000`. The two errors are exactly what leave-one-out predicts:
+accuracy is a realistic value (`0.800 (8/10)` in the verification run, on a
+cleared KB with the 10 injected observations) rather than a trivial `1.000`.
+The two errors are exactly what leave-one-out predicts:
 the single `spoon -> table_x` sample becomes `<unknown>` when held out
 (no other spoon observation remains to learn from), and one bowl is misread
-as `big_table` because of the injected noise.
+as `big_table` because of the injected noise. The KB is backed by MongoDB, so
+facts injected by earlier runs persist; clear it with
+`python3 ~/ssy236_ws/src/ssy236-dependencies/kb_interface/test/clear_kb.py`
+before verifying, otherwise the leftover facts enlarge the observation set and
+change the accuracy.
 
 ### 4.4 Connection to T01 (optional +2)
 `learning_node`'s `/learned_decision` is subscribed by the T01 inference node.
@@ -232,31 +237,10 @@ ros2 topic echo /grasp/status
 ```
 
 The RViz pointing arrow (`/pointing/marker`) is a **visualisation supplement**;
-the perception and decision logic do not depend on it.
-
-### 5.6 On real arm / gripper actuation
-By default `use_arm_command = False` and `use_gripper_command = False`. In that
-mode `pointing_node` / `grasp_node` **only publish a visualisation marker, a
-target pose and a best-effort joint-trajectory topic**; they do not command the
-physical/simulated joints. The reason is that TIAGo's `arm_controller` and
-`gripper_controller` are ros2_control controllers activated through the
-`FollowJointTrajectory` **action**, so a plain topic publisher may have no
-subscriber and is therefore only best-effort.
-
-To actually drive the joints, run the supplied action-based demo while the
-Gazebo world is up:
-
-```bash
-source ~/ssy236_ws/install/setup.bash
-python3 ~/ssy236_ws/tests/t03_real_actuation_demo.py
-```
-
-It sends real `FollowJointTrajectory` goals to
-`/arm_controller/follow_joint_trajectory` and
-`/gripper_controller/follow_joint_trajectory` and logs PASS/FAIL to
-`t03_real_actuation_log.txt`. If no controller action server responds, the
-delivered nodes remain in the safe best-effort mode and this limitation is
-summarised here.
+the perception and decision logic do not depend on it. By default
+`pointing_node` / `grasp_node` publish visualisation and goal messages only;
+real arm and gripper motion is performed by `moveit_grasp_node` through the
+MoveIt action and the gripper `FollowJointTrajectory` action (§5.7).
 
 ### 5.7 Camera demo with a visual MoveIt grasp
 The camera-based one-shot script starts perception, pointing, the grasp signal
@@ -374,17 +358,6 @@ used by the grasp node — localisation stays on real TF + camera data — it on
 lets you align the resolved grasp point with the true object if the lift check
 still fails (adjust `object_surface_z`, the parked position or the reach).
 
-For a fast live demonstration (no rebuild, no new Gazebo, no MoveIt restart),
-first run the full script once and leave Gazebo / `move_group` running with the
-robot parked in front of the object. Then run:
-
-```bash
-bash ~/ssy236_ws/tests/t03_demo_fast.sh
-```
-
-It reuses the existing simulation, starts only the four T03 nodes, collects for
-12 seconds and writes the same `t03_camera_log.txt`.
-
 ---
 
 ## 6. Verification — every subtask independently runnable
@@ -405,7 +378,7 @@ bash ~/ssy236_ws/tests/t_all_test.sh --list
 | `T01_prolog` | T01.2 predicates | none (static + swipl) | 4 predicates + `likely_found` |
 | `T01_inference` | T01.3 runtime inference | KB + inference_node | `likely_found(...)`, `spoon→table_x` proof |
 | `T02_learning` | T02.2 learning node | KB + learning_node | `/learned_decision` = `learned_location(...)` |
-| `T02_evaluation` | T02.3 metric | KB + learning_node | confusion matrix + leave-one-out accuracy 0.867 |
+| `T02_evaluation` | T02.3 metric | KB + learning_node | confusion matrix + leave-one-out accuracy 0.800 (8/10) |
 | `T02_bonus` | T02 optional +2 | KB + inference_node + learning_node | `suggested_location(...)` |
 
 Run a single subtask, a group, or all:
@@ -464,6 +437,22 @@ cd ~/ssy236_ws
 colcon build --base-paths src --packages-select prolog_reasoner learning_node perception_action_loop --symlink-install
 source install/setup.bash
 ```
+
+**Clear the knowledge base before a manual demonstration.** The KB is backed
+by MongoDB (`robot_store`), so facts injected by earlier test runs persist
+across node restarts. They will be re-published by `inference_node` on
+`/inferred_knowledge` even if you inject nothing yourself. A stale KB process
+may also stop answering service calls, so kill it before clearing:
+
+```bash
+pkill -f kb_interface_node
+python3 ~/ssy236_ws/src/ssy236-dependencies/kb_interface/test/clear_kb.py
+```
+
+After this, only the facts you inject in section 7.2 will appear. The
+`spoon -> table_x` atom is deliberately chosen to be absent from every source
+file, so it only appears after you inject it by hand (or after running the
+automated verification in section 6, which injects it for you).
 
 ### 7.2 Injecting facts by hand (the key step)
 

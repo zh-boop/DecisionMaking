@@ -1,7 +1,7 @@
 ======================================================================
  FINAL PROJECT - VERIFICATION (6 check(s))
  Selected: T01_ontology, T01_prolog, T01_inference, T02_learning, T02_evaluation, T02_bonus
- Generated: 2026-12-17 05:14:53
+ Generated: 2026-12-17 05:21:55
 ======================================================================
 KB not responding. Launching a fresh kb_interface ...
 KB responsive: True
@@ -15,8 +15,8 @@ RESULTS
 T01 / ontology (static)        PASS  file=/home/lucita/ssy236_ws/tests/ontology.owx | distinct classes=9 (>=6), ObjectProperty=4, NamedIndividual=4, SubClassOf=7, 3-level hierarchy=True
 T01 / Prolog predicates        PASS  file=/home/lucita/ssy236_ws/tests/prolog.pl | swipl: query_ok
 T01 / runtime inference        PASS  likely_found present=True; spoon runtime proof=True
-T02 / learning decision        PASS  sample=learned_location(apple, kitchen_table)
-T02 / evaluation metric        PASS  Accuracy = 0.765 (13/17) | hold-out=True
+T02 / learning decision        PASS  sample=learned_location(beer, table)
+T02 / evaluation metric        PASS  Accuracy = 0.800 (8/10) | hold-out=True
 T02->T01 / bonus connection    PASS  suggested_location present=True
 ----------------------------------------------------------------------
 TOTAL: 6/6 checks passed.
@@ -28,654 +28,441 @@ RAW NODE LOGS
 ======================================================================
 
 ---- kb ----
-[INFO] [launch]: All log files can be found below /home/lucita/.ros/log/2026-12-17-05-14-54-353796-LAPTOP-L0FM8CDI-26331
+[INFO] [launch]: All log files can be found below /home/lucita/.ros/log/2026-12-17-05-21-56-659043-LAPTOP-L0FM8CDI-31013
 [INFO] [launch]: Default logging verbosity is set to INFO
-[INFO] [kb_interface_node-1]: process started with pid [26332]
-[kb_interface_node-1] [INFO] [1797455694.675720671] [kb.kb_interface]: [kb_interface] Initialising knowledge base interface
-[kb_interface_node-1] [INFO] [1797455694.678011042] [kb.kb_interface]: [kb_interface] Knowledge base interface initialised successfully
-[kb_interface_node-1] [INFO] [1797455694.679125415] [kb.kb_interface]: [kb_interface] Exposing fluent retrieval service "get_fluent_assertions"
-[kb_interface_node-1] [INFO] [1797455694.682901096] [kb.kb_interface]: [kb_interface] Exposing knowledge base update service "update_kb"
-[kb_interface_node-1] [INFO] [1797455694.683712564] [kb.kb_interface]: [kb_interface] Knowledge base interface ready
-[kb_interface_node-1] [INFO] [1797455695.192896810] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455695.195908402] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455695.199118553] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455695.199409748] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455697.554280649] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455697.555798730] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455697.560122463] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455697.560383569] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455697.562107370] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455697.563271106] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455697.564370342] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455697.564626011] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455699.554341110] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455699.556122608] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455699.560548120] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455699.560806056] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455699.563154374] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455699.563901479] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455699.564384205] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455699.564641228] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455701.554251083] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455701.555573669] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455701.560338275] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455701.560585587] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455701.564617810] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455701.566381349] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455701.567004371] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455701.567281071] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455703.554283554] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455703.555986577] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455703.560478646] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455703.560859465] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455703.563795283] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455703.564784565] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455703.565283130] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455703.565494251] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455705.554748376] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455705.556243727] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455705.560790125] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455705.561072038] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455705.562770175] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455705.563693661] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455705.564225380] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455705.564492198] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455707.554504488] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455707.555892765] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455707.560467376] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455707.560743727] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455707.562094782] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455707.562872972] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455707.563298088] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455707.563540547] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455709.554249389] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455709.555478422] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455709.560458492] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455709.560672334] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455709.563185323] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455709.564080126] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455709.564495862] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455709.564740832] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455711.554832810] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455711.556746066] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455711.560720176] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455711.561782708] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455711.562327713] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455711.562732188] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455711.564505898] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455711.564773862] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455711.575318115] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455711.575612787] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455713.554337452] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455713.555748184] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455713.560965060] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455713.561176533] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455713.562920510] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455713.563907999] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455713.564414307] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455713.564703727] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455715.554771911] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455715.556121801] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455715.561005382] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455715.561219306] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455715.562998171] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455715.563768969] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455715.564208520] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455715.564402947] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455717.555288190] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455717.556783980] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455717.560665353] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
-[kb_interface_node-1] [INFO] [1797455717.561582733] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
-[kb_interface_node-1] [INFO] [1797455717.562183257] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455717.562381789] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455717.564632762] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455717.564929648] [kb.kb_interface]: [kb_interface] Knowledge base update complete
-[kb_interface_node-1] [INFO] [1797455717.575415274] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
-[kb_interface_node-1] [INFO] [1797455717.575869905] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[INFO] [kb_interface_node-1]: process started with pid [31014]
+[kb_interface_node-1] [INFO] [1797456116.995589609] [kb.kb_interface]: [kb_interface] Initialising knowledge base interface
+[kb_interface_node-1] [INFO] [1797456116.999482019] [kb.kb_interface]: [kb_interface] Knowledge base interface initialised successfully
+[kb_interface_node-1] [INFO] [1797456116.999742741] [kb.kb_interface]: [kb_interface] Exposing fluent retrieval service "get_fluent_assertions"
+[kb_interface_node-1] [INFO] [1797456117.006739805] [kb.kb_interface]: [kb_interface] Exposing knowledge base update service "update_kb"
+[kb_interface_node-1] [INFO] [1797456117.008136584] [kb.kb_interface]: [kb_interface] Knowledge base interface ready
+[kb_interface_node-1] [INFO] [1797456117.393310283] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456117.396813002] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456117.399664056] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456117.399920150] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456119.729984558] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456119.731305231] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456119.735304490] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456119.735605985] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456121.729981878] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456121.731197154] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456121.735053264] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456121.735273991] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456121.738877122] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456121.739137761] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456122.542940943] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456122.544782048] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456122.547131569] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456122.547453708] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456123.730140011] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456123.731850048] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456123.735216701] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456123.735489898] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456123.738022230] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456123.738275021] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456124.542004501] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456124.543204838] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456124.546312986] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456124.546576744] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456125.729815971] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456125.731019620] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456125.734804174] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456125.735062957] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456125.737097396] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456125.737392032] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456126.541863879] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456126.543501988] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456126.545492285] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456126.545790102] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456127.729950087] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456127.731201058] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456127.735127460] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456127.735403944] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456127.737154957] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456127.737432375] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456128.542025921] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456128.543378970] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456128.545850617] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456128.546442126] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456129.729951120] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456129.732139252] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456129.736366473] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456129.736685849] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456129.739762646] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456129.740022619] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456130.541805954] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456130.543359789] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456130.545861794] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456130.546118391] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456131.730016768] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456131.731387888] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456131.735197788] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456131.735491829] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456131.737363188] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456131.737616830] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456132.541890596] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456132.543566393] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456132.545809385] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456132.546062462] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456133.729939594] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456133.731307097] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456133.734970534] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456133.735244525] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456133.737205165] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456133.737473318] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456134.542573468] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456134.543842503] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456134.545922349] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456134.546202845] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456135.729983290] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456135.731687206] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456135.737966998] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456135.738283713] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456135.740914103] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456135.741204018] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456136.541936801] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456136.543319106] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456136.545630322] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456136.545906693] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456137.730902568] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456137.732762705] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456137.736669375] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456137.736898467] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456137.738594688] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456137.738860450] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456138.542207775] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456138.543582150] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456138.545685749] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456138.545941035] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456139.730290053] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456139.731573052] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456139.735531400] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456139.736034987] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456139.738067018] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456139.738321483] [kb.kb_interface]: [kb_interface] Knowledge base update complete
+[kb_interface_node-1] [INFO] [1797456140.542137289] [kb.kb_interface]: [kb_interface] Received new fluent assertion retrieval request; retrieving all fluents
+[kb_interface_node-1] [INFO] [1797456140.543453189] [kb.kb_interface]: [kb_interface] Fluent retrieval complete
+[kb_interface_node-1] [INFO] [1797456140.545872795] [kb.kb_interface]: [kb_interface] Received a new knowledge base update request (type 0)
+[kb_interface_node-1] [INFO] [1797456140.546115677] [kb.kb_interface]: [kb_interface] Knowledge base update complete
 
 ---- inference_node ----
-[INFO] [1797455695.559070885] [prolog_inference_node]: Loaded Prolog rules from /home/lucita/ssy236_ws/install/prolog_reasoner/share/prolog_reasoner/prolog/robot_reasoning.pl
-[INFO] [1797455695.559896551] [prolog_inference_node]: Subscribed to /learned_decision from T02.
-[INFO] [1797455695.560149594] [prolog_inference_node]: Prolog inference node ready.
-[INFO] [1797455697.560279039] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455697.561293661] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455697.562083493] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455697.562589958] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455697.562979904] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455697.563338293] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455697.563823122] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455697.564142036] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455697.564528258] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455697.564824572] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455697.566112908] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.566539016] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.566919698] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455697.567276785] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.567674333] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.568032292] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.568380669] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.568736782] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.569090237] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.569430818] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455697.569790828] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.570152881] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.570528833] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455697.570891870] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455697.571281160] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.571674162] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.572037066] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455697.572411213] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455697.572800503] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455697.573200502] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455697.573560143] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455697.574267649] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455697.574586645] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455699.560299371] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455699.560705536] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455699.561366847] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455699.561684284] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455699.562192379] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455699.562536253] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455699.562952708] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455699.563274156] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455699.563655617] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455699.563969628] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455699.564380953] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455699.564688398] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455699.565840785] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.566261148] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.566651104] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455699.567022174] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.567397501] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.567763072] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.568119820] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.568510053] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.568889166] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.569352872] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455699.569759734] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.570199148] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.570588386] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455699.570956573] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455699.571330084] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.571707996] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.572074521] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455699.572462672] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455699.572832982] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455699.573212269] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455699.573583677] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455701.559874705] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455701.560217230] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455701.560845670] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455701.561922344] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455701.563340906] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455701.564410562] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455701.565464928] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455701.565844721] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455701.566365901] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455701.566632658] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455701.566995172] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455701.567324173] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455701.568589435] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.568974984] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.569426887] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455701.569833933] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.570217102] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.570580837] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.570999848] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.571376316] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.571765426] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.572130249] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455701.572467684] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.572807572] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.573145161] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455701.573479190] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455701.573844607] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.574195618] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.574578992] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455701.574938089] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455701.575302295] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455701.575668800] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455701.576039553] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455703.560179867] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455703.560670131] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455703.561664696] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455703.562246591] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455703.562883188] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455703.563366310] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455703.563934958] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455703.564427890] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455703.564959855] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455703.565569373] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455703.566052423] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455703.566325552] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455703.567663822] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.568070807] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.568513644] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455703.568968979] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.569338645] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.569725159] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.570081095] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.570418079] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.570749953] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.571098378] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455703.571423356] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.571756944] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.572089064] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455703.572440772] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455703.573346240] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.573903858] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.574247552] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455703.574607542] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455703.575019616] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455703.575401420] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455703.575839383] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455705.560628022] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455705.560986832] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455705.561636460] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455705.561933426] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455705.562324085] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455705.562623114] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455705.562986161] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455705.563332246] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455705.563756511] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455705.564054954] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455705.564419910] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455705.564748346] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455705.566276702] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.566693712] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.567076850] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455705.567453596] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.567827335] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.568201648] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.568583873] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.568947649] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.569319202] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.569695855] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455705.570075608] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.570476405] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.570852596] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455705.571224458] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455705.571603656] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.571974234] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.572375350] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455705.572745508] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455705.573111561] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455705.573474167] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455705.573849794] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455707.560285874] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455707.560621585] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455707.561338399] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455707.561696254] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455707.562085949] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455707.562399035] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455707.562787303] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455707.563103827] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455707.563466658] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455707.563785018] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455707.564143345] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455707.564460228] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455707.565654514] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.566037385] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.566429010] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455707.566797946] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.567166596] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.567544860] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.567920693] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.568287906] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.568652009] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.568952597] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455707.569290320] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.569663659] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.570189395] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455707.570586335] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455707.570953137] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.571307678] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.571659951] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455707.572037261] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455707.572427633] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455707.573079227] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455707.573729769] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455709.560304588] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455709.560667237] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455709.561238693] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455709.561618696] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455709.562048001] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455709.562393902] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455709.562762028] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455709.563030649] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455709.563423554] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455709.563751035] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455709.564128433] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455709.564407126] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455709.565629420] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.566066725] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.566453999] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455709.566812731] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.567153432] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.567483231] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.567850106] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.568287185] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.568665270] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.569012361] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455709.569374785] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.569733250] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.570158381] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455709.570551604] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455709.570941791] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.571309928] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.571659111] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455709.572023474] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455709.572382585] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455709.572747050] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455709.573116632] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455711.561669973] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455711.562024141] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455711.562694405] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455711.562950082] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455711.564329615] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.564697700] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.565045632] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455711.565345381] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.565680318] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.566038721] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.566408991] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.566790522] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.567147716] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.567484438] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455711.567866994] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.568214229] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.568773608] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455711.569203087] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455711.569593951] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.569938786] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.570339496] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455711.570718279] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455711.571128763] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455711.571511812] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455711.571881108] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455711.572444184] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455711.572778353] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455711.573315887] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455711.573690105] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455711.574176045] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455711.574517013] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455711.575015311] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455711.575350751] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455713.560607711] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455713.561091333] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455713.561808478] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455713.562151641] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455713.562532311] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455713.562778327] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455713.563205920] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455713.563473597] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455713.563935496] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455713.564259654] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455713.564685390] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455713.564995076] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455713.566310795] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.566750274] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.567124820] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455713.567475819] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.567843956] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.568188452] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.568543122] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.568940068] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.569303590] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.569653419] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455713.569990530] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.570327263] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.570668692] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455713.571045270] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455713.571378156] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.571718693] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.572054430] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455713.572420505] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455713.572800477] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455713.573135312] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455713.573477336] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455715.560545146] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455715.560905939] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455715.561483159] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455715.561811327] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455715.562962977] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455715.563283914] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455715.563662061] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455715.563963604] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455715.564363186] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455715.564655601] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455715.565024148] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455715.565377475] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
-[INFO] [1797455715.566538468] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.566913702] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.567257450] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455715.567626150] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.567989272] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.568345070] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.568690479] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.569052011] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.569406660] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.569786428] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455715.570165826] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.570512609] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.570873351] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455715.571226852] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455715.571645346] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.572045205] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.572416521] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455715.572773520] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455715.573125913] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455715.573465343] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455715.573832249] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455717.560989909] [prolog_inference_node]: Received learned decision: learned_location(apple, kitchen_table)
-[INFO] [1797455717.561504344] [prolog_inference_node]: INFERRED: suggested_location(apple, kitchen_table)
-[INFO] [1797455717.562007187] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
-[INFO] [1797455717.562290149] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
-[INFO] [1797455717.562667483] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
-[INFO] [1797455717.562944839] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
-[INFO] [1797455717.564120379] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.564516817] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.564887018] [prolog_inference_node]: INFERRED: likely_found(beer, table)
-[INFO] [1797455717.565262384] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.565666765] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.566031555] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.566418195] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.566774037] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.567147548] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.567488940] [prolog_inference_node]: INFERRED: likely_found(unicorn, moon_table)
-[INFO] [1797455717.567868354] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.568233380] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.568601500] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
-[INFO] [1797455717.568948364] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
-[INFO] [1797455717.569334522] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.569736884] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.570139011] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
-[INFO] [1797455717.570517421] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
-[INFO] [1797455717.570882948] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
-[INFO] [1797455717.571244059] [prolog_inference_node]: INFERRED: likely_found(apple, kitchen_table)
-[INFO] [1797455717.571594469] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
-[INFO] [1797455717.572086171] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
-[INFO] [1797455717.572403344] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
-[INFO] [1797455717.572813679] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
-[INFO] [1797455717.573141880] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
-[INFO] [1797455717.573573964] [prolog_inference_node]: Received learned decision: learned_location(unicorn, moon_table)
-[INFO] [1797455717.573912055] [prolog_inference_node]: INFERRED: suggested_location(unicorn, moon_table)
+[INFO] [1797456118.781721477] [prolog_inference_node]: Waiting for KB service /kb/get_fluent_assertions ...
+[INFO] [1797456119.783893417] [prolog_inference_node]: Waiting for KB service /kb/get_fluent_assertions ...
+[INFO] [1797456120.539663144] [prolog_inference_node]: Loaded Prolog rules from /home/lucita/ssy236_ws/install/prolog_reasoner/share/prolog_reasoner/prolog/robot_reasoning.pl
+[INFO] [1797456120.540703012] [prolog_inference_node]: Subscribed to /learned_decision from T02.
+[INFO] [1797456120.540992718] [prolog_inference_node]: Prolog inference node ready.
+[INFO] [1797456121.735236397] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456121.735602223] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456121.736260619] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456121.736568403] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456121.736969011] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456121.737272938] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456121.737722395] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456121.738052228] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456122.546505941] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456122.547090411] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456122.547455109] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456122.547833719] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456122.548530652] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456122.548916013] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456122.549325476] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456122.549717404] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456122.550152825] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456122.550609628] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456123.734897886] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456123.735250303] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456123.735741477] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456123.736015465] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456123.736471106] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456123.736761510] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456123.737139905] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456123.737485211] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456124.545615680] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456124.546224108] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456124.546616333] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456124.547049107] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456124.547442769] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456124.547819133] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456124.548194686] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456124.548562379] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456124.548968271] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456124.549350268] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456125.734471631] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456125.734820981] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456125.735361265] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456125.735613634] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456125.735965416] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456125.736269852] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456125.736662905] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456125.736951374] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456126.544960539] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456126.545463461] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456126.545900597] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456126.546267669] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456126.546610205] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456126.546996773] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456126.547367056] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456126.547728217] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456126.548118941] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456126.548477321] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456127.734764068] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456127.735160251] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456127.735744351] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456127.736083737] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456127.736541376] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456127.736875970] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456127.737284313] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456127.737613171] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456128.544781820] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456128.545275455] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456128.545670807] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456128.546055107] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456128.546414267] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456128.546775962] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456128.547162920] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456128.547519514] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456128.547902029] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456128.548261066] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456129.736244816] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456129.736600651] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456129.737145194] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456129.737522219] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456129.738017219] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456129.738414480] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456129.738857989] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456129.739182640] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456130.545184536] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456130.545723978] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456130.546119587] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456130.546456695] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456130.546821704] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456130.547177939] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456130.547604711] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456130.548005953] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456130.548424701] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456130.548789454] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456131.734929493] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456131.735213057] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456131.736211596] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456131.736509803] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456131.736886941] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456131.737212104] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456131.737669025] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456131.737969520] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456132.544998625] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456132.545489388] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456132.545865294] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456132.546226404] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456132.546584137] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456132.546970582] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456132.547378956] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456132.547810264] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456132.548202629] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456132.548562518] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456133.734659801] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456133.735006189] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456133.735495317] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456133.735822610] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456133.736310785] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456133.736626536] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456133.737002873] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456133.737320562] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456134.545386422] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456134.545912683] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456134.546261307] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456134.546617544] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456134.546982503] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456134.547351648] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456134.547709404] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456134.548115700] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456134.548473323] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456134.548815524] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456135.735139446] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456135.735452765] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456135.736145868] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456135.736484919] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456135.736917760] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456135.737206957] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456135.737704150] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456135.738031628] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456136.545074809] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456136.545622145] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456136.546001088] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456136.546367114] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456136.546762022] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456136.547164533] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456136.547552691] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456136.547911904] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456136.548268418] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456136.548597537] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456137.736217729] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456137.736514426] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456137.737193986] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456137.737526727] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456137.737932994] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456137.738317355] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456137.738705861] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456137.739051725] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456138.545149884] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456138.545707562] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456138.546015976] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456138.546291845] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456138.546642295] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456138.546994244] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456138.547343227] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456138.547668551] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456138.547993432] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456138.548321208] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
+[INFO] [1797456139.735823389] [prolog_inference_node]: Received learned decision: learned_location(beer, table)
+[INFO] [1797456139.736365007] [prolog_inference_node]: INFERRED: suggested_location(beer, table)
+[INFO] [1797456139.737370713] [prolog_inference_node]: Received learned decision: learned_location(bowl, big_table)
+[INFO] [1797456139.737687921] [prolog_inference_node]: INFERRED: suggested_location(bowl, big_table)
+[INFO] [1797456139.738098486] [prolog_inference_node]: Received learned decision: learned_location(coke_can, cafe_table)
+[INFO] [1797456139.738390156] [prolog_inference_node]: INFERRED: suggested_location(coke_can, cafe_table)
+[INFO] [1797456139.738797366] [prolog_inference_node]: Received learned decision: learned_location(spoon, table_x)
+[INFO] [1797456139.739103995] [prolog_inference_node]: INFERRED: suggested_location(spoon, table_x)
+[INFO] [1797456140.545260010] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456140.545757183] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456140.546163562] [prolog_inference_node]: INFERRED: likely_found(bowl, big_table)
+[INFO] [1797456140.546602610] [prolog_inference_node]: INFERRED: likely_found(bowl, cafe_table)
+[INFO] [1797456140.546953882] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456140.547318112] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456140.547619744] [prolog_inference_node]: INFERRED: likely_found(coke_can, cafe_table)
+[INFO] [1797456140.547935669] [prolog_inference_node]: INFERRED: likely_found(beer_1, table)
+[INFO] [1797456140.548302361] [prolog_inference_node]: INFERRED: likely_found(beer_2, table)
+[INFO] [1797456140.548602177] [prolog_inference_node]: INFERRED: likely_found(spoon, table_x)
 
 ---- learning_node ----
-[INFO] [1797455695.564007954] [bayesian_learning_node]: Bayesian learning node ready.
-[INFO] [1797455697.557189017] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455697.557435853] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455697.557634914] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455697.557825378] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455697.558061279] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455697.558285063] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455697.558486012] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455697.558719050] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455697.558939757] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455697.559139864] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455697.559505004] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455697.559936426] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455697.560273160] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455697.560521094] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455697.560772218] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455697.560999726] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455699.557514641] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455699.557754378] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455699.557950023] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455699.558155485] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455699.558345970] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455699.558530227] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455699.558715029] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455699.558900681] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455699.559084447] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455699.559268376] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455699.559636604] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455699.560040399] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455699.560288753] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455699.560595203] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455699.560869235] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455699.561198552] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455701.557092410] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455701.557380726] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455701.557575450] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455701.557764079] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455701.557956957] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455701.558293982] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455701.558518094] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455701.558717682] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455701.558907963] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455701.559100605] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455701.559436398] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455701.559879861] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455701.560167161] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455701.560866125] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455701.561856359] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455701.562565389] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455703.557369657] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455703.557621073] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455703.557867914] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455703.558133132] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455703.558354607] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455703.558554913] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455703.558752808] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455703.558946291] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455703.559134848] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455703.559327551] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455703.559669892] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455703.560139623] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455703.560456762] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455703.560725397] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455703.561001409] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455703.561300725] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455705.557672464] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455705.557940637] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455705.558182131] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455705.558380570] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455705.558570061] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455705.558756649] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455705.558941789] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455705.559127186] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455705.559316872] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455705.559503932] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455705.559884854] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455705.560406619] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455705.560743223] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455705.560996466] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455705.561226479] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455705.561448990] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455707.557193159] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455707.557506070] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455707.557757990] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455707.557975309] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455707.558259489] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455707.558459478] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455707.558691121] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455707.558900981] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455707.559092524] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455707.559284519] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455707.559679909] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455707.560092548] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455707.560339768] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455707.560599322] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455707.560897355] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455707.561183618] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455709.557338459] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455709.557585890] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455709.557798594] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455709.558025656] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455709.558282092] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455709.558482663] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455709.558667746] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455709.558850820] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455709.559034139] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455709.559216926] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455709.559563555] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455709.559954296] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455709.560199830] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455709.560502645] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455709.560764948] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455709.561004215] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455711.558772846] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455711.559063568] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455711.559268652] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455711.559466227] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455711.559657270] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455711.559929932] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455711.560150297] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455711.560346303] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455711.560535530] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455711.560728070] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455711.561117201] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455711.561633038] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455711.561983052] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455711.562265426] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455711.562568743] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455711.562950244] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455713.557276668] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455713.557509945] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455713.557701572] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455713.558305169] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455713.558615840] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455713.558851661] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455713.559069606] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455713.559263735] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455713.559451619] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455713.559642179] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455713.559975619] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455713.560322197] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455713.560555290] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455713.560889387] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455713.561187207] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455713.561439212] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455715.557486260] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455715.557713486] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455715.557904047] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455715.558174103] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455715.558383012] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455715.558577357] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455715.558764625] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455715.558953207] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455715.559232145] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455715.559449946] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455715.559800339] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455715.560205542] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455715.560515885] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455715.560810043] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455715.561089371] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455715.561426821] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
-[INFO] [1797455717.558249769] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
-[INFO] [1797455717.558532568] [bayesian_learning_node]: predicted: big_table cafe_table kitchen_table moon_table    table  table_x <unknown>
-[INFO] [1797455717.558739575] [bayesian_learning_node]: actual big_table:        5        0        0        0        0        0        0
-[INFO] [1797455717.558937246] [bayesian_learning_node]: actual cafe_table:        1        5        0        0        0        0        0
-[INFO] [1797455717.559129649] [bayesian_learning_node]: actual kitchen_table:        0        0        0        0        0        0        1
-[INFO] [1797455717.559354417] [bayesian_learning_node]: actual moon_table:        0        0        0        0        0        0        1
-[INFO] [1797455717.559589343] [bayesian_learning_node]: actual table   :        0        0        0        0        3        0        0
-[INFO] [1797455717.559785394] [bayesian_learning_node]: actual table_x :        0        0        0        0        0        0        1
-[INFO] [1797455717.560071462] [bayesian_learning_node]: Accuracy = 0.765 (13/17)
-[INFO] [1797455717.560290450] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
-[INFO] [1797455717.560680042] [bayesian_learning_node]: LEARNED: learned_location(apple, kitchen_table)
-[INFO] [1797455717.561071786] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
-[INFO] [1797455717.561642859] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
-[INFO] [1797455717.562104901] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
-[INFO] [1797455717.562428080] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
-[INFO] [1797455717.562703017] [bayesian_learning_node]: LEARNED: learned_location(unicorn, moon_table)
+[INFO] [1797456117.741682361] [bayesian_learning_node]: Bayesian learning node ready.
+[INFO] [1797456119.732619343] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456119.732854373] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456119.733053225] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456119.733261302] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456119.733456860] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456119.733646479] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456119.733841288] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456119.734037114] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456119.734363428] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456119.734771742] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456119.735067779] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456119.735379257] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456121.732510032] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456121.732749607] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456121.732950470] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456121.733252129] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456121.733531011] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456121.733748413] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456121.733945245] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456121.734144620] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456121.734517495] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456121.734980342] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456121.735411217] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456121.735765870] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456123.732899104] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456123.733142813] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456123.733351515] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456123.733543575] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456123.733733635] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456123.733922555] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456123.734114041] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456123.734301320] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456123.734607627] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456123.735094913] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456123.735491940] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456123.735822071] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456125.732357980] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456125.732594680] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456125.732798790] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456125.732993429] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456125.733185563] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456125.733397636] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456125.733589422] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456125.733844342] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456125.734237457] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456125.734673526] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456125.734985986] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456125.735296230] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456127.732394558] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456127.732655455] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456127.732866409] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456127.733066619] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456127.733260714] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456127.733549568] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456127.733817853] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456127.734064404] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456127.734422312] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456127.734887923] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456127.735224529] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456127.735507231] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456129.733753569] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456129.734002090] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456129.734203522] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456129.734451396] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456129.734711113] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456129.735000404] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456129.735227654] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456129.735462630] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456129.735801821] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456129.736278300] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456129.736613684] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456129.736925836] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456131.732546940] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456131.732789510] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456131.732994328] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456131.733191470] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456131.733467892] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456131.733753614] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456131.733988898] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456131.734257881] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456131.734632463] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456131.735039729] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456131.735294940] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456131.735631217] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456133.732354426] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456133.732655715] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456133.732920379] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456133.733136409] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456133.733433076] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456133.733649650] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456133.733849787] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456133.734045235] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456133.734362987] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456133.734761958] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456133.735013171] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456133.735369485] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456135.732795954] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456135.733043073] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456135.733261320] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456135.733469768] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456135.733677036] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456135.733923704] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456135.734148425] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456135.734351158] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456135.734609307] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456135.734977416] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456135.735336793] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456135.735789774] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456137.734032458] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456137.734295081] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456137.734492653] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456137.734686983] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456137.734933548] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456137.735149866] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456137.735345448] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456137.735539808] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456137.735839388] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456137.736237970] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456137.736517974] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456137.736802707] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)
+[INFO] [1797456139.732942421] [bayesian_learning_node]: Confusion matrix (leave-one-out hold-out; rows=actual location, cols=predicted location)
+[INFO] [1797456139.733194476] [bayesian_learning_node]: predicted: big_table cafe_table    table  table_x <unknown>
+[INFO] [1797456139.733416098] [bayesian_learning_node]: actual big_table:        3        0        0        0        0
+[INFO] [1797456139.733614317] [bayesian_learning_node]: actual cafe_table:        1        3        0        0        0
+[INFO] [1797456139.733801506] [bayesian_learning_node]: actual table   :        0        0        2        0        0
+[INFO] [1797456139.733985678] [bayesian_learning_node]: actual table_x :        0        0        0        0        1
+[INFO] [1797456139.734175391] [bayesian_learning_node]: Accuracy = 0.800 (8/10)
+[INFO] [1797456139.734418324] [bayesian_learning_node]: Evaluation method: leave-one-out cross validation (each sample predicted by a model trained on the rest)
+[INFO] [1797456139.734819758] [bayesian_learning_node]: LEARNED: learned_location(beer, table)
+[INFO] [1797456139.735359111] [bayesian_learning_node]: LEARNED: learned_location(bowl, big_table)
+[INFO] [1797456139.735721915] [bayesian_learning_node]: LEARNED: learned_location(coke_can, cafe_table)
+[INFO] [1797456139.736005212] [bayesian_learning_node]: LEARNED: learned_location(spoon, table_x)

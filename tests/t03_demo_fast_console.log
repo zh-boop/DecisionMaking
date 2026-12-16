@@ -1,6 +1,0 @@
-======================================================
- T03 FAST DEMO - reuses running Gazebo + move_group
- 2026-12-17 05:18:30
-======================================================
-Checking prerequisites ...
-ERROR: /move_group missing. Start MoveIt first with t03_camera_test.sh.
