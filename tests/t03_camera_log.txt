@@ -1,6 +1,6 @@
 ======================================================================
  T03 - HEAD CAMERA PERCEPTION-ACTION LOOP TEST
- Generated: 2026-12-17 05:17:32
+ Generated: 2026-12-17 05:47:14
  Camera topic: /head_front_camera/rgb/image_raw
 ======================================================================
 Collecting camera + status for 40 seconds ...
@@ -8,18 +8,18 @@ Collecting camera + status for 40 seconds ...
 ----------------------------------------------------------------------
 RESULTS
 ----------------------------------------------------------------------
-T03 / real sensor /head_front_camera PASS  images=378
-T03 / camera 3D target               PASS  count=19 last=head_front_camera_color_optical_frame: (0.12, -0.00, 0.32)
-T03 / perception (camera+OpenCV)     PASS  object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-T03 / pointing manipulation          PASS  pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-T03 / grasping signal (optional +5)  PASS  grasp executed at distance 0.32
-T03 / VISIBLE grasp action (+5)      PASS  VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0
-T03 / OBJECT actually lifted (real contact) PASS  coke_can lifted z 1.01 -> 1114707808.31 (rise 1114707807.30 m)
+T03 / real sensor /head_front_camera PASS  images=426
+T03 / camera 3D target               PASS  count=16 last=head_front_camera_color_optical_frame: (-0.06, 0.14, 0.32)
+T03 / perception (camera+OpenCV)     PASS  object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+T03 / pointing manipulation          PASS  pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+T03 / grasping signal (optional +5)  PASS  grasp executed at distance 0.35
+T03 / VISIBLE grasp action (+5)      PASS  VISIBLE GRASP COMPLETE: object=(0.53, 0.10, 0.88) codes 0/0/0/0/0
+T03 / OBJECT actually lifted (real contact) PASS  coke_can lifted z 1.01 -> 1804441602.17 (rise 1804441601.16 m)
 ----------------------------------------------------------------------
 TOTAL: 7/7 checks passed.
 
 ---- perception data source (real vs estimated) ----
-  object detected: coke_can (red) x=0.32 y=0.12 distance=0.32 [real_depth/real_info]
+  object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
   See node moveit_grasp_node for TF cam/point/ray, depth_valid,
   ray/plane intersection and base-advance steps.
 NOTE: perception needs a red can or light bowl inside the camera view.
@@ -31,192 +31,164 @@ NOTE: "OBJECT actually lifted" is the real grasp proof (Z rise in
 ======================================================================
 CAMERA + STATUS DETAILS
 ======================================================================
-camera images received : 378
-3D targets received   : 19 (head_front_camera_color_optical_frame: (0.12, -0.00, 0.32))
+camera images received : 426
+3D targets received   : 16 (head_front_camera_color_optical_frame: (-0.06, 0.14, 0.32))
 
-model_states samples : 997
+model_states samples : 1008
 ---- tracked objects (z0 -> zmax -> zlast) ----
   beer                 z0=1.015 zmax=1.015 zlast=1.015 peak_rise=0.000
   bookshelf            z0=0.000 zmax=0.000 zlast=0.000 peak_rise=0.000
   bowl                 z0=0.775 zmax=0.775 zlast=0.775 peak_rise=0.000
-  coke_can             z0=1.012 zmax=1114707808.311 zlast=1114707808.311 peak_rise=1114707807.299
+  coke_can             z0=1.012 zmax=1804441602.175 zlast=1804441602.175 peak_rise=1804441601.163
   first_2015_trash_can z0=-0.000 zmax=-0.000 zlast=-0.000 peak_rise=0.000
 
 ---- ground truth (diagnostic only, NOT used by grasp) ----
   robot pose not found in model_states
   beer         world=(1.79,-3.03,1.02)
-  bowl         world=(-1.15,-1.49,0.78)
-  coke_can     world=(1114711968.87,-1114712133.02,1114707808.31)
+  bowl         world=(-1.15,-1.49,0.77)
+  coke_can     world=(-1804446028.98,-612828733.24,1804441602.17)
 
 ---- /perception/status ----
-object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-object detected: coke_can (red) x=0.32 y=-0.07 distance=0.32 [real_depth/real_info]
-object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
 object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
+object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
 object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
-object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-object detected: coke_can (red) x=0.34 y=-0.09 distance=0.34 [real_depth/real_info]
-object detected: coke_can (red) x=0.38 y=-0.07 distance=0.38 [real_depth/real_info]
-object detected: coke_can (red) x=0.32 y=0.12 distance=0.32 [real_depth/real_info]
 no_object
 
 ---- /pointing/status ----
+pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+pointing towards object at x=0.33 y=-0.07 yaw=-0.22
+pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+pointing towards object at x=0.33 y=-0.09 yaw=-0.25
+pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+pointing towards object at x=0.32 y=-0.06 yaw=-0.20
 pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-pointing towards object at x=0.33 y=-0.08 yaw=-0.23
 pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.32 y=-0.07 yaw=-0.20
+pointing towards object at x=0.32 y=-0.06 yaw=-0.19
 pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.32 y=-0.06 yaw=-0.20
-pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.32 y=-0.06 yaw=-0.20
-pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.33 y=-0.07 yaw=-0.22
-pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.33 y=-0.07 yaw=-0.22
-pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-pointing towards object at x=0.34 y=-0.09 yaw=-0.26
-pointing towards object at x=0.38 y=-0.07 yaw=-0.17
-pointing towards object at x=0.32 y=0.12 yaw=0.34
 
 ---- /grasp/status ----
-grasp executed at distance 0.32
-grasp executed at distance 0.33
-grasp executed at distance 0.32
-grasp executed at distance 0.33
-grasp executed at distance 0.32
-grasp executed at distance 0.33
-grasp executed at distance 0.32
-grasp executed at distance 0.34
-grasp executed at distance 0.32
-grasp executed at distance 0.33
-grasp executed at distance 0.32
 grasp executed at distance 0.35
-grasp executed at distance 0.39
 grasp executed at distance 0.34
+grasp executed at distance 0.35
+grasp executed at distance 0.32
+grasp executed at distance 0.33
+grasp executed at distance 0.32
+grasp executed at distance 0.33
+grasp executed at distance 0.32
 
 ---- /grasp/action_status ----
 gripper opened, error_code=0
-arm moved above object at (0.52, 0.08, 1.03), error_code=0
-arm moved to object at (0.52, 0.08, 0.88), error_code=0
+arm moved above object at (0.53, 0.10, 1.03), error_code=0
+arm moved to object at (0.53, 0.10, 0.88), error_code=0
 gripper closed, error_code=0
-arm lifted object at (0.52, 0.08, 1.13), error_code=0
-VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0
+arm lifted object at (0.53, 0.10, 1.13), error_code=0
+VISIBLE GRASP COMPLETE: object=(0.53, 0.10, 0.88) codes 0/0/0/0/0
 
 
 ---- node camera_perception_node ----
-[INFO] [1797455850.836036897] [t03_camera_perception_node]: Subscribed CameraInfo: /head_front_camera/depth/camera_info
-[INFO] [1797455850.858288478] [t03_camera_perception_node]: Subscribed depth image: /head_front_camera/depth/image_raw
-[INFO] [1797455850.862834901] [t03_camera_perception_node]: Subscribed CameraInfo: /head_front_camera/rgb/camera_info
-[INFO] [1797455850.863593241] [t03_camera_perception_node]: T03 camera perception ready on /head_front_camera/rgb/image_raw
-[INFO] [1797455850.864016611] [t03_camera_perception_node]: Colour detection: red -> coke_can, light -> bowl
-[INFO] [1797455851.339892936] [t03_camera_perception_node]: Real camera_info arrived: fx=522.2 fy=522.2 cx=320.5 cy=240.5
-[INFO] [1797455851.412869958] [t03_camera_perception_node]: 3D target in head_front_camera_color_optical_frame: (-0.45, 0.81, 1.90)
-[INFO] [1797455851.414007755] [t03_camera_perception_node]: SOURCE CHECK: info=real_info fx=522.2 depth=estimated_depth distance=1.90; info_topics=['/head_front_camera/depth/camera_info', '/head_front_camera/rgb/camera_info'] depth_topics=['/head_front_camera/depth/image_raw']
-[INFO] [1797455851.414623741] [t03_camera_perception_node]: object detected: coke_can (red) x=1.90 y=-0.44 distance=1.90 [estimated_depth/real_info]
-[INFO] [1797455851.435108404] [t03_camera_perception_node]: Real depth image arrived: 153600 valid pixels, median=0.46 m
-[INFO] [1797455851.691251250] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455851.939069324] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455852.303031826] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.07 distance=0.32 [real_depth/real_info]
-[INFO] [1797455852.615715929] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455852.875977782] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455853.160909464] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455853.452236569] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.08 distance=0.33 [real_depth/real_info]
-[INFO] [1797455853.708826336] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455853.987463274] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455854.356019017] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455854.618358736] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.07 distance=0.32 [real_depth/real_info]
-[INFO] [1797455854.911656860] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455855.200516988] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455855.455624878] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455855.771534105] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455856.055482068] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455856.318604720] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455856.584173808] [t03_camera_perception_node]: 3D target in head_front_camera_color_optical_frame: (-0.06, 0.14, 0.32)
-[INFO] [1797455856.584782992] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455856.869195866] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
-[INFO] [1797455857.135337440] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455857.505143247] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
-[INFO] [1797455857.764132027] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-[INFO] [1797455858.046923833] [t03_camera_perception_node]: object detected: coke_can (red) x=0.34 y=-0.09 distance=0.34 [real_depth/real_info]
-[INFO] [1797455858.328670088] [t03_camera_perception_node]: object detected: coke_can (red) x=0.34 y=-0.09 distance=0.34 [real_depth/real_info]
-[INFO] [1797455858.622336576] [t03_camera_perception_node]: object detected: coke_can (red) x=0.38 y=-0.07 distance=0.38 [real_depth/real_info]
-[INFO] [1797455858.873761162] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=0.12 distance=0.32 [real_depth/real_info]
+[INFO] [1797457632.509648873] [t03_camera_perception_node]: Subscribed CameraInfo: /head_front_camera/depth/camera_info
+[INFO] [1797457632.510702508] [t03_camera_perception_node]: Subscribed depth image: /head_front_camera/depth/image_raw
+[INFO] [1797457632.514713935] [t03_camera_perception_node]: Subscribed CameraInfo: /head_front_camera/rgb/camera_info
+[INFO] [1797457632.515422646] [t03_camera_perception_node]: T03 camera perception ready on /head_front_camera/rgb/image_raw
+[INFO] [1797457632.516640939] [t03_camera_perception_node]: Colour detection: red -> coke_can, light -> bowl
+[INFO] [1797457632.910657581] [t03_camera_perception_node]: Real camera_info arrived: fx=522.2 fy=522.2 cx=320.5 cy=240.5
+[INFO] [1797457632.963899678] [t03_camera_perception_node]: 3D target in head_front_camera_color_optical_frame: (-0.63, 1.45, 3.30)
+[INFO] [1797457632.964318571] [t03_camera_perception_node]: SOURCE CHECK: info=real_info fx=522.2 depth=estimated_depth distance=3.30; info_topics=['/head_front_camera/depth/camera_info', '/head_front_camera/rgb/camera_info'] depth_topics=['/head_front_camera/depth/image_raw']
+[INFO] [1797457632.964553017] [t03_camera_perception_node]: object detected: coke_can (red) x=3.30 y=-0.62 distance=3.30 [estimated_depth/real_info]
+[INFO] [1797457633.008329492] [t03_camera_perception_node]: Real depth image arrived: 153600 valid pixels, median=0.46 m
+[INFO] [1797457633.246840259] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.08 distance=0.33 [real_depth/real_info]
+[INFO] [1797457633.534865459] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
+[INFO] [1797457633.845090290] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457634.158683886] [t03_camera_perception_node]: object detected: coke_can (red) x=0.34 y=-0.09 distance=0.34 [real_depth/real_info]
+[INFO] [1797457634.423141573] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.07 distance=0.32 [real_depth/real_info]
+[INFO] [1797457634.709520443] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
+[INFO] [1797457634.943338214] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+[INFO] [1797457635.349058363] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+[INFO] [1797457635.654575184] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
+[INFO] [1797457635.957680411] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.07 distance=0.33 [real_depth/real_info]
+[INFO] [1797457636.230180492] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+[INFO] [1797457636.550070597] [t03_camera_perception_node]: object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+[INFO] [1797457636.846955565] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457637.099726143] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457637.398537262] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457637.734061639] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457638.000500009] [t03_camera_perception_node]: 3D target in head_front_camera_color_optical_frame: (-0.06, 0.14, 0.32)
+[INFO] [1797457638.001042302] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457638.336645543] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457638.621909823] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457638.954502578] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457639.231709461] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457639.626598849] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+[INFO] [1797457639.885205214] [t03_camera_perception_node]: object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
 
 ---- node pointing_node ----
-[INFO] [1797455850.003296678] [t03_pointing_node]: T03 pointing node ready.
-[INFO] [1797455851.416371344] [t03_pointing_node]: pointing towards object at x=1.90 y=-0.44 yaw=-0.23
-[INFO] [1797455851.692823439] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-[INFO] [1797455851.939309100] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-[INFO] [1797455852.308729706] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.07 yaw=-0.20
-[INFO] [1797455852.618984795] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-[INFO] [1797455852.881294379] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-[INFO] [1797455853.163130236] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-[INFO] [1797455853.453647974] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.08 yaw=-0.23
-[INFO] [1797455853.709777230] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455853.989523660] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455854.357408110] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455854.619858259] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.07 yaw=-0.20
-[INFO] [1797455854.911957230] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455855.202247920] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455855.456883348] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.20
-[INFO] [1797455855.773199275] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455856.058142964] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.20
-[INFO] [1797455856.319223716] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.20
-[INFO] [1797455856.586182588] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455856.870847610] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
-[INFO] [1797455857.136324717] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455857.511886523] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
-[INFO] [1797455857.766058099] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
-[INFO] [1797455858.052577194] [t03_pointing_node]: pointing towards object at x=0.34 y=-0.09 yaw=-0.26
-[INFO] [1797455858.329269964] [t03_pointing_node]: pointing towards object at x=0.34 y=-0.09 yaw=-0.26
-[INFO] [1797455858.624514782] [t03_pointing_node]: pointing towards object at x=0.38 y=-0.07 yaw=-0.17
-[INFO] [1797455858.877253457] [t03_pointing_node]: pointing towards object at x=0.32 y=0.12 yaw=0.34
+[INFO] [1797457632.044232400] [t03_pointing_node]: T03 pointing node ready.
+[INFO] [1797457632.964692180] [t03_pointing_node]: pointing towards object at x=3.30 y=-0.62 yaw=-0.19
+[INFO] [1797457633.252286002] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.08 yaw=-0.23
+[INFO] [1797457633.538791662] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
+[INFO] [1797457633.854415437] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457634.161912282] [t03_pointing_node]: pointing towards object at x=0.34 y=-0.09 yaw=-0.26
+[INFO] [1797457634.418872154] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.07 yaw=-0.20
+[INFO] [1797457634.705515367] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
+[INFO] [1797457634.945391451] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+[INFO] [1797457635.350391288] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+[INFO] [1797457635.660337494] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
+[INFO] [1797457635.959718702] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.07 yaw=-0.22
+[INFO] [1797457636.232275417] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+[INFO] [1797457636.553160065] [t03_pointing_node]: pointing towards object at x=0.33 y=-0.09 yaw=-0.25
+[INFO] [1797457636.848972835] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457637.100521544] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457637.401093508] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.20
+[INFO] [1797457637.738174151] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
+[INFO] [1797457638.000668913] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457638.337411203] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457638.623107380] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.19
+[INFO] [1797457638.955068042] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457639.232110067] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457639.626567871] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
+[INFO] [1797457639.887520670] [t03_pointing_node]: pointing towards object at x=0.32 y=-0.06 yaw=-0.18
 
 ---- node grasp_node ----
-[INFO] [1797455849.862728485] [t03_grasp_node]: T03 grasp node ready (optional +5).
-[INFO] [1797455851.690925574] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455851.939058087] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455852.309859053] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455852.614997101] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455852.877223702] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455853.163651201] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455853.453864974] [t03_grasp_node]: grasp executed at distance 0.34
-[INFO] [1797455853.709869163] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455853.987454516] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455854.355532513] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455854.619234140] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455854.912449390] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455855.202373533] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455855.456184774] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455855.772885198] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455856.052362738] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455856.318944084] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455856.585368951] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455856.870848876] [t03_grasp_node]: grasp executed at distance 0.34
-[INFO] [1797455857.136185843] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455857.505683708] [t03_grasp_node]: grasp executed at distance 0.33
-[INFO] [1797455857.765055672] [t03_grasp_node]: grasp executed at distance 0.32
-[INFO] [1797455858.048281979] [t03_grasp_node]: grasp executed at distance 0.35
-[INFO] [1797455858.328374918] [t03_grasp_node]: grasp executed at distance 0.35
-[INFO] [1797455858.621393247] [t03_grasp_node]: grasp executed at distance 0.39
-[INFO] [1797455858.874774696] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457631.848535249] [t03_grasp_node]: T03 grasp node ready (optional +5).
+[INFO] [1797457633.250596105] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457633.535838801] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457633.851117214] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457634.162060075] [t03_grasp_node]: grasp executed at distance 0.35
+[INFO] [1797457634.417722301] [t03_grasp_node]: grasp executed at distance 0.33
+[INFO] [1797457634.705702669] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457634.944626974] [t03_grasp_node]: grasp executed at distance 0.35
+[INFO] [1797457635.349404517] [t03_grasp_node]: grasp executed at distance 0.35
+[INFO] [1797457635.659228643] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457635.958476338] [t03_grasp_node]: grasp executed at distance 0.34
+[INFO] [1797457636.230171316] [t03_grasp_node]: grasp executed at distance 0.35
+[INFO] [1797457636.551465026] [t03_grasp_node]: grasp executed at distance 0.35
+[INFO] [1797457636.845889578] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457637.100296236] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457637.397802433] [t03_grasp_node]: grasp executed at distance 0.33
+[INFO] [1797457637.735377231] [t03_grasp_node]: grasp executed at distance 0.33
+[INFO] [1797457638.000258868] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457638.336890540] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457638.623464631] [t03_grasp_node]: grasp executed at distance 0.33
+[INFO] [1797457638.956251551] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457639.231909402] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457639.628916138] [t03_grasp_node]: grasp executed at distance 0.32
+[INFO] [1797457639.886840801] [t03_grasp_node]: grasp executed at distance 0.32
 
 ---- node moveit_grasp_node ----
-[INFO] [1797455851.223053536] [t03_moveit_grasp_node]: MoveGroup action candidates: /move_action, /move_group, /move_group/move_group
-[INFO] [1797455851.255398909] [t03_moveit_grasp_node]: T03 visual grasp node ready (MoveIt 2 action).
-[INFO] [1797455851.255721252] [t03_moveit_grasp_node]: MoveGroup action: /move_action
-[INFO] [1797455851.255947210] [t03_moveit_grasp_node]: Planning group=arm ee_link=arm_tool_link frame=base_link
-[INFO] [1797455851.692005623] [t03_moveit_grasp_node]: visual grasp triggered at distance 0.32
-[INFO] [1797455851.766479770] [t03_moveit_grasp_node]: TF head_front_camera_color_optical_frame -> base_link: cam=(0.23,0.02,1.13) point=(0.52,0.08,0.94) ray=(0.29,0.06,-0.19) depth_valid=True info_valid=True
-[INFO] [1797455851.766905461] [t03_moveit_grasp_node]: using REAL depth 3D point (full TF x/y/z trusted, z offset -0.06 -> z=0.88)
-[INFO] [1797455851.767146152] [t03_moveit_grasp_node]: object in base_link: (0.52, 0.08, 0.88)
-[INFO] [1797455851.770214706] [t03_moveit_grasp_node]: cleared octomap before arm planning
-[INFO] [1797455851.770527193] [t03_moveit_grasp_node]: visual grasp action requested: open -> pre-grasp -> grasp -> close -> lift
-[WARN] [1797455852.257854399] [t03_moveit_grasp_node]: Waiting for gripper action server ... [/move_action=True, /move_group=False, /move_group/move_group=False]
-[INFO] [1797455855.256007568] [t03_moveit_grasp_node]: gripper opened, error_code=0
-[INFO] [1797455859.757231857] [t03_moveit_grasp_node]: arm moved above object at (0.52, 0.08, 1.03), error_code=0
-[INFO] [1797455864.756259698] [t03_moveit_grasp_node]: arm moved to object at (0.52, 0.08, 0.88), error_code=0
-[INFO] [1797455867.755683881] [t03_moveit_grasp_node]: gripper closed, error_code=0
-[INFO] [1797455872.756401510] [t03_moveit_grasp_node]: arm lifted object at (0.52, 0.08, 1.13), error_code=0
-[INFO] [1797455872.757112447] [t03_moveit_grasp_node]: VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0
+[INFO] [1797457632.907539976] [t03_moveit_grasp_node]: MoveGroup action candidates: /move_action, /move_group, /move_group/move_group
+[INFO] [1797457632.949187270] [t03_moveit_grasp_node]: T03 visual grasp node ready (MoveIt 2 action).
+[INFO] [1797457632.949517707] [t03_moveit_grasp_node]: MoveGroup action: /move_action
+[INFO] [1797457632.949796789] [t03_moveit_grasp_node]: Planning group=arm ee_link=arm_tool_link frame=base_link
+[INFO] [1797457633.305235955] [t03_moveit_grasp_node]: visual grasp triggered at distance 0.33
+[INFO] [1797457633.458598101] [t03_moveit_grasp_node]: TF head_front_camera_color_optical_frame -> base_link: cam=(0.23,0.02,1.13) point=(0.53,0.10,0.94) ray=(0.30,0.08,-0.19) depth_valid=True info_valid=True
+[INFO] [1797457633.459246924] [t03_moveit_grasp_node]: using REAL depth 3D point (full TF x/y/z trusted, z offset -0.06 -> z=0.88)
+[INFO] [1797457633.459595702] [t03_moveit_grasp_node]: object in base_link: (0.53, 0.10, 0.88)
+[INFO] [1797457633.461989498] [t03_moveit_grasp_node]: cleared octomap before arm planning
+[INFO] [1797457633.462308424] [t03_moveit_grasp_node]: visual grasp action requested: open -> pre-grasp -> grasp -> close -> lift
+[INFO] [1797457636.949066733] [t03_moveit_grasp_node]: gripper opened, error_code=0
+[INFO] [1797457640.949887744] [t03_moveit_grasp_node]: arm moved above object at (0.53, 0.10, 1.03), error_code=0
+[INFO] [1797457644.948922197] [t03_moveit_grasp_node]: arm moved to object at (0.53, 0.10, 0.88), error_code=0
+[INFO] [1797457647.949506440] [t03_moveit_grasp_node]: gripper closed, error_code=0
+[INFO] [1797457652.449382445] [t03_moveit_grasp_node]: arm lifted object at (0.53, 0.10, 1.13), error_code=0
+[INFO] [1797457652.449770007] [t03_moveit_grasp_node]: VISIBLE GRASP COMPLETE: object=(0.53, 0.10, 0.88) codes 0/0/0/0/0

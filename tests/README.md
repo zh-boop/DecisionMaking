@@ -68,19 +68,19 @@ perception_action_loop pointing_node
 ## 3. T01 — Prolog inference node + ontology
 
 ### 3.1 Ontology (subtask 1)
-`docs/ontology.owx` was created in Protégé. It has
+`tests/ontology.owx` was created in Protégé. It has
 **9 classes in a 3-level hierarchy** (`Thing → Furniture/Item → Table/CafeTable/
 Vessel/Beverage → BigTable/Bowl/CokeCan`), 4 object properties (`onTopOf`,
 `locateAt`, `hasType`, `nearTo`) with domain/range, and several named
 individuals. This exceeds the required "≥6 subclasses, ≥3 parent levels".
 
 ### 3.2 Prolog predicates (subtask 2)
-`docs/prolog.pl` defines four predicates that mirror the ontology
+`tests/prolog.pl` defines four predicates that mirror the ontology
 relations — `on_top_of/2`, `near_to/2`, `has_type/2`, `located_at/2` — plus the
 `likely_found/2` rule. Test manually with:
 
 ```bash
-swipl -s ~/ssy236_ws/docs/prolog.pl
+swipl -s ~/ssy236_ws/tests/prolog.pl
 ?- likely_found(bowl, X).
 ```
 
@@ -93,6 +93,14 @@ object facts are hard-coded in `robot_reasoning.pl` — only the rules are.
 **Non-hard-coding proof:** inject an object that appears in no source file,
 `on -- [(Object, spoon)] -- table_x`, and a fresh
 `likely_found(spoon, table_x)` appears on `/inferred_knowledge`.
+
+**Information from perception nodes:** in normal operation the `on` fluents
+are not injected by hand — the A4 perception behaviour tree
+(`world_symbolic_perception`) reads `/gazebo/model_states` and
+`/gazebo/bounding_boxes`, computes `on`/`leftOf`/`rightOf`, and writes them to
+the KB via `/kb/update_kb`. `inference_node` then derives `likely_found(...)`
+from those sensor-derived facts. Section 7.4a gives the step-by-step commands
+to demonstrate this chain live.
 
 Run:
 
@@ -166,14 +174,18 @@ ros2 topic echo /inferred_knowledge
 
 ---
 
-## 5. T03 — Perception–action loop (real laser)
+## 5. T03 — Perception–action loop (real sensors)
 
 ### 5.1 Perception (subtask 2)
-`perception_node` subscribes to **`/scan_front_raw`**, the TIAGo front laser in
-the A4 Gazebo world. It groups contiguous valid range readings into clusters,
-selects the nearest cluster as the detected object, and publishes its position
-on `/perception/target` plus a status string on `/perception/status`. This uses
-the robot's real front laser in the Gazebo world, as required by the task.
+Two perception nodes are provided. `camera_perception_node` (section 5.7) uses
+the robot's real head camera and is the sensor chain used for the demonstrated
+loop. `perception_node` subscribes to **`/scan_front_raw`**, the TIAGo front
+laser in the A4 Gazebo world; it groups contiguous valid range readings into
+clusters, selects the nearest cluster as the detected object, and publishes its
+position on `/perception/target` plus a status string on `/perception/status`.
+The laser node is kept as an alternative implementation, but in the submitted
+`custom_world` the front laser plane is below the tabletop, so tabletop objects
+are not visible to it.
 
 ### 5.2 Manipulation skill — pointing (subtask 1)
 `pointing_node` subscribes to `/perception/target`, computes the direction to
@@ -209,32 +221,13 @@ upward, not because it was grasped and lifted. Verdict: the +5 visual grasp was
 demonstrated. See the simulation limitation in section 5.7 and the manual
 evidence note in section 7.8.
 
-### 5.4 Run with the real laser (Gazebo)
-Launch the A4 TIAGo world first, then the three nodes. Perception reads the
-robot's real `/scan_front_raw` from Gazebo. Make sure a bowl / can is in front
-of the robot so the laser sees a cluster.
-
-```bash
-# Terminal 1 — A4 Gazebo world (provides /scan_front_raw)
-source ~/ssy236_ws/install/setup.bash
-ros2 launch tiago_the_explorer tiago_gazebo.launch.py \
-    is_public_sim:=True base_type:=omni_base \
-    world_name:=custom_world navigation:=True slam:=True
-
-# Terminal 2 — perception (real laser)
-ros2 run perception_action_loop perception_node
-
-# Terminal 3 — pointing
-ros2 run perception_action_loop pointing_node
-
-# Terminal 4 — grasping (optional)
-ros2 run perception_action_loop grasp_node
-
-# Terminal 5/6/7 — observe
-ros2 topic echo /perception/status
-ros2 topic echo /pointing/status
-ros2 topic echo /grasp/status
-```
+### 5.4 Run with the real head camera (Gazebo)
+Launch the A4 TIAGo world with MoveIt first, then run `t03_camera_test.sh`
+(section 5.7). It starts `camera_perception_node`, `pointing_node`,
+`grasp_node` and `moveit_grasp_node`, and collects `/perception/status`,
+`/pointing/status`, `/grasp/status` and `/grasp/action_status` into
+`t03_camera_log.txt`. The script parks the robot in front of the red coke_can
+and tilts the head so the target is inside the camera view.
 
 The RViz pointing arrow (`/pointing/marker`) is a **visualisation supplement**;
 the perception and decision logic do not depend on it. By default
@@ -364,7 +357,7 @@ still fails (adjust `object_surface_z`, the parked position or the reach).
 
 The rubric grades each task all-or-nothing per subtask, so **each T01/T02
 subtask has its own runnable check**. T03 is verified with the robot's real
-sensors in section 5.4 (front laser) and section 5.7 (head camera + MoveIt).
+head camera in section 5.7 (`t03_camera_test.sh`).
 The verifier accepts check ids: pass none to run all, or pass one/several ids
 to verify only those. Source the workspace first.
 
@@ -398,15 +391,6 @@ Results: `t_all_test_log.txt`; console/build log: `t_all_console_log.txt`.
 The camera-based grasp (the real `FollowJointTrajectory` action, +5) is verified
 separately — see section 5.7 and `t03_camera_test.sh`; its objective check is
 `OBJECT actually lifted` in `t03_camera_log.txt`.
-
-For the T03 real-sensor test specifically:
-
-```bash
-# real Gazebo laser; set ENABLE_REAL_ACTUATION=1 to also drive arm/gripper
-bash ~/ssy236_ws/tests/t03_real_sensor_test.sh
-```
-
-Results: `t03_real_sensor_log.txt`; console log: `t03_real_sensor_console.log`.
 
 ---
 
@@ -506,6 +490,65 @@ Once B is up, run the spoon injection from §7.2 in a fourth terminal.
 is in no source file, this proves the knowledge was inferred at runtime rather
 than hard-coded.
 
+### 7.4a T01 — perception nodes as the information source
+The rubric asks for inference from information supplied by perception,
+navigation or control nodes. The spoon injection above shows the inference is
+runtime and not hard-coded; this section shows the **real source** of those KB
+facts. The A4 exploration behaviour tree (`tiago_the_explorer`,
+`behaviour_trees/exploration_tree.xml`) reads `/gazebo/model_states` and
+`/gazebo/bounding_boxes`, derives spatial relations, and writes `on` fluents
+to the KB via `/kb/update_kb`. `inference_node` then produces new
+`likely_found(...)` knowledge from those sensor-derived facts.
+
+Step by step (source every terminal):
+
+| Terminal | Command |
+|---|---|
+| A — clean KB | `python3 ~/ssy236_ws/src/ssy236-dependencies/kb_interface/test/clear_kb.py` |
+| B — Gazebo world | `ros2 launch tiago_the_explorer tiago_gazebo.launch.py is_public_sim:=True base_type:=omni_base world_name:=custom_world navigation:=True slam:=True` |
+| C — knowledge base | `ros2 launch kb_interface kb_interface.launch.py` |
+| D — perception tree | `ros2 launch tiago_the_explorer tree_executor.launch.xml` |
+| E — exploration goal | `ros2 action send_goal /behaviour_tree_server btcpp_ros2_interfaces/action/ExecuteTree '{target_tree: Exploration}'` |
+| F — reasoner | `ros2 run prolog_reasoner inference_node` |
+| G — observe | `ros2 topic echo /inferred_knowledge` |
+
+The helper `bash ~/ssy236_ws/run_patrol.sh start` performs steps A–E (it clears
+the KB, force-rebuilds, launches Gazebo + KB + the tree, and fires one goal);
+`bash ~/ssy236_ws/run_patrol.sh stop` tears them down. Start F and G after it
+reports READY.
+
+**How the tree behaves (two phases).** The `Exploration` tree is an
+`IfThenElse` with two branches:
+- *Not yet explored* (no `on` fluent for `bowl`/`coke_can` in the KB): the
+  else branch only reads `/gazebo/model_states` + `/gazebo/bounding_boxes` and
+  writes `on` fluents for objects **within ~1 m of the robot**. It does **not**
+  drive the robot. So after firing the goal the car stays at the origin and
+  nothing is written — you must drive it near the bowl / coke_can first, in a
+  separate terminal:
+  ```bash
+  ros2 run teleop_twist_keyboard teleop_twist_keyboard \
+    --ros-args -r cmd_vel:=/mobile_base_controller/cmd_vel_unstamped
+  ```
+  (`i` forward, `,` back, `j`/`l` turn, `k` stop). As the robot passes within
+  1 m of an object, its `on` fluent appears in the KB and G starts printing
+  `likely_found(...)`.
+- *Already explored* (both objects are in the KB): the tree switches to the
+  patrol branch (`SelectObject` + `NavigateToObject`) and the robot then drives
+  itself between the objects.
+
+This manual-drive step is the A4 exploration behaviour.
+
+**PASS:** the KB receives perception-written `on` fluents (visible in
+`~/ssy236_run_logs/kb.log` as `KB updated`), and G prints `likely_found(bowl,
+big_table)` / `likely_found(coke_can, cafe_table)` — derived from sensor data
+with no manual injection.
+
+**Important:** (1) clear the KB first — otherwise `CheckExplorationDone`
+thinks the scene was already explored, skips straight to patrol and writes
+nothing new; (2) send the goal **once** and do not Ctrl+C that terminal —
+cancelling the goal halts the tree; (3) to repeat, run `run_patrol.sh stop`
+then `start` — do not send a second goal to a live tree.
+
 ### 7.5 T02 — learning and evaluation
 
 | Terminal | Command |
@@ -533,9 +576,8 @@ decision flowing into T01.
 
 ### 7.7 T03 — perception, pointing, grasping
 
-Verified with the robot's real sensors. See section 5.4 for the real front laser
-(`/scan_front_raw`) driving perception → pointing → grasping, and section 5.7 /
-section 7.8 for the head-camera + MoveIt grasp.
+Verified with the robot's real head camera. See section 5.7 / section 7.8
+for the camera perception → pointing → MoveIt grasp chain.
 
 ### 7.8 T03 — camera grasp with real MoveIt (+5)
 

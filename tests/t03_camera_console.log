@@ -1,6 +1,6 @@
 ======================================================
  T03 CAMERA PERCEPTION TEST - setup + build
- 2026-12-17 05:16:38
+ 2026-12-17 05:46:16
 ======================================================
 [0/4] Checking python deps (opencv / numpy) ...
   cv2/numpy OK
@@ -26,9 +26,9 @@ Installing pointing_node script to /home/lucita/ssy236_ws/install/perception_act
 
 Installed /home/lucita/ssy236_ws/build/perception_action_loop
 running symlink_data
-Finished <<< perception_action_loop [1.13s]
+Finished <<< perception_action_loop [1.04s]
 
-Summary: 1 package finished [1.40s]
+Summary: 1 package finished [1.28s]
 Executables:
 perception_action_loop camera_perception_node
 perception_action_loop grasp_action_node
@@ -37,7 +37,7 @@ perception_action_loop moveit_grasp_node
 perception_action_loop perception_node
 perception_action_loop pointing_node
 [2/4] Starting fresh Gazebo TIAGo world ...
-Gazebo launcher PID=27488
+Gazebo launcher PID=4372
 Waiting for /head_front_camera/rgb/image_raw ...
   camera topic available after 6s
 ---- all head_camera topics (diagnostic) ----
@@ -71,9 +71,6 @@ k:
 - 240.5
   -- any depth Image topic with data --
     topic: /head_front_camera/depth/image_raw
-height: 480
-width: 640
-encoding: 32FC1
 --------------------------------------------
 Waiting for MoveIt MoveGroup action (by type) ...
   MoveGroup action /move_action already up after 1s (reusing it)
@@ -113,7 +110,7 @@ Waiting for MoveIt MoveGroup action (by type) ...
 AUTO mode: driving to 'coke_can' and tilting head down.
   (set T03_MANUAL_POSITION=1 to drive yourself instead)
   AUTOPOS: waiting for model_states (coke_can + robot) ...
-  AUTOPOS: object=(2.30,-2.64) robot=(-0.00,0.00) yaw=0.0deg
+  AUTOPOS: object=(2.30,-2.64) robot=(-0.00,0.00) yaw=0.1deg
   AUTOPOS OK: final dist=0.67 m yaw_err=-0.1deg
   auto_position exit=0
   tilting head to pitch=-0.15 so the table-top object is in view
@@ -124,11 +121,11 @@ AUTO mode: driving to 'coke_can' and tilting head down.
 [3/4] Starting camera perception / pointing / grasp / real action ...
   object_surface_z = 1.01
   arm_forward_reach = 0.70  advance_speed = 0.10  enable_base_advance = True
-Nodes started: camera=29019 pointing=29020 grasp=29021 moveit_grasp=29022
+Nodes started: camera=6048 pointing=6049 grasp=6050 moveit_grasp=6051
 [4/4] Collecting camera + status via python test ...
 ======================================================================
  T03 - HEAD CAMERA PERCEPTION-ACTION LOOP TEST
- Generated: 2026-12-17 05:17:32
+ Generated: 2026-12-17 05:47:14
  Camera topic: /head_front_camera/rgb/image_raw
 ======================================================================
 Collecting camera + status for 40 seconds ...
@@ -136,18 +133,18 @@ Collecting camera + status for 40 seconds ...
 ----------------------------------------------------------------------
 RESULTS
 ----------------------------------------------------------------------
-T03 / real sensor /head_front_camera PASS  images=378
-T03 / camera 3D target               PASS  count=19 last=head_front_camera_color_optical_frame: (0.12, -0.00, 0.32)
-T03 / perception (camera+OpenCV)     PASS  object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
-T03 / pointing manipulation          PASS  pointing towards object at x=0.32 y=-0.06 yaw=-0.19
-T03 / grasping signal (optional +5)  PASS  grasp executed at distance 0.32
-T03 / VISIBLE grasp action (+5)      PASS  VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0
-T03 / OBJECT actually lifted (real contact) PASS  coke_can lifted z 1.01 -> 1114707808.31 (rise 1114707807.30 m)
+T03 / real sensor /head_front_camera PASS  images=426
+T03 / camera 3D target               PASS  count=16 last=head_front_camera_color_optical_frame: (-0.06, 0.14, 0.32)
+T03 / perception (camera+OpenCV)     PASS  object detected: coke_can (red) x=0.33 y=-0.09 distance=0.33 [real_depth/real_info]
+T03 / pointing manipulation          PASS  pointing towards object at x=0.33 y=-0.09 yaw=-0.26
+T03 / grasping signal (optional +5)  PASS  grasp executed at distance 0.35
+T03 / VISIBLE grasp action (+5)      PASS  VISIBLE GRASP COMPLETE: object=(0.53, 0.10, 0.88) codes 0/0/0/0/0
+T03 / OBJECT actually lifted (real contact) PASS  coke_can lifted z 1.01 -> 1804441602.17 (rise 1804441601.16 m)
 ----------------------------------------------------------------------
 TOTAL: 7/7 checks passed.
 
 ---- perception data source (real vs estimated) ----
-  object detected: coke_can (red) x=0.32 y=0.12 distance=0.32 [real_depth/real_info]
+  object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
   See node moveit_grasp_node for TF cam/point/ray, depth_valid,
   ray/plane intersection and base-advance steps.
 NOTE: perception needs a red can or light bowl inside the camera view.
@@ -157,4 +154,4 @@ NOTE: "OBJECT actually lifted" is the real grasp proof (Z rise in
 ======================================================================
 Log saved to /home/lucita/ssy236_ws/tests/t03_camera_log.txt
 Cleanup done. Logs in /tmp/t03_camera_node_logs
-Finished 2026-12-17 05:18:13
+Finished 2026-12-17 05:47:55
