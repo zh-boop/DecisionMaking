@@ -1,0 +1,239 @@
+======================================================
+ BUILD PHASE (copy + colcon build)
+ Time: 2026-12-17 04:35:11
+======================================================
+[1/4] Copying all three packages ...
+[2/4] Forcing rebuild timestamps ...
+[3/4] Building packages ...
+Starting >>> perception_action_loop
+Starting >>> learning_node
+Starting >>> prolog_reasoner
+Finished <<< prolog_reasoner [1.36s]
+Finished <<< perception_action_loop [1.41s]
+Finished <<< learning_node [1.59s]
+
+Summary: 3 packages finished [1.83s]
+BUILD DONE
+[4/4] Workspace sourced in main shell.
+Visible perception_action_loop executables:
+perception_action_loop camera_perception_node
+perception_action_loop demo_scan_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+Cleaning up any stale nodes from a previous run ...
+Starting verification (args: all) ...
+======================================================================
+ FINAL PROJECT - VERIFICATION (6 check(s))
+ Selected: T01_ontology, T01_prolog, T01_inference, T02_learning, T02_evaluation, T02_bonus
+ Generated: 2026-12-17 04:35:16
+======================================================================
+KB not responding. Launching a fresh kb_interface ...
+KB responsive: True
+Injected 10 KB facts: bowl_1->big_table, bowl_2->big_table, bowl_3->big_table, bowl_4->cafe_table, coke_can_1->cafe_table, coke_can_2->cafe_table, coke_can_3->cafe_table, beer_1->table, beer_2->table, unicorn->moon_table
+Nodes started: inference_node, learning_node
+Collecting topics for 24 seconds ...
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+T01 / ontology (static)        PASS  file=/home/lucita/ssy236_ws/tests/ontology.owx | distinct classes=9 (>=6), ObjectProperty=4, NamedIndividual=4, SubClassOf=7, 3-level hierarchy=True
+T01 / Prolog predicates        PASS  file=/home/lucita/ssy236_ws/tests/prolog.pl | swipl: query_ok
+T01 / runtime inference        PASS  likely_found present=True; unicorn runtime proof=True
+T02 / learning decision        PASS  sample=learned_location(beer, table)
+T02 / evaluation metric        PASS  Accuracy = 0.867 (13/15) | hold-out=True
+T02->T01 / bonus connection    PASS  suggested_location present=True
+----------------------------------------------------------------------
+TOTAL: 6/6 checks passed.
+======================================================================
+Log saved to /home/lucita/ssy236_ws/tests/t_all_test_log.txt
+======================================================
+ BUILD PHASE (copy + colcon build)
+ Time: 2026-12-17 05:01:16
+======================================================
+[1/4] Copying all three packages ...
+[2/4] Forcing rebuild timestamps ...
+[3/4] Building packages ...
+Starting >>> perception_action_loop
+Starting >>> learning_node
+Starting >>> prolog_reasoner
+Finished <<< perception_action_loop [1.73s]
+Finished <<< learning_node [1.73s]
+Finished <<< prolog_reasoner [1.93s]
+
+Summary: 3 packages finished [2.30s]
+BUILD DONE
+[4/4] Workspace sourced in main shell.
+Visible perception_action_loop executables:
+perception_action_loop camera_perception_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+Cleaning up any stale nodes from a previous run ...
+Starting verification (args: --list) ...
+Available checks (run one or more by id):
+  T01_ontology     T01 / ontology (static)          Protégé ontology: >=6 classes, >=3 parent levels
+  T01_prolog       T01 / Prolog predicates          >=4 Prolog predicates mapped to ontology relations
+  T01_inference    T01 / runtime inference          likely_found at runtime + unicorn non-hardcoding proof
+  T02_learning     T02 / learning decision          learning_node publishes learned_location
+  T02_evaluation   T02 / evaluation metric          leave-one-out confusion matrix + accuracy
+  T02_bonus        T02->T01 / bonus connection      suggested_location from learning->inference link
+
+  python3 t_all_test.py --list
+  python3 t_all_test.py T01_ontology
+  python3 t_all_test.py T02_learning T02_evaluation
+  python3 t_all_test.py            # all checks
+======================================================
+ BUILD PHASE (copy + colcon build)
+ Time: 2026-12-17 05:01:26
+======================================================
+[1/4] Copying all three packages ...
+[2/4] Forcing rebuild timestamps ...
+[3/4] Building packages ...
+Starting >>> perception_action_loop
+Starting >>> learning_node
+Starting >>> prolog_reasoner
+Finished <<< perception_action_loop [1.37s]
+Finished <<< learning_node [1.42s]
+Finished <<< prolog_reasoner [1.46s]
+
+Summary: 3 packages finished [1.70s]
+BUILD DONE
+[4/4] Workspace sourced in main shell.
+Visible perception_action_loop executables:
+perception_action_loop camera_perception_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+Cleaning up any stale nodes from a previous run ...
+Starting verification (args: all) ...
+======================================================================
+ FINAL PROJECT - VERIFICATION (6 check(s))
+ Selected: T01_ontology, T01_prolog, T01_inference, T02_learning, T02_evaluation, T02_bonus
+ Generated: 2026-12-17 05:01:31
+======================================================================
+KB not responding. Launching a fresh kb_interface ...
+KB responsive: True
+Injected 10 KB facts: bowl_1->big_table, bowl_2->big_table, bowl_3->big_table, bowl_4->cafe_table, coke_can_1->cafe_table, coke_can_2->cafe_table, coke_can_3->cafe_table, beer_1->table, beer_2->table, unicorn->moon_table
+Nodes started: inference_node, learning_node
+Collecting topics for 24 seconds ...
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+T01 / ontology (static)        PASS  file=/home/lucita/ssy236_ws/tests/ontology.owx | distinct classes=9 (>=6), ObjectProperty=4, NamedIndividual=4, SubClassOf=7, 3-level hierarchy=True
+T01 / Prolog predicates        PASS  file=/home/lucita/ssy236_ws/tests/prolog.pl | swipl: query_ok
+T01 / runtime inference        PASS  likely_found present=True; unicorn runtime proof=True
+T02 / learning decision        PASS  sample=learned_location(beer, table)
+T02 / evaluation metric        PASS  Accuracy = 0.867 (13/15) | hold-out=True
+T02->T01 / bonus connection    PASS  suggested_location present=True
+----------------------------------------------------------------------
+TOTAL: 6/6 checks passed.
+======================================================================
+Log saved to /home/lucita/ssy236_ws/tests/t_all_test_log.txt
+======================================================
+ BUILD PHASE (copy + colcon build)
+ Time: 2026-12-17 05:11:12
+======================================================
+[1/4] Copying all three packages ...
+[2/4] Forcing rebuild timestamps ...
+[3/4] Building packages ...
+Starting >>> perception_action_loop
+Starting >>> learning_node
+Starting >>> prolog_reasoner
+Finished <<< perception_action_loop [1.38s]
+Finished <<< prolog_reasoner [1.38s]
+Finished <<< learning_node [1.49s]
+
+Summary: 3 packages finished [1.88s]
+BUILD DONE
+[4/4] Workspace sourced in main shell.
+Visible perception_action_loop executables:
+perception_action_loop camera_perception_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+Cleaning up any stale nodes from a previous run ...
+Starting verification (args: all) ...
+======================================================================
+ FINAL PROJECT - VERIFICATION (6 check(s))
+ Selected: T01_ontology, T01_prolog, T01_inference, T02_learning, T02_evaluation, T02_bonus
+ Generated: 2026-12-17 05:11:17
+======================================================================
+KB not responding. Launching a fresh kb_interface ...
+KB responsive: True
+Injected 10 KB facts: bowl_1->big_table, bowl_2->big_table, bowl_3->big_table, bowl_4->cafe_table, coke_can_1->cafe_table, coke_can_2->cafe_table, coke_can_3->cafe_table, beer_1->table, beer_2->table, apple->kitchen_table
+Nodes started: inference_node, learning_node
+Collecting topics for 24 seconds ...
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+T01 / ontology (static)        PASS  file=/home/lucita/ssy236_ws/tests/ontology.owx | distinct classes=9 (>=6), ObjectProperty=4, NamedIndividual=4, SubClassOf=7, 3-level hierarchy=True
+T01 / Prolog predicates        PASS  file=/home/lucita/ssy236_ws/tests/prolog.pl | swipl: query_ok
+T01 / runtime inference        PASS  likely_found present=True; apple runtime proof=True
+T02 / learning decision        PASS  sample=learned_location(apple, kitchen_table)
+T02 / evaluation metric        PASS  Accuracy = 0.812 (13/16) | hold-out=True
+T02->T01 / bonus connection    PASS  suggested_location present=True
+----------------------------------------------------------------------
+TOTAL: 6/6 checks passed.
+======================================================================
+Log saved to /home/lucita/ssy236_ws/tests/t_all_test_log.txt
+======================================================
+ BUILD PHASE (copy + colcon build)
+ Time: 2026-12-17 05:14:48
+======================================================
+[1/4] Copying all three packages ...
+[2/4] Forcing rebuild timestamps ...
+[3/4] Building packages ...
+Starting >>> perception_action_loop
+Starting >>> learning_node
+Starting >>> prolog_reasoner
+Finished <<< prolog_reasoner [1.34s]
+Finished <<< perception_action_loop [1.36s]
+Finished <<< learning_node [1.53s]
+
+Summary: 3 packages finished [1.79s]
+BUILD DONE
+[4/4] Workspace sourced in main shell.
+Visible perception_action_loop executables:
+perception_action_loop camera_perception_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+Cleaning up any stale nodes from a previous run ...
+Starting verification (args: all) ...
+======================================================================
+ FINAL PROJECT - VERIFICATION (6 check(s))
+ Selected: T01_ontology, T01_prolog, T01_inference, T02_learning, T02_evaluation, T02_bonus
+ Generated: 2026-12-17 05:14:53
+======================================================================
+KB not responding. Launching a fresh kb_interface ...
+KB responsive: True
+Injected 10 KB facts: bowl_1->big_table, bowl_2->big_table, bowl_3->big_table, bowl_4->cafe_table, coke_can_1->cafe_table, coke_can_2->cafe_table, coke_can_3->cafe_table, beer_1->table, beer_2->table, spoon->table_x
+Nodes started: inference_node, learning_node
+Collecting topics for 24 seconds ...
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+T01 / ontology (static)        PASS  file=/home/lucita/ssy236_ws/tests/ontology.owx | distinct classes=9 (>=6), ObjectProperty=4, NamedIndividual=4, SubClassOf=7, 3-level hierarchy=True
+T01 / Prolog predicates        PASS  file=/home/lucita/ssy236_ws/tests/prolog.pl | swipl: query_ok
+T01 / runtime inference        PASS  likely_found present=True; spoon runtime proof=True
+T02 / learning decision        PASS  sample=learned_location(apple, kitchen_table)
+T02 / evaluation metric        PASS  Accuracy = 0.765 (13/17) | hold-out=True
+T02->T01 / bonus connection    PASS  suggested_location present=True
+----------------------------------------------------------------------
+TOTAL: 6/6 checks passed.
+======================================================================
+Log saved to /home/lucita/ssy236_ws/tests/t_all_test_log.txt

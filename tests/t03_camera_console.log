@@ -1,0 +1,160 @@
+======================================================
+ T03 CAMERA PERCEPTION TEST - setup + build
+ 2026-12-17 05:16:38
+======================================================
+[0/4] Checking python deps (opencv / numpy) ...
+  cv2/numpy OK
+[1/4] Copying package and building ...
+Starting >>> perception_action_loop
+running develop
+running egg_info
+writing perception_action_loop.egg-info/PKG-INFO
+writing dependency_links to perception_action_loop.egg-info/dependency_links.txt
+writing entry points to perception_action_loop.egg-info/entry_points.txt
+writing requirements to perception_action_loop.egg-info/requires.txt
+writing top-level names to perception_action_loop.egg-info/top_level.txt
+reading manifest file 'perception_action_loop.egg-info/SOURCES.txt'
+writing manifest file 'perception_action_loop.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lucita/ssy236_ws/install/perception_action_loop/lib/python3.10/site-packages/perception-action-loop.egg-link (link to .)
+Installing camera_perception_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+Installing grasp_action_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+Installing grasp_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+Installing moveit_grasp_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+Installing perception_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+Installing pointing_node script to /home/lucita/ssy236_ws/install/perception_action_loop/lib/perception_action_loop
+
+Installed /home/lucita/ssy236_ws/build/perception_action_loop
+running symlink_data
+Finished <<< perception_action_loop [1.13s]
+
+Summary: 1 package finished [1.40s]
+Executables:
+perception_action_loop camera_perception_node
+perception_action_loop grasp_action_node
+perception_action_loop grasp_node
+perception_action_loop moveit_grasp_node
+perception_action_loop perception_node
+perception_action_loop pointing_node
+[2/4] Starting fresh Gazebo TIAGo world ...
+Gazebo launcher PID=27488
+Waiting for /head_front_camera/rgb/image_raw ...
+  camera topic available after 6s
+---- all head_camera topics (diagnostic) ----
+/head_front_camera/depth/camera_info
+/head_front_camera/depth/image_raw
+/head_front_camera/depth/image_raw/compressed
+/head_front_camera/depth/image_raw/compressedDepth
+/head_front_camera/depth/image_raw/theora
+/head_front_camera/depth/rgb/points
+/head_front_camera/rgb/camera_info
+/head_front_camera/rgb/image_raw
+/head_front_camera/rgb/image_raw/compressed
+/head_front_camera/rgb/image_raw/compressedDepth
+/head_front_camera/rgb/image_raw/theora
+  -- any CameraInfo topic with data (K matrix) --
+    topic: /head_front_camera/depth/camera_info
+k:
+- 522.1910329546544
+- 0.0
+- 320.5
+- 0.0
+- 522.1910329546544
+- 240.5
+    topic: /head_front_camera/rgb/camera_info
+k:
+- 522.1910329546544
+- 0.0
+- 320.5
+- 0.0
+- 522.1910329546544
+- 240.5
+  -- any depth Image topic with data --
+    topic: /head_front_camera/depth/image_raw
+height: 480
+width: 640
+encoding: 32FC1
+--------------------------------------------
+Waiting for MoveIt MoveGroup action (by type) ...
+  MoveGroup action /move_action already up after 1s (reusing it)
+---- ros2 action list -t (all actions) ----
+/arm_controller/follow_joint_trajectory [control_msgs/action/FollowJointTrajectory]
+/backup [nav2_msgs/action/BackUp]
+/compute_path_through_poses [nav2_msgs/action/ComputePathThroughPoses]
+/compute_path_to_pose [nav2_msgs/action/ComputePathToPose]
+/drive_on_heading [nav2_msgs/action/DriveOnHeading]
+/execute_trajectory [moveit_msgs/action/ExecuteTrajectory]
+/follow_path [nav2_msgs/action/FollowPath]
+/follow_waypoints [nav2_msgs/action/FollowWaypoints]
+/gripper_controller/follow_joint_trajectory [control_msgs/action/FollowJointTrajectory]
+/head_controller/follow_joint_trajectory [control_msgs/action/FollowJointTrajectory]
+/joy_priority_action [twist_mux_msgs/action/JoyPriority]
+/joy_turbo_angular_decrease [twist_mux_msgs/action/JoyTurbo]
+/joy_turbo_angular_increase [twist_mux_msgs/action/JoyTurbo]
+/joy_turbo_decrease [twist_mux_msgs/action/JoyTurbo]
+/joy_turbo_increase [twist_mux_msgs/action/JoyTurbo]
+/joy_turbo_reset [twist_mux_msgs/action/JoyTurbo]
+/move_action [moveit_msgs/action/MoveGroup]
+/navigate_through_poses [nav2_msgs/action/NavigateThroughPoses]
+/navigate_to_pose [nav2_msgs/action/NavigateToPose]
+/play_motion2 [play_motion2_msgs/action/PlayMotion2]
+/play_motion2/raw [play_motion2_msgs/action/PlayMotion2Raw]
+/smooth_path [nav2_msgs/action/SmoothPath]
+/spin [nav2_msgs/action/Spin]
+/torso_controller/follow_joint_trajectory [control_msgs/action/FollowJointTrajectory]
+/wait [nav2_msgs/action/Wait]
+--------------------------------------------
+  Final MoveGroup action name: /move_action
+
+======================================================
+======================================================
+ POSITIONING - bring the object into the camera view
+======================================================
+AUTO mode: driving to 'coke_can' and tilting head down.
+  (set T03_MANUAL_POSITION=1 to drive yourself instead)
+  AUTOPOS: waiting for model_states (coke_can + robot) ...
+  AUTOPOS: object=(2.30,-2.64) robot=(-0.00,0.00) yaw=0.0deg
+  AUTOPOS OK: final dist=0.67 m yaw_err=-0.1deg
+  auto_position exit=0
+  tilting head to pitch=-0.15 so the table-top object is in view
+  LOOKDOWN: waiting for head_controller action ...
+  LOOKDOWN: sending head_2_joint=-0.15 rad
+  LOOKDOWN: done error_code=0
+  head_tilt_ok=1
+[3/4] Starting camera perception / pointing / grasp / real action ...
+  object_surface_z = 1.01
+  arm_forward_reach = 0.70  advance_speed = 0.10  enable_base_advance = True
+Nodes started: camera=29019 pointing=29020 grasp=29021 moveit_grasp=29022
+[4/4] Collecting camera + status via python test ...
+======================================================================
+ T03 - HEAD CAMERA PERCEPTION-ACTION LOOP TEST
+ Generated: 2026-12-17 05:17:32
+ Camera topic: /head_front_camera/rgb/image_raw
+======================================================================
+Collecting camera + status for 40 seconds ...
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+T03 / real sensor /head_front_camera PASS  images=378
+T03 / camera 3D target               PASS  count=19 last=head_front_camera_color_optical_frame: (0.12, -0.00, 0.32)
+T03 / perception (camera+OpenCV)     PASS  object detected: coke_can (red) x=0.32 y=-0.06 distance=0.32 [real_depth/real_info]
+T03 / pointing manipulation          PASS  pointing towards object at x=0.32 y=-0.06 yaw=-0.19
+T03 / grasping signal (optional +5)  PASS  grasp executed at distance 0.32
+T03 / VISIBLE grasp action (+5)      PASS  VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0
+T03 / OBJECT actually lifted (real contact) PASS  coke_can lifted z 1.01 -> 1114707808.31 (rise 1114707807.30 m)
+----------------------------------------------------------------------
+TOTAL: 7/7 checks passed.
+
+---- perception data source (real vs estimated) ----
+  object detected: coke_can (red) x=0.32 y=0.12 distance=0.32 [real_depth/real_info]
+  See node moveit_grasp_node for TF cam/point/ray, depth_valid,
+  ray/plane intersection and base-advance steps.
+NOTE: perception needs a red can or light bowl inside the camera view.
+NOTE: "OBJECT actually lifted" is the real grasp proof (Z rise in
+      /gazebo/model_states); VISIBLE grasp action only proves the
+      trajectory ran, which can succeed while grasping empty air.
+======================================================================
+Log saved to /home/lucita/ssy236_ws/tests/t03_camera_log.txt
+Cleanup done. Logs in /tmp/t03_camera_node_logs
+Finished 2026-12-17 05:18:13

@@ -1,0 +1,1496 @@
+[INFO] [launch]: All log files can be found below /home/lucita/.ros/log/2026-12-17-05-16-44-729801-LAPTOP-L0FM8CDI-27488
+[INFO] [launch]: Default logging verbosity is set to INFO
+[WARN] [1797455804.892797532] [rcl]: Found remap rule 'is_public_sim:=True'. This syntax is deprecated. Use '--ros-args --remap is_public_sim:=True' instead.
+[WARN] [1797455804.892842814] [rcl]: Found remap rule 'base_type:=omni_base'. This syntax is deprecated. Use '--ros-args --remap base_type:=omni_base' instead.
+[WARN] [1797455804.892847184] [rcl]: Found remap rule 'world_name:=custom_world'. This syntax is deprecated. Use '--ros-args --remap world_name:=custom_world' instead.
+[WARN] [1797455804.892850179] [rcl]: Found remap rule 'navigation:=True'. This syntax is deprecated. Use '--ros-args --remap navigation:=True' instead.
+[WARN] [1797455804.892852876] [rcl]: Found remap rule 'slam:=True'. This syntax is deprecated. Use '--ros-args --remap slam:=True' instead.
+[WARN] [1797455804.892855789] [rcl]: Found remap rule 'moveit:=True'. This syntax is deprecated. Use '--ros-args --remap moveit:=True' instead.
+Private gazebo world package not found.
+package world path: /home/lucita/ssy236_ws/install/tiago_the_explorer/share/tiago_the_explorer/worlds/custom_world.world
+WARNING:root:[33;21mCannot infer URDF from `/opt/ros/humble/share/tiago_moveit_config`. -- using config/tiago.urdf[0m
+WARNING:root:[33;21mCannot infer SRDF from `/opt/ros/humble/share/tiago_moveit_config`. -- using config/tiago.srdf[0m
+WARNING:root:[33;21m"File /opt/ros/humble/share/tiago_moveit_config/config/tiago.urdf doesn't exist"[0m
+WARNING:root:[33;21mThe robot description will be loaded from /robot_description topic [0m
+WARNING:root:[33;21m"File /opt/ros/humble/share/tiago_moveit_config/config/tiago.urdf doesn't exist"[0m
+WARNING:root:[33;21mThe robot description will be loaded from /robot_description topic [0m
+[INFO] [move_group-15]: process started with pid [27581]
+[INFO] [play_motion2_node-23]: process started with pid [27678]
+[INFO] [add_analyzer-27]: process started with pid [27700]
+[INFO] [tuck_arm.py-29]: process started with pid [27712]
+[INFO] [gzserver-1]: process started with pid [27547]
+[INFO] [gzclient-2]: process started with pid [27549]
+[INFO] [controller_server-3]: process started with pid [27551]
+[INFO] [smoother_server-4]: process started with pid [27553]
+[INFO] [planner_server-5]: process started with pid [27555]
+[INFO] [behavior_server-6]: process started with pid [27557]
+[INFO] [bt_navigator-7]: process started with pid [27559]
+[INFO] [waypoint_follower-8]: process started with pid [27561]
+[INFO] [velocity_smoother-9]: process started with pid [27563]
+[INFO] [lifecycle_manager-10]: process started with pid [27565]
+[INFO] [map_saver_server-11]: process started with pid [27567]
+[INFO] [lifecycle_manager-12]: process started with pid [27569]
+[INFO] [sync_slam_toolbox_node-13]: process started with pid [27571]
+[INFO] [rviz2-14]: process started with pid [27576]
+[INFO] [spawn_entity.py-16]: process started with pid [27603]
+[INFO] [spawner-17]: process started with pid [27621]
+[INFO] [spawner-18]: process started with pid [27637]
+[INFO] [spawner-19]: process started with pid [27650]
+[INFO] [spawner-20]: process started with pid [27659]
+[INFO] [spawner-21]: process started with pid [27667]
+[INFO] [spawner-22]: process started with pid [27673]
+[INFO] [twist_mux-24]: process started with pid [27682]
+[INFO] [twist_marker-25]: process started with pid [27684]
+[INFO] [joystick_relay.py-26]: process started with pid [27686]
+[INFO] [robot_state_publisher-28]: process started with pid [27703]
+[controller_server-3] [INFO] [1797455806.723846315] [controller_server]: 
+[controller_server-3] 	controller_server lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1797455806.756498064] [controller_server]: Creating controller server
+[smoother_server-4] [INFO] [1797455806.697218076] [smoother_server]: 
+[smoother_server-4] 	smoother_server lifecycle node launched. 
+[smoother_server-4] 	Waiting on external lifecycle transitions to activate
+[smoother_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-4] [INFO] [1797455806.745557578] [smoother_server]: Creating smoother server
+[planner_server-5] [INFO] [1797455806.727933583] [planner_server]: 
+[planner_server-5] 	planner_server lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1797455806.744143201] [planner_server]: Creating
+[waypoint_follower-8] [INFO] [1797455806.700968986] [waypoint_follower]: 
+[waypoint_follower-8] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-8] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-8] [INFO] [1797455806.706341426] [waypoint_follower]: Creating
+[planner_server-5] [INFO] [1797455806.789033123] [global_costmap.global_costmap]: 
+[planner_server-5] 	global_costmap lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-6] [INFO] [1797455806.796574306] [behavior_server]: 
+[behavior_server-6] 	behavior_server lifecycle node launched. 
+[behavior_server-6] 	Waiting on external lifecycle transitions to activate
+[behavior_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1797455806.812804734] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-3] [INFO] [1797455806.823321664] [local_costmap.local_costmap]: 
+[controller_server-3] 	local_costmap lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1797455806.823911688] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-12] [INFO] [1797455806.824463388] [lifecycle_manager_slam]: Creating
+[bt_navigator-7] [INFO] [1797455806.827922114] [bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1797455806.828471748] [bt_navigator]: Creating
+[lifecycle_manager-10] [INFO] [1797455806.842244501] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-12] [INFO] [1797455806.844647678] [lifecycle_manager_slam]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[velocity_smoother-9] [INFO] [1797455806.845473247] [velocity_smoother]: 
+[velocity_smoother-9] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-9] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-12] [INFO] [1797455806.853888689] [lifecycle_manager_slam]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1797455806.853931591] [lifecycle_manager_slam]: [34m[1mConfiguring map_saver[0m[0m
+[map_saver_server-11] [INFO] [1797455806.860361681] [map_saver]: 
+[map_saver_server-11] 	map_saver lifecycle node launched. 
+[map_saver_server-11] 	Waiting on external lifecycle transitions to activate
+[map_saver_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_saver_server-11] [INFO] [1797455806.861221317] [map_saver]: Creating
+[lifecycle_manager-10] [INFO] [1797455806.863939478] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_saver_server-11] [INFO] [1797455806.865516212] [map_saver]: Configuring
+[lifecycle_manager-12] [INFO] [1797455806.879546897] [lifecycle_manager_slam]: [34m[1mActivating map_saver[0m[0m
+[map_saver_server-11] [INFO] [1797455806.880069700] [map_saver]: Activating
+[map_saver_server-11] [INFO] [1797455806.880100367] [map_saver]: Creating bond (map_saver) to lifecycle manager.
+[twist_mux-24] [INFO] [1797455806.941739497] [twist_mux]: Topic handler 'topics.assisted_teleop' subscribed to topic 'assisted_vel': timeout = 0.500000s , priority = 200.
+[lifecycle_manager-10] [INFO] [1797455806.960642883] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-10] [INFO] [1797455806.960686043] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-3] [INFO] [1797455806.960900239] [controller_server]: Configuring controller interface
+[controller_server-3] [INFO] [1797455806.960998588] [controller_server]: getting goal checker plugins..
+[controller_server-3] [INFO] [1797455806.961020855] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-3] [INFO] [1797455806.961039398] [local_costmap.local_costmap]: Configuring
+[twist_mux-24] [INFO] [1797455806.964816665] [twist_mux]: Topic handler 'topics.docking' subscribed to topic 'docking_vel': timeout = 0.500000s , priority = 210.
+[twist_mux-24] [INFO] [1797455806.977282726] [twist_mux]: Topic handler 'topics.joystick' subscribed to topic 'joy_vel': timeout = 0.500000s , priority = 100.
+[twist_mux-24] [INFO] [1797455806.978237347] [twist_mux]: Topic handler 'topics.keyboard' subscribed to topic 'key_vel': timeout = 0.500000s , priority = 90.
+[twist_mux-24] [INFO] [1797455806.981575130] [twist_mux]: Topic handler 'topics.navigation' subscribed to topic 'cmd_vel': timeout = 0.500000s , priority = 10.
+[twist_mux-24] [INFO] [1797455806.981776505] [twist_mux]: Topic handler 'topics.rviz' subscribed to topic 'rviz_joy_vel': timeout = 0.500000s , priority = 100.
+[twist_mux-24] [INFO] [1797455806.981970619] [twist_mux]: Topic handler 'topics.webgui_joystick' subscribed to topic 'tab_vel': timeout = 0.500000s , priority = 100.
+[twist_mux-24] [INFO] [1797455806.987529727] [twist_mux]: Topic handler 'locks.assisted_teleop' subscribed to topic 'assisted_teleop_priority': timeout = None , priority = 200.
+[twist_mux-24] [INFO] [1797455806.988941478] [twist_mux]: Topic handler 'locks.charging' subscribed to topic 'power/is_charging': timeout = None , priority = 210.
+[twist_mux-24] [INFO] [1797455806.998716899] [twist_mux]: Topic handler 'locks.joystick' subscribed to topic 'joy_priority': timeout = None , priority = 100.
+[sync_slam_toolbox_node-13] [INFO] [1797455807.009638252] [slam_toolbox]: Node using stack size 40000000
+[lifecycle_manager-12] [INFO] [1797455807.010890286] [lifecycle_manager_slam]: Server map_saver connected with bond.
+[lifecycle_manager-12] [INFO] [1797455807.010920574] [lifecycle_manager_slam]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1797455807.010927589] [lifecycle_manager_slam]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-3] [INFO] [1797455807.011813645] [local_costmap.local_costmap]: Using plugin "front_voxel_layer"
+[controller_server-3] [INFO] [1797455807.030752816] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-3] [INFO] [1797455807.065278887] [local_costmap.local_costmap]: Initialized plugin "front_voxel_layer"
+[controller_server-3] [INFO] [1797455807.065311758] [local_costmap.local_costmap]: Using plugin "rear_voxel_layer"
+[controller_server-3] [INFO] [1797455807.065456323] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-3] [INFO] [1797455807.075133320] [local_costmap.local_costmap]: Initialized plugin "rear_voxel_layer"
+[controller_server-3] [INFO] [1797455807.075230757] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-3] [INFO] [1797455807.077707212] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[robot_state_publisher-28] [INFO] [1797455807.182800064] [robot_state_publisher]: got segment arm_1_link
+[robot_state_publisher-28] [INFO] [1797455807.200682234] [robot_state_publisher]: got segment arm_2_link
+[robot_state_publisher-28] [INFO] [1797455807.200694788] [robot_state_publisher]: got segment arm_3_link
+[robot_state_publisher-28] [INFO] [1797455807.200698963] [robot_state_publisher]: got segment arm_4_link
+[robot_state_publisher-28] [INFO] [1797455807.200702645] [robot_state_publisher]: got segment arm_5_link
+[robot_state_publisher-28] [INFO] [1797455807.200706070] [robot_state_publisher]: got segment arm_6_link
+[robot_state_publisher-28] [INFO] [1797455807.200709619] [robot_state_publisher]: got segment arm_7_link
+[robot_state_publisher-28] [INFO] [1797455807.200712768] [robot_state_publisher]: got segment arm_tool_link
+[robot_state_publisher-28] [INFO] [1797455807.200716850] [robot_state_publisher]: got segment base_antenna_left_link
+[robot_state_publisher-28] [INFO] [1797455807.200720676] [robot_state_publisher]: got segment base_antenna_right_link
+[robot_state_publisher-28] [INFO] [1797455807.200724358] [robot_state_publisher]: got segment base_dock_link
+[robot_state_publisher-28] [INFO] [1797455807.200727794] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-28] [INFO] [1797455807.200731014] [robot_state_publisher]: got segment base_front_laser_link
+[robot_state_publisher-28] [INFO] [1797455807.200734429] [robot_state_publisher]: got segment base_imu_link
+[robot_state_publisher-28] [INFO] [1797455807.200738132] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-28] [INFO] [1797455807.200741404] [robot_state_publisher]: got segment base_rear_laser_link
+[robot_state_publisher-28] [INFO] [1797455807.200744953] [robot_state_publisher]: got segment gripper_grasping_frame
+[robot_state_publisher-28] [INFO] [1797455807.200748358] [robot_state_publisher]: got segment gripper_left_finger_link
+[robot_state_publisher-28] [INFO] [1797455807.200751476] [robot_state_publisher]: got segment gripper_link
+[robot_state_publisher-28] [INFO] [1797455807.200754901] [robot_state_publisher]: got segment gripper_right_finger_link
+[robot_state_publisher-28] [INFO] [1797455807.200758214] [robot_state_publisher]: got segment gripper_tool_link
+[robot_state_publisher-28] [INFO] [1797455807.200761578] [robot_state_publisher]: got segment head_1_link
+[robot_state_publisher-28] [INFO] [1797455807.200764850] [robot_state_publisher]: got segment head_2_link
+[robot_state_publisher-28] [INFO] [1797455807.200768460] [robot_state_publisher]: got segment head_front_camera_color_frame
+[robot_state_publisher-28] [INFO] [1797455807.200771927] [robot_state_publisher]: got segment head_front_camera_color_optical_frame
+[robot_state_publisher-28] [INFO] [1797455807.200775845] [robot_state_publisher]: got segment head_front_camera_depth_frame
+[robot_state_publisher-28] [INFO] [1797455807.200779219] [robot_state_publisher]: got segment head_front_camera_depth_optical_frame
+[robot_state_publisher-28] [INFO] [1797455807.200782399] [robot_state_publisher]: got segment head_front_camera_link
+[robot_state_publisher-28] [INFO] [1797455807.200785681] [robot_state_publisher]: got segment head_front_camera_optical_frame
+[robot_state_publisher-28] [INFO] [1797455807.200789363] [robot_state_publisher]: got segment head_front_camera_orbbec_aux_joint_frame
+[robot_state_publisher-28] [INFO] [1797455807.200792655] [robot_state_publisher]: got segment suspension_front_left_link
+[robot_state_publisher-28] [INFO] [1797455807.200795855] [robot_state_publisher]: got segment suspension_front_right_link
+[robot_state_publisher-28] [INFO] [1797455807.200799527] [robot_state_publisher]: got segment suspension_rear_left_link
+[robot_state_publisher-28] [INFO] [1797455807.200803025] [robot_state_publisher]: got segment suspension_rear_right_link
+[robot_state_publisher-28] [INFO] [1797455807.200806389] [robot_state_publisher]: got segment torso_fixed_column_link
+[robot_state_publisher-28] [INFO] [1797455807.200809527] [robot_state_publisher]: got segment torso_fixed_link
+[robot_state_publisher-28] [INFO] [1797455807.200812922] [robot_state_publisher]: got segment torso_lift_link
+[robot_state_publisher-28] [INFO] [1797455807.200816409] [robot_state_publisher]: got segment virtual_base_laser_link
+[robot_state_publisher-28] [INFO] [1797455807.200819866] [robot_state_publisher]: got segment wheel_front_left_link
+[robot_state_publisher-28] [INFO] [1797455807.200823189] [robot_state_publisher]: got segment wheel_front_right_link
+[robot_state_publisher-28] [INFO] [1797455807.200826399] [robot_state_publisher]: got segment wheel_rear_left_link
+[robot_state_publisher-28] [INFO] [1797455807.200829815] [robot_state_publisher]: got segment wheel_rear_right_link
+[robot_state_publisher-28] [INFO] [1797455807.200833343] [robot_state_publisher]: got segment wrist_ft_link
+[robot_state_publisher-28] [INFO] [1797455807.200836697] [robot_state_publisher]: got segment wrist_ft_tool_link
+[controller_server-3] [INFO] [1797455807.273231798] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-3] [INFO] [1797455807.275568006] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-3] [INFO] [1797455807.276726525] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[sync_slam_toolbox_node-13] [INFO] [1797455807.291723703] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[controller_server-3] [INFO] [1797455807.295241312] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[sync_slam_toolbox_node-13] [INFO] [1797455807.298511197] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[controller_server-3] [INFO] [1797455807.302715169] [controller_server]: Setting transform_tolerance to 0.200000
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 589 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[move_group-15]          at line 594 in ./src/model.cpp
+[move_group-15] [0m[INFO] [1797455807.377998244] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0 seconds[0m
+[move_group-15] [0m[INFO] [1797455807.378090511] [moveit_robot_model.robot_model]: Loading robot model 'tiago'...[0m
+[move_group-15] [0m[INFO] [1797455807.378103506] [moveit_robot_model.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint[0m
+[controller_server-3] [INFO] [1797455807.371341342] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-3] [INFO] [1797455807.372432138] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.372523913] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-3] [INFO] [1797455807.372734899] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.372786940] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-3] [INFO] [1797455807.372874069] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.372946951] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-3] [INFO] [1797455807.373171599] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.373231312] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-3] [INFO] [1797455807.373356687] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.373395897] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-3] [INFO] [1797455807.406160512] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.406502637] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-3] [INFO] [1797455807.406641181] [controller_server]: Critic plugin initialized
+[controller_server-3] [INFO] [1797455807.406654761] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-10] [INFO] [1797455807.438312956] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-4] [INFO] [1797455807.441138577] [smoother_server]: Configuring smoother server
+[smoother_server-4] [INFO] [1797455807.467318455] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-4] [INFO] [1797455807.468106698] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-10] [INFO] [1797455807.498653954] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-5] [INFO] [1797455807.504391249] [planner_server]: Configuring
+[planner_server-5] [INFO] [1797455807.504432818] [global_costmap.global_costmap]: Configuring
+[planner_server-5] [INFO] [1797455807.537481020] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-5] [INFO] [1797455807.550850704] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-5] [INFO] [1797455807.555467479] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-5] [INFO] [1797455807.555496710] [global_costmap.global_costmap]: Using plugin "front_obstacle_layer"
+[planner_server-5] [INFO] [1797455807.562448923] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-5] [INFO] [1797455807.576193019] [global_costmap.global_costmap]: Initialized plugin "front_obstacle_layer"
+[planner_server-5] [INFO] [1797455807.576228609] [global_costmap.global_costmap]: Using plugin "rear_obstacle_layer"
+[planner_server-5] [INFO] [1797455807.582829856] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[spawner-20] [INFO] [1797455807.606062005] [spawner_arm_controller]: waiting for service /controller_manager/list_controllers to become available...
+[planner_server-5] [INFO] [1797455807.628017149] [global_costmap.global_costmap]: Initialized plugin "rear_obstacle_layer"
+[planner_server-5] [INFO] [1797455807.628056072] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-5] [INFO] [1797455807.628752866] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-5] [INFO] [1797455807.676991237] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-5] [INFO] [1797455807.677031032] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1797455807.679504072] [planner_server]: Planner Server has GridBased  planners available.
+[spawner-22] [INFO] [1797455807.700797769] [spawner_gripper_controller]: waiting for service /controller_manager/list_controllers to become available...
+[lifecycle_manager-10] [INFO] [1797455807.738340294] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-6] [INFO] [1797455807.742366614] [behavior_server]: Configuring
+[move_group-15] [0m[INFO] [1797455807.785406697] [moveit.ros_planning_interface.moveit_cpp]: Listening to 'joint_states' for joint states[0m
+[move_group-15] [0m[INFO] [1797455807.799665894] [moveit_ros.current_state_monitor]: Listening to joint states on topic 'joint_states'[0m
+[behavior_server-6] [INFO] [1797455807.803635506] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-6] [INFO] [1797455807.809260337] [behavior_server]: Configuring spin
+[move_group-15] [0m[INFO] [1797455807.849217244] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects[0m
+[move_group-15] [0m[INFO] [1797455807.852273179] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'[0m
+[move_group-15] [0m[INFO] [1797455807.852614022] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting planning scene monitor[0m
+[move_group-15] [0m[INFO] [1797455807.855071179] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/planning_scene'[0m
+[move_group-15] [0m[INFO] [1797455807.855113661] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.[0m
+[move_group-15] [0m[INFO] [1797455807.860301654] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'collision_object'[0m
+[move_group-15] [0m[INFO] [1797455807.871214032] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry[0m
+[behavior_server-6] [INFO] [1797455807.881498812] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[behavior_server-6] [INFO] [1797455807.883417930] [behavior_server]: Configuring backup
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 589 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] Warning: Link 'head_front_camera_rgb_optical_frame' is not known to URDF. Cannot disable/enable collisons.
+[play_motion2_node-23]          at line 594 in ./src/model.cpp
+[play_motion2_node-23] [0m[INFO] [1797455807.890715479] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0 seconds[0m
+[play_motion2_node-23] [0m[INFO] [1797455807.890873685] [moveit_robot_model.robot_model]: Loading robot model 'tiago'...[0m
+[play_motion2_node-23] [0m[INFO] [1797455807.890888967] [moveit_robot_model.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint[0m
+[behavior_server-6] [INFO] [1797455807.899973104] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-6] [INFO] [1797455807.905686746] [behavior_server]: Configuring drive_on_heading
+[play_motion2_node-23] [33m[WARN] [1797455807.921158426] [moveit_ros.robot_model_loader]: No kinematics plugins defined. Fill and load kinematics.yaml![0m
+[behavior_server-6] [INFO] [1797455807.923204443] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[add_analyzer-27] [0m[INFO] [1797455807.929544487] [twist_mux.add_analyzer_node]: service not available, waiting ...[0m
+[move_group-15] [0m[INFO] [1797455807.934646690] [moveit.ros.perception.pointcloud_octomap_updater]: Listening to '/throttle_filtering_points/filtered_points' using message filter with target frame 'base_footprint '[0m
+[move_group-15] [0m[INFO] [1797455807.934679593] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'ompl'[0m
+[behavior_server-6] [INFO] [1797455807.936015498] [behavior_server]: Configuring wait
+[lifecycle_manager-10] [INFO] [1797455807.957923321] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797455807.958431534] [bt_navigator]: Configuring
+[move_group-15] [0m[INFO] [1797455807.984899829] [moveit.ros_planning.planning_pipeline]: Using planning interface 'OMPL'[0m
+[move_group-15] [0m[INFO] [1797455808.002180099] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.path_tolerance' was not set. Using default value: 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.002223801] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.resample_dt' was not set. Using default value: 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.002232909] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.min_angle_change' was not set. Using default value: 0.001000[0m
+[move_group-15] [0m[INFO] [1797455808.002251176] [moveit_ros.fix_workspace_bounds]: Param 'ompl.default_workspace_bounds' was not set. Using default value: 10.000000[0m
+[move_group-15] [0m[INFO] [1797455808.002268089] [moveit_ros.fix_start_state_bounds]: Param 'ompl.start_state_max_bounds_error' was set to 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.002276766] [moveit_ros.fix_start_state_bounds]: Param 'ompl.start_state_max_dt' was not set. Using default value: 0.500000[0m
+[move_group-15] [0m[INFO] [1797455808.002288386] [moveit_ros.fix_start_state_collision]: Param 'ompl.start_state_max_dt' was not set. Using default value: 0.500000[0m
+[move_group-15] [0m[INFO] [1797455808.002296602] [moveit_ros.fix_start_state_collision]: Param 'ompl.jiggle_fraction' was not set. Using default value: 0.020000[0m
+[move_group-15] [0m[INFO] [1797455808.002304448] [moveit_ros.fix_start_state_collision]: Param 'ompl.max_sampling_attempts' was not set. Using default value: 100[0m
+[move_group-15] [0m[INFO] [1797455808.002314961] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Add Time Optimal Parameterization'[0m
+[move_group-15] [0m[INFO] [1797455808.002322069] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Resolve constraint frames to robot links'[0m
+[move_group-15] [0m[INFO] [1797455808.002329730] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Workspace Bounds'[0m
+[move_group-15] [0m[INFO] [1797455808.002337043] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Bounds'[0m
+[move_group-15] [0m[INFO] [1797455808.002344694] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State In Collision'[0m
+[move_group-15] [0m[INFO] [1797455808.002350623] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Path Constraints'[0m
+[move_group-15] [0m[INFO] [1797455808.010127989] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'chomp'[0m
+[move_group-15] [0m[INFO] [1797455808.019245865] [moveit.ros_planning.planning_pipeline]: Using planning interface 'CHOMP'[0m
+[move_group-15] [0m[INFO] [1797455808.021929762] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.path_tolerance' was not set. Using default value: 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.021949044] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.resample_dt' was not set. Using default value: 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.021956839] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.min_angle_change' was not set. Using default value: 0.001000[0m
+[move_group-15] [0m[INFO] [1797455808.021972583] [moveit_ros.fix_workspace_bounds]: Param 'chomp.default_workspace_bounds' was not set. Using default value: 10.000000[0m
+[move_group-15] [0m[INFO] [1797455808.021984696] [moveit_ros.fix_start_state_bounds]: Param 'chomp.start_state_max_bounds_error' was set to 0.100000[0m
+[move_group-15] [0m[INFO] [1797455808.021991414] [moveit_ros.fix_start_state_bounds]: Param 'chomp.start_state_max_dt' was not set. Using default value: 0.500000[0m
+[move_group-15] [0m[INFO] [1797455808.022002706] [moveit_ros.fix_start_state_collision]: Param 'chomp.start_state_max_dt' was not set. Using default value: 0.500000[0m
+[move_group-15] [0m[INFO] [1797455808.022010121] [moveit_ros.fix_start_state_collision]: Param 'chomp.jiggle_fraction' was set to 0.050000[0m
+[move_group-15] [0m[INFO] [1797455808.022016029] [moveit_ros.fix_start_state_collision]: Param 'chomp.max_sampling_attempts' was not set. Using default value: 100[0m
+[move_group-15] [0m[INFO] [1797455808.022025342] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Add Time Optimal Parameterization'[0m
+[move_group-15] [0m[INFO] [1797455808.022045609] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Resolve constraint frames to robot links'[0m
+[move_group-15] [0m[INFO] [1797455808.022051322] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Workspace Bounds'[0m
+[move_group-15] [0m[INFO] [1797455808.022056840] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Bounds'[0m
+[move_group-15] [0m[INFO] [1797455808.022062173] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State In Collision'[0m
+[move_group-15] [0m[INFO] [1797455808.022067968] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Path Constraints'[0m
+[move_group-15] [0m[INFO] [1797455808.118225396] [moveit.plugins.ros_control_interface]: Started moveit_ros_control_interface::Ros2ControlManager for namespace [0m
+[move_group-15] [0m[INFO] [1797455808.119519423] [moveit.plugins.ros_control_interface]: Using service call timeout 3 seconds[0m
+[lifecycle_manager-10] [INFO] [1797455808.173684138] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797455808.175163992] [waypoint_follower]: Configuring
+[waypoint_follower-8] [INFO] [1797455808.337872105] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[waypoint_follower-8] [INFO] [1797455808.339083297] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[lifecycle_manager-10] [INFO] [1797455808.365452714] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-9] [INFO] [1797455808.375484364] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-10] [INFO] [1797455808.491096520] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-3] [INFO] [1797455808.497499427] [controller_server]: Activating
+[controller_server-3] [INFO] [1797455808.497560258] [local_costmap.local_costmap]: Activating
+[controller_server-3] [INFO] [1797455808.497573264] [local_costmap.local_costmap]: Checking transform
+[controller_server-3] [INFO] [1797455808.497603551] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-16] [INFO] [1797455808.570032688] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-16] [INFO] [1797455808.570359151] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-16] [INFO] [1797455808.600306344] [spawn_entity]: Waiting for entity xml on robot_description
+[spawner-19] [INFO] [1797455808.604075103] [spawner_head_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-18] [INFO] [1797455808.611684658] [spawner_torso_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-21] [INFO] [1797455808.621399096] [spawner_ft_sensor_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-17] [INFO] [1797455808.670097886] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[rviz2-14] Dropped Escape call with ulEscapeCode : 0x03007703
+[gzserver-1] Dropped Escape call with ulEscapeCode : 0x03007703
+[rviz2-14] Dropped Escape call with ulEscapeCode : 0x03007703
+[controller_server-3] [INFO] [1797455808.997678742] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-16] [INFO] [1797455809.006911980] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-16] [INFO] [1797455809.007459398] [spawn_entity]: Waiting for service /spawn_entity
+[gzclient-2] Dropped Escape call with ulEscapeCode : 0x03007703
+[controller_server-3] [INFO] [1797455809.497669204] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rviz2-14] [INFO] [1797455809.875832158] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-14] [INFO] [1797455809.875927615] [rviz2]: OpenGl version: 4.2 (GLSL 4.2)
+[rviz2-14] [INFO] [1797455809.949671796] [rviz2]: Stereo is NOT SUPPORTED
+[controller_server-3] [INFO] [1797455809.997871314] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gzserver-1] Error: Non-unique names detected in <link name='link'>
+[gzserver-1]   <collision name='surface'>
+[gzserver-1]     <pose>0 0 1 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <box>
+[gzserver-1]         <size>1.5 0.8 0.03</size>
+[gzserver-1]       </box>
+[gzserver-1]     </geometry>
+[gzserver-1]     <surface>
+[gzserver-1]       <friction>
+[gzserver-1]         <ode>
+[gzserver-1]           <mu>0.6</mu>
+[gzserver-1]           <mu2>0.6</mu2>
+[gzserver-1]         </ode>
+[gzserver-1]         <torsional>
+[gzserver-1]           <ode/>
+[gzserver-1]         </torsional>
+[gzserver-1]       </friction>
+[gzserver-1]       <contact>
+[gzserver-1]         <ode/>
+[gzserver-1]       </contact>
+[gzserver-1]       <bounce/>
+[gzserver-1]     </surface>
+[gzserver-1]     <max_contacts>10</max_contacts>
+[gzserver-1]   </collision>
+[gzserver-1]   <visual name='visual1'>
+[gzserver-1]     <pose>0 0 1 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <box>
+[gzserver-1]         <size>1.5 0.8 0.03</size>
+[gzserver-1]       </box>
+[gzserver-1]     </geometry>
+[gzserver-1]     <material>
+[gzserver-1]       <script>
+[gzserver-1]         <uri>file://media/materials/scripts/gazebo.material</uri>
+[gzserver-1]         <name>Gazebo/Wood</name>
+[gzserver-1]       </script>
+[gzserver-1]     </material>
+[gzserver-1]   </visual>
+[gzserver-1]   <collision name='front_left_leg'>
+[gzserver-1]     <pose>0.68 0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <max_contacts>10</max_contacts>
+[gzserver-1]     <surface>
+[gzserver-1]       <contact>
+[gzserver-1]         <ode/>
+[gzserver-1]       </contact>
+[gzserver-1]       <bounce/>
+[gzserver-1]       <friction>
+[gzserver-1]         <torsional>
+[gzserver-1]           <ode/>
+[gzserver-1]         </torsional>
+[gzserver-1]         <ode/>
+[gzserver-1]       </friction>
+[gzserver-1]     </surface>
+[gzserver-1]   </collision>
+[gzserver-1]   <visual name='front_left_leg'>
+[gzserver-1]     <pose>0.68 0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <material>
+[gzserver-1]       <script>
+[gzserver-1]         <uri>file://media/materials/scripts/gazebo.material</uri>
+[gzserver-1]         <name>Gazebo/Grey</name>
+[gzserver-1]       </script>
+[gzserver-1]     </material>
+[gzserver-1]   </visual>
+[gzserver-1]   <collision name='front_right_leg'>
+[gzserver-1]     <pose>0.68 -0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <max_contacts>10</max_contacts>
+[gzserver-1]     <surface>
+[gzserver-1]       <contact>
+[gzserver-1]         <ode/>
+[gzserver-1]       </contact>
+[gzserver-1]       <bounce/>
+[gzserver-1]       <friction>
+[gzserver-1]         <torsional>
+[gzserver-1]           <ode/>
+[gzserver-1]         </torsional>
+[gzserver-1]         <ode/>
+[gzserver-1]       </friction>
+[gzserver-1]     </surface>
+[gzserver-1]   </collision>
+[gzserver-1]   <visual name='front_right_leg'>
+[gzserver-1]     <pose>0.68 -0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <material>
+[gzserver-1]       <script>
+[gzserver-1]         <uri>file://media/materials/scripts/gazebo.material</uri>
+[gzserver-1]         <name>Gazebo/Grey</name>
+[gzserver-1]       </script>
+[gzserver-1]     </material>
+[gzserver-1]   </visual>
+[gzserver-1]   <collision name='back_right_leg'>
+[gzserver-1]     <pose>-0.68 -0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <max_contacts>10</max_contacts>
+[gzserver-1]     <surface>
+[gzserver-1]       <contact>
+[gzserver-1]         <ode/>
+[gzserver-1]       </contact>
+[gzserver-1]       <bounce/>
+[gzserver-1]       <friction>
+[gzserver-1]         <torsional>
+[gzserver-1]           <ode/>
+[gzserver-1]         </torsional>
+[gzserver-1]         <ode/>
+[gzserver-1]       </friction>
+[gzserver-1]     </surface>
+[gzserver-1]   </collision>
+[gzserver-1]   <visual name='back_right_leg'>
+[gzserver-1]     <pose>-0.68 -0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <material>
+[gzserver-1]       <script>
+[gzserver-1]         <uri>file://media/materials/scripts/gazebo.material</uri>
+[gzserver-1]         <name>Gazebo/Grey</name>
+[gzserver-1]       </script>
+[gzserver-1]     </material>
+[gzserver-1]   </visual>
+[gzserver-1]   <collision name='back_left_leg'>
+[gzserver-1]     <pose>-0.68 0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <max_contacts>10</max_contacts>
+[gzserver-1]     <surface>
+[gzserver-1]       <contact>
+[gzserver-1]         <ode/>
+[gzserver-1]       </contact>
+[gzserver-1]       <bounce/>
+[gzserver-1]       <friction>
+[gzserver-1]         <torsional>
+[gzserver-1]           <ode/>
+[gzserver-1]         </torsional>
+[gzserver-1]         <ode/>
+[gzserver-1]       </friction>
+[gzserver-1]     </surface>
+[gzserver-1]   </collision>
+[gzserver-1]   <visual name='back_left_leg'>
+[gzserver-1]     <pose>-0.68 0.38 0.5 0 -0 0</pose>
+[gzserver-1]     <geometry>
+[gzserver-1]       <cylinder>
+[gzserver-1]         <radius>0.02</radius>
+[gzserver-1]         <length>1</length>
+[gzserver-1]       </cylinder>
+[gzserver-1]     </geometry>
+[gzserver-1]     <material>
+[gzserver-1]       <script>
+[gzserver-1]         <uri>file://media/materials/scripts/gazebo.material</uri>
+[gzserver-1]         <name>Gazebo/Grey</name>
+[gzserver-1]       </script>
+[gzserver-1]     </material>
+[gzserver-1]   </visual>
+[gzserver-1]   <self_collide>0</self_collide>
+[gzserver-1]   <enable_wind>0</enable_wind>
+[gzserver-1]   <kinematic>0</kinematic>
+[gzserver-1] </link>
+[gzserver-1] 
+[gzclient-2] Dropped Escape call with ulEscapeCode : 0x03007703
+[gzserver-1] [INFO] [1797455810.434873152] [gazebo.gazebo_ros_state]: Publishing states of gazebo models at [/gazebo/model_states]
+[gzserver-1] [INFO] [1797455810.436886429] [gazebo.gazebo_ros_state]: Publishing states of gazebo links at [/gazebo/link_states]
+[gzserver-1] [INFO] [1797455810.470211736] [bounding_box_publisher]: gazebo_bbox_plugin: publishing bounding boxes on '/gazebo/bounding_boxes' at 10.0 Hz (include_static=true)
+[controller_server-3] [INFO] [1797455810.497735124] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-16] [INFO] [1797455810.523817668] [spawn_entity]: Calling service /spawn_entity
+[controller_server-3] [INFO] [1797455810.997674243] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[move_group-15] [33m[WARN] [1797455811.123237874] [moveit.plugins.ros_control_interface]: Failed to read controllers from /controller_manager/list_controllers within 3 seconds[0m
+[gzserver-1] [INFO] [1797455811.350508036] [base_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-16] [INFO] [1797455811.395086287] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [tiago]
+[controller_server-3] [INFO] [1797455811.498075707] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [spawn_entity.py-16]: process has finished cleanly [pid 27603]
+[gzserver-1] [INFO] [1797455811.870534132] [head_front_camera_frame_controller]: Publishing camera info to [/head_front_camera/rgb/camera_info]
+[gzserver-1] [INFO] [1797455811.875143757] [head_front_camera_frame_controller]: Publishing depth camera info to [/head_front_camera/depth/camera_info]
+[gzserver-1] [INFO] [1797455811.876489416] [head_front_camera_frame_controller]: Publishing pointcloud to [/head_front_camera/depth/rgb/points]
+[gzserver-1] [INFO] [1797455811.966446108] [gazebo_ros_planar_move]: Subscribed to [/mobile_base_controller/cmd_vel_unstamped]
+[gzserver-1] [INFO] [1797455811.973527290] [gazebo_ros_planar_move]: Advertise odometry on [/mobile_base_controller/odom]
+[gzserver-1] [INFO] [1797455811.980197409] [gazebo_ros_planar_move]: Publishing odom transforms between [odom] and [base_footprint]
+[controller_server-3] [INFO] [1797455811.997700336] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gzserver-1] [INFO] [1797455812.002601399] [gazebo_ros2_control]: Loading gazebo_ros2_control plugin
+[gzserver-1] [INFO] [1797455812.028123745] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in namespace: /
+[gzserver-1] [INFO] [1797455812.028179263] [gazebo_ros2_control]: Starting gazebo_ros2_control plugin in ros 2 node: gazebo_ros2_control
+[gzserver-1] [INFO] [1797455812.055483127] [gazebo_ros2_control]: connected to service!! robot_state_publisher
+[gzserver-1] [INFO] [1797455812.057490554] [gazebo_ros2_control]: Received urdf from param server, parsing...
+[gzserver-1] [INFO] [1797455812.057583344] [gazebo_ros2_control]: Loading parameter files /opt/ros/humble/share/tiago_description/ros2_control/gazebo_controller_manager_cfg.yaml
+[gzserver-1] [INFO] [1797455812.079635466] [gazebo_ros2_control]: Loading joint: wheel_front_right_joint
+[gzserver-1] [INFO] [1797455812.079710512] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.079718461] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.079725292] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.079770482] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.079975467] [gazebo_ros2_control]: Loading joint: wheel_front_left_joint
+[gzserver-1] [INFO] [1797455812.079982391] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.079988247] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.079993498] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.080002309] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.080429908] [gazebo_ros2_control]: Loading joint: wheel_rear_right_joint
+[gzserver-1] [INFO] [1797455812.080448175] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.080454298] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.080460924] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.080472175] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.080791151] [gazebo_ros2_control]: Loading joint: wheel_rear_left_joint
+[gzserver-1] [INFO] [1797455812.080803161] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.080808915] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.080812946] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.080824536] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.081435749] [gazebo_ros2_control]: Loading joint: torso_lift_joint
+[gzserver-1] [INFO] [1797455812.081453965] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.081459442] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.081466498] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.081471903] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.081478252] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.081484057] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.081958983] [gazebo_ros2_control]: Loading joint: arm_1_joint
+[gzserver-1] [INFO] [1797455812.081972245] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.081976799] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.081981527] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.082012214] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.082016399] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.082021219] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.082366698] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.082773234] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.082786516] [gazebo_ros2_control]: Loading joint: arm_2_joint
+[gzserver-1] [INFO] [1797455812.082792085] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.082796331] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.082801716] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.082806424] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.082810988] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.082815583] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.082921963] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.083008445] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.083014291] [gazebo_ros2_control]: Loading joint: arm_3_joint
+[gzserver-1] [INFO] [1797455812.083018609] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.083023153] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.083027307] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.083031574] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.083035574] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.083039902] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.083129184] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.083406099] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.083421545] [gazebo_ros2_control]: Loading joint: arm_4_joint
+[gzserver-1] [INFO] [1797455812.083427463] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.083433196] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.083442427] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.083448468] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.083453617] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.083458971] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.086970024] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.088684382] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.088762998] [gazebo_ros2_control]: Loading joint: arm_5_joint
+[gzserver-1] [INFO] [1797455812.088775644] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.088784587] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.088790731] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.088796690] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.088801531] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.088807788] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089192385] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089317565] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089326775] [gazebo_ros2_control]: Loading joint: arm_6_joint
+[gzserver-1] [INFO] [1797455812.089333842] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.089341935] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089351473] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089358355] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089365894] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.089370130] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089493997] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089591105] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089597700] [gazebo_ros2_control]: Loading joint: arm_7_joint
+[gzserver-1] [INFO] [1797455812.089602521] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.089627782] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089634008] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089641372] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089646962] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.089651670] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089763260] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089859845] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089866091] [gazebo_ros2_control]: Loading joint: gripper_left_finger_joint
+[gzserver-1] [INFO] [1797455812.089872132] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.089878194] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.089885117] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.089925394] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.089929989] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.089940256] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090135159] [gazebo_ros2_control]: Loading joint: gripper_right_finger_joint
+[gzserver-1] [INFO] [1797455812.090141795] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.090146534] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090150944] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.090164462] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.090168790] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.090173662] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090273232] [gazebo_ros2_control]: Loading joint: head_1_joint
+[gzserver-1] [INFO] [1797455812.090278278] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.090283622] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090288186] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.090293109] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.090297653] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.090302401] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090394371] [gazebo_ros2_control]: Loading joint: head_2_joint
+[gzserver-1] [INFO] [1797455812.090399397] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.090404248] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090408576] [gazebo_ros2_control]: 		 velocity
+[gzserver-1] [INFO] [1797455812.090412597] [gazebo_ros2_control]: 		 effort
+[gzserver-1] [INFO] [1797455812.090416546] [gazebo_ros2_control]: 	Command:
+[gzserver-1] [INFO] [1797455812.090420392] [gazebo_ros2_control]: 		 position
+[gzserver-1] [INFO] [1797455812.090573449] [gazebo_ros2_control]: Loading sensor: wrist_ft_sensor
+[gzserver-1] [INFO] [1797455812.090581921] [gazebo_ros2_control]: 	State:
+[gzserver-1] [INFO] [1797455812.090595408] [gazebo_ros2_control]: 		 force.x
+[gzserver-1] [INFO] [1797455812.090599234] [gazebo_ros2_control]: 		 force.y
+[gzserver-1] [INFO] [1797455812.090603367] [gazebo_ros2_control]: 		 force.z
+[gzserver-1] [INFO] [1797455812.090607203] [gazebo_ros2_control]: 		 torque.x
+[gzserver-1] [INFO] [1797455812.090611029] [gazebo_ros2_control]: 		 torque.y
+[gzserver-1] [INFO] [1797455812.090614936] [gazebo_ros2_control]: 		 torque.z
+[gzserver-1] [INFO] [1797455812.090660526] [resource_manager]: Initialize hardware 'ros2_control_tiago_system' 
+[gzserver-1] [INFO] [1797455812.090931020] [resource_manager]: Successful initialization of hardware 'ros2_control_tiago_system'
+[gzserver-1] [INFO] [1797455812.091040857] [resource_manager]: 'configure' hardware 'ros2_control_tiago_system' 
+[gzserver-1] [INFO] [1797455812.091049226] [resource_manager]: Successful 'configure' of hardware 'ros2_control_tiago_system'
+[gzserver-1] [INFO] [1797455812.091062272] [resource_manager]: 'activate' hardware 'ros2_control_tiago_system' 
+[gzserver-1] [INFO] [1797455812.091067544] [resource_manager]: Successful 'activate' of hardware 'ros2_control_tiago_system'
+[gzserver-1] [INFO] [1797455812.091284478] [gazebo_ros2_control]: Loading controller_manager
+[gzserver-1] [WARN] [1797455812.217076588] [gazebo_ros2_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[gzserver-1] [INFO] [1797455812.217646555] [gazebo_ros2_control]: Loaded gazebo_ros2_control.
+[spawner-17] [INFO] [1797455812.235807117] [spawner_joint_state_broadcaster]: [96mSetting controller param "params_file" to "['/opt/ros/humble/share/tiago_controller_configuration/config/joint_state_broadcaster.yaml']" for [1mjoint_state_broadcaster[0m
+[spawner-22] [INFO] [1797455812.242034129] [spawner_gripper_controller]: [96mSetting controller param "params_file" to "['/tmp/tmprqxt46f_']" for [1mgripper_controller[0m
+[spawner-17] [INFO] [1797455812.251666551] [spawner_joint_state_broadcaster]: [96mSetting controller param "type" to "joint_state_broadcaster/JointStateBroadcaster" for [1mjoint_state_broadcaster[0m
+[spawner-22] [INFO] [1797455812.261101369] [spawner_gripper_controller]: [96mSetting controller param "type" to "joint_trajectory_controller/JointTrajectoryController" for [1mgripper_controller[0m
+[gzserver-1] [INFO] [1797455812.261506629] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gzserver-1] [INFO] [1797455812.352641847] [controller_manager]: Loading controller 'gripper_controller'
+[spawner-17] [INFO] [1797455812.354007354] [spawner_joint_state_broadcaster]: [94mLoaded [1mjoint_state_broadcaster[0m
+[gzserver-1] [WARN] [1797455812.466881845] [gripper_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[gzserver-1] [INFO] [1797455812.470715644] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[gzserver-1] [INFO] [1797455812.471246778] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[spawner-22] [INFO] [1797455812.472061437] [spawner_gripper_controller]: [94mLoaded [1mgripper_controller[0m
+[controller_server-3] [INFO] [1797455812.497842555] [local_costmap.local_costmap]: start
+[controller_server-3] [INFO] [1797455811.948660380] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[sync_slam_toolbox_node-13] [WARN] [1797455811.989153371] [slam_toolbox]: minimum laser range setting (0.0 m) exceeds the capabilities of the used Lidar (0.1 m)
+[sync_slam_toolbox_node-13] Registering sensor: [Custom Described Lidar]
+[lifecycle_manager-10] [INFO] [1797455812.069840013] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-10] [INFO] [1797455812.070013146] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-4] [INFO] [1797455812.070832654] [smoother_server]: Activating
+[smoother_server-4] [INFO] [1797455812.071012720] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1797455812.187421957] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-10] [INFO] [1797455812.187561988] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-5] [INFO] [1797455812.189088830] [planner_server]: Activating
+[planner_server-5] [INFO] [1797455812.189332025] [global_costmap.global_costmap]: Activating
+[planner_server-5] [INFO] [1797455812.189370184] [global_costmap.global_costmap]: Checking transform
+[planner_server-5] [INFO] [1797455812.189562755] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 3160.653000 but the earliest data is at time 3160.705000, when looking up transform from frame [base_link] to frame [map]
+[gzserver-1] [INFO] [1797455812.515094517] [controller_manager]: Configuring controller 'gripper_controller'
+[gzserver-1] [INFO] [1797455812.515260470] [gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1797455812.515336830] [gripper_controller]: Command interfaces are [position] and state interfaces are [position].
+[gzserver-1] [INFO] [1797455812.515402857] [gripper_controller]: Using 'splines' interpolation method.
+[spawner-19] [INFO] [1797455812.521000188] [spawner_head_controller]: [96mSetting controller param "params_file" to "['/opt/ros/humble/share/tiago_controller_configuration/config/head_controller.yaml']" for [1mhead_controller[0m
+[gzserver-1] [INFO] [1797455812.524393178] [gripper_controller]: Controller state will be published at 50.00 Hz.
+[gzserver-1] [INFO] [1797455812.538806932] [gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[spawner-18] [INFO] [1797455812.564588532] [spawner_torso_controller]: [96mSetting controller param "params_file" to "['/opt/ros/humble/share/tiago_controller_configuration/config/torso_controller.yaml']" for [1mtorso_controller[0m
+[spawner-17] [INFO] [1797455812.594376154] [spawner_joint_state_broadcaster]: [92mConfigured and activated [1mjoint_state_broadcaster[0m
+[spawner-19] [INFO] [1797455812.597445625] [spawner_head_controller]: [96mSetting controller param "type" to "joint_trajectory_controller/JointTrajectoryController" for [1mhead_controller[0m
+[spawner-22] [INFO] [1797455812.664565774] [spawner_gripper_controller]: [92mConfigured and activated [1mgripper_controller[0m
+[gzserver-1] [INFO] [1797455812.666486925] [controller_manager]: Loading controller 'head_controller'
+[spawner-21] [INFO] [1797455812.668021204] [spawner_ft_sensor_controller]: [96mSetting controller param "params_file" to "['/opt/ros/humble/share/tiago_controller_configuration/config/ft_sensor_controller.yaml']" for [1mft_sensor_controller[0m
+[planner_server-5] [INFO] [1797455812.689992746] [global_costmap.global_costmap]: start
+[gzserver-1] [WARN] [1797455812.845041910] [head_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[spawner-19] [INFO] [1797455812.855093850] [spawner_head_controller]: [94mLoaded [1mhead_controller[0m
+[spawner-20] [INFO] [1797455812.856624403] [spawner_arm_controller]: [96mSetting controller param "params_file" to "['/opt/ros/humble/share/tiago_controller_configuration/config/arm_controller.yaml']" for [1marm_controller[0m
+[spawner-21] [INFO] [1797455812.866127387] [spawner_ft_sensor_controller]: [96mSetting controller param "type" to "force_torque_sensor_broadcaster/ForceTorqueSensorBroadcaster" for [1mft_sensor_controller[0m
+[spawner-18] [INFO] [1797455812.866404590] [spawner_torso_controller]: [96mSetting controller param "type" to "joint_trajectory_controller/JointTrajectoryController" for [1mtorso_controller[0m
+[gzserver-1] [INFO] [1797455812.866875971] [controller_manager]: Configuring controller 'head_controller'
+[gzserver-1] [INFO] [1797455812.867027494] [head_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1797455812.867044197] [head_controller]: Command interfaces are [position] and state interfaces are [position].
+[gzserver-1] [INFO] [1797455812.867053978] [head_controller]: Using 'splines' interpolation method.
+[gzserver-1] [INFO] [1797455812.871852464] [head_controller]: Controller state will be published at 50.00 Hz.
+[gzserver-1] [INFO] [1797455812.888486075] [head_controller]: Action status changes will be monitored at 20.00 Hz.
+[gzserver-1] [INFO] [1797455812.951551892] [controller_manager]: Loading controller 'ft_sensor_controller'
+[spawner-20] [INFO] [1797455812.953759517] [spawner_arm_controller]: [96mSetting controller param "type" to "joint_trajectory_controller/JointTrajectoryController" for [1marm_controller[0m
+[gzserver-1] [INFO] [1797455813.080660728] [controller_manager]: Loading controller 'torso_controller'
+[spawner-21] [INFO] [1797455813.094084555] [spawner_ft_sensor_controller]: [94mLoaded [1mft_sensor_controller[0m
+[gzserver-1] [WARN] [1797455813.164674215] [torso_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[INFO] [spawner-22]: process has finished cleanly [pid 27673]
+[spawner-18] [INFO] [1797455813.173656436] [spawner_torso_controller]: [94mLoaded [1mtorso_controller[0m
+[INFO] [spawner-17]: process has finished cleanly [pid 27621]
+[gzserver-1] [INFO] [1797455813.196436364] [controller_manager]: Loading controller 'arm_controller'
+[spawner-19] [INFO] [1797455813.199263814] [spawner_head_controller]: [92mConfigured and activated [1mhead_controller[0m
+[gzserver-1] [WARN] [1797455813.322459060] [arm_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[gzserver-1] [INFO] [1797455813.330889329] [controller_manager]: Configuring controller 'ft_sensor_controller'
+[spawner-20] [INFO] [1797455813.332039979] [spawner_arm_controller]: [94mLoaded [1marm_controller[0m
+[gzserver-1] [INFO] [1797455813.342787980] [controller_manager]: Configuring controller 'torso_controller'
+[gzserver-1] [INFO] [1797455813.342910417] [torso_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1797455813.342925595] [torso_controller]: Command interfaces are [position] and state interfaces are [position].
+[gzserver-1] [INFO] [1797455813.342937025] [torso_controller]: Using 'splines' interpolation method.
+[gzserver-1] [INFO] [1797455813.346141699] [torso_controller]: Controller state will be published at 50.00 Hz.
+[gzserver-1] [INFO] [1797455813.351011670] [torso_controller]: Action status changes will be monitored at 20.00 Hz.
+[move_group-15] [33m[WARN] [1797455813.358378271] [moveit.plugins.ros_control_interface]: Failed to read controllers from /controller_manager/list_controllers within 3 seconds[0m
+[move_group-15] [0m[INFO] [1797455813.361825761] [moveit_ros.trajectory_execution_manager]: Trajectory execution is managing controllers[0m
+[move_group-15] [0m[INFO] [1797455813.361872636] [move_group.move_group]: MoveGroup debug mode is ON[0m
+[move_group-15] [96mLoading 'move_group/ApplyPlanningSceneService'...
+[gzserver-1] [INFO] [1797455813.382807597] [controller_manager]: Configuring controller 'arm_controller'
+[gzserver-1] [INFO] [1797455813.383363863] [arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gzserver-1] [INFO] [1797455813.383383056] [arm_controller]: Command interfaces are [position] and state interfaces are [position].
+[gzserver-1] [INFO] [1797455813.383399350] [arm_controller]: Using 'splines' interpolation method.
+[gzserver-1] [INFO] [1797455813.392892493] [arm_controller]: Controller state will be published at 50.00 Hz.
+[move_group-15] [0m[96mLoading 'move_group/ClearOctomapService'...
+[gzserver-1] [INFO] [1797455813.406788303] [arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupCartesianPathService'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupGetPlanningSceneService'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupKinematicsService'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupMoveAction'...
+[spawner-21] [INFO] [1797455813.493542443] [spawner_ft_sensor_controller]: [92mConfigured and activated [1mft_sensor_controller[0m
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupPlanService'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupQueryPlannersService'...
+[move_group-15] [0m[96mLoading 'move_group/MoveGroupStateValidationService'...
+[spawner-18] [INFO] [1797455813.526948392] [spawner_torso_controller]: [92mConfigured and activated [1mtorso_controller[0m
+[move_group-15] [0m[INFO] [1797455813.536403278] [move_group.move_group]: 
+[move_group-15] 
+[move_group-15] ********************************************************
+[move_group-15] * MoveGroup using: 
+[move_group-15] *     - ApplyPlanningSceneService
+[move_group-15] *     - ClearOctomapService
+[move_group-15] *     - CartesianPathService
+[move_group-15] *     - ExecuteTrajectoryAction
+[move_group-15] *     - GetPlanningSceneService
+[move_group-15] *     - KinematicsService
+[move_group-15] *     - MoveAction
+[move_group-15] *     - MotionPlanService
+[move_group-15] *     - QueryPlannersService
+[move_group-15] *     - StateValidationService
+[move_group-15] ********************************************************
+[move_group-15] [0m
+[move_group-15] [0m[INFO] [1797455813.536513641] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context using planning plugin ompl_interface/OMPLPlanner[0m
+[move_group-15] [0m[INFO] [1797455813.536531072] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context initialization complete[0m
+[move_group-15] [0m[92m
+[move_group-15] You can start planning now!
+[move_group-15] 
+[play_motion2_node-23] [0m[INFO] [1797455813.584536871] [move_group_interface]: Ready to take commands for planning group arm_torso.[0m
+[spawner-20] [INFO] [1797455813.587392556] [spawner_arm_controller]: [92mConfigured and activated [1marm_controller[0m
+[play_motion2_node-23] [0m[INFO] [1797455813.592658341] [play_motion2_mgr]: Play Motion 2 initialized[0m
+[planner_server-5] [WARN] [1797455813.690909531] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455813.691011373] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[INFO] [spawner-19]: process has finished cleanly [pid 27650]
+[planner_server-5] [INFO] [1797455813.716146402] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1797455813.721047641] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1797455813.843422596] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-10] [INFO] [1797455813.843522349] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-6] [INFO] [1797455813.844679534] [behavior_server]: Activating
+[behavior_server-6] [INFO] [1797455813.844966429] [behavior_server]: Activating spin
+[behavior_server-6] [INFO] [1797455813.844988950] [behavior_server]: Activating backup
+[behavior_server-6] [INFO] [1797455813.844997635] [behavior_server]: Activating drive_on_heading
+[behavior_server-6] [INFO] [1797455813.845009238] [behavior_server]: Activating wait
+[behavior_server-6] [INFO] [1797455813.845025512] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[rviz2-14] [INFO] [1797455813.863409758] [rviz2]: Trying to create a map of size 100 x 100 using 1 swatches
+[rviz2-14] [ERROR] [1797455813.905812782] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-14] active samplers with a different type refer to the same texture image unit
+[INFO] [spawner-21]: process has finished cleanly [pid 27667]
+[INFO] [spawner-20]: process has finished cleanly [pid 27659]
+[lifecycle_manager-10] [INFO] [1797455813.965230043] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-10] [INFO] [1797455813.965293448] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1797455813.965958295] [bt_navigator]: Activating
+[INFO] [spawner-18]: process has finished cleanly [pid 27637]
+[rviz2-14] [INFO] [1797455814.160921195] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[bt_navigator-7] [INFO] [1797455814.177950137] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1797455814.293339808] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-10] [INFO] [1797455814.293514149] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-8] [INFO] [1797455814.295129560] [waypoint_follower]: Activating
+[waypoint_follower-8] [INFO] [1797455814.295928287] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1797455814.423134993] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-10] [INFO] [1797455814.423286915] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-9] [INFO] [1797455814.425092121] [velocity_smoother]: Activating
+[velocity_smoother-9] [INFO] [1797455814.425824418] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1797455814.559049220] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-10] [INFO] [1797455814.559166404] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-10] [INFO] [1797455814.559188331] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-5] [WARN] [1797455814.690156355] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455814.690352838] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455815.690167092] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455815.690239499] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455815.690296544] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [ERROR] [1797455816.575282782] [global_costmap.global_costmap]: Received map message is malformed. Rejecting.
+[planner_server-5] [WARN] [1797455816.690013037] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455816.690137236] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455816.690210913] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[play_motion2_node-23] [0m[INFO] [1797455816.810338881] [play_motion2_mgr]: Sending request to is_joint_list_ready service[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.810490014] [play_motion2_executor]: Received request to check joint list[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.816860424] [play_motion2_executor]: Decided that all joints are ready[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.817448664] [play_motion2_mgr]: Motion 'home' is ready[0m
+[tuck_arm.py-29] [0m[INFO] [1797455816.833203387] [arm_tucker]: play_motion2 is ready[0m
+[tuck_arm.py-29] [0m[INFO] [1797455816.833684871] [arm_tucker]: Tucking arm... Try 0[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.834332762] [play_motion2_mgr]: Received goal request: motion 'home'[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.834847069] [play_motion2_mgr]: Goal sent to server[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.835005040] [play_motion2_executor]: Received goal request: motion 'home'[0m
+[play_motion2_node-23] [0m[INFO] [1797455816.836993051] [play_motion2_mgr]: Goal accepted by server[0m
+[gzserver-1] [INFO] [1797455816.881963976] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455816.882247788] [arm_controller]: Accepted new action goal
+[gzserver-1] [INFO] [1797455816.913552634] [torso_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455816.913612270] [torso_controller]: Accepted new action goal
+[planner_server-5] [WARN] [1797455817.690049259] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455817.690099955] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455817.691188349] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455818.690008845] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455818.690102011] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455818.690163061] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[tuck_arm.py-29] [0m[INFO] [1797455818.839562873] [arm_tucker]: Goal accepted[0m
+[planner_server-5] [WARN] [1797455819.689951142] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455819.689997833] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455819.690043111] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455820.689994405] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455820.690048386] [global_costmap.global_costmap]: Sensor origin at (0.27, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455820.690082588] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [ERROR] [1797455821.578560141] [global_costmap.global_costmap]: Received map message is malformed. Rejecting.
+[planner_server-5] [WARN] [1797455821.690110791] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455821.690284064] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455821.690366213] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455822.690042191] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455822.690153937] [global_costmap.global_costmap]: Sensor origin at (0.28, -0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455822.690187337] [global_costmap.global_costmap]: Sensor origin at (-0.28, 0.18) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455822.690196466] [global_costmap.global_costmap]: Can't update static costmap layer, no map received
+[planner_server-5] [WARN] [1797455823.690107228] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455823.690220351] [global_costmap.global_costmap]: Sensor origin at (0.24, -0.23) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455823.690287388] [global_costmap.global_costmap]: Sensor origin at (-0.24, 0.22) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455824.691208278] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455824.691262897] [global_costmap.global_costmap]: Sensor origin at (0.13, -0.32) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455824.691297243] [global_costmap.global_costmap]: Sensor origin at (-0.13, 0.29) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455825.065548228] [rviz]: Message Filter dropping message: frame 'odom' at time 3160.653 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-14] [INFO] [1797455825.067835213] [rviz]: Message Filter dropping message: frame 'odom' at time 3160.651 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-5] [WARN] [1797455825.689993010] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455825.690061733] [global_costmap.global_costmap]: Sensor origin at (0.14, -0.44) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [ERROR] [1797455826.579139842] [global_costmap.global_costmap]: Received map message is malformed. Rejecting.
+[planner_server-5] [WARN] [1797455826.690062435] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455826.690160056] [global_costmap.global_costmap]: Sensor origin at (0.24, -0.57) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455827.690068239] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455827.690195220] [global_costmap.global_costmap]: Sensor origin at (0.36, -0.69) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455827.690256110] [global_costmap.global_costmap]: Sensor origin at (0.27, -0.04) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455828.581939344] [torso_controller]: Goal reached, success!
+[gzserver-1] [INFO] [1797455828.582280637] [arm_controller]: Goal reached, success!
+[play_motion2_node-23] [0m[INFO] [1797455828.621988021] [play_motion2_executor]: Motion 'home' completed[0m
+[play_motion2_node-23] [0m[INFO] [1797455828.622596175] [play_motion2_mgr]: Motion 'home' completed[0m
+[planner_server-5] [WARN] [1797455828.690042562] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455828.690155918] [global_costmap.global_costmap]: Sensor origin at (0.46, -0.81) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455828.690346318] [global_costmap.global_costmap]: Sensor origin at (0.37, -0.16) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455829.690091296] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455829.690244960] [global_costmap.global_costmap]: Sensor origin at (0.58, -0.95) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455829.690325411] [global_costmap.global_costmap]: Sensor origin at (0.49, -0.29) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[tuck_arm.py-29] [0m[INFO] [1797455830.629807640] [arm_tucker]: Motion succeeded[0m
+[tuck_arm.py-29] [0m[INFO] [1797455830.630558930] [arm_tucker]: Arm tucked[0m
+[planner_server-5] [WARN] [1797455830.691103571] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455830.691207897] [global_costmap.global_costmap]: Sensor origin at (0.68, -1.06) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455830.691277270] [global_costmap.global_costmap]: Sensor origin at (0.59, -0.41) is out of map bounds (0.00, 0.00) to (4.98, 4.98). The costmap cannot raytrace for it.
+[INFO] [tuck_arm.py-29]: process has finished cleanly [pid 27712]
+[planner_server-5] [INFO] [1797455831.579548351] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1 X 10 at 0.050000 m/pix
+[rviz2-14] [INFO] [1797455831.668255675] [rviz2]: Trying to create a map of size 1 x 10 using 1 swatches
+[planner_server-5] [WARN] [1797455831.690145088] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455831.690290628] [global_costmap.global_costmap]: Sensor origin at (0.79, -1.19) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455831.690397467] [global_costmap.global_costmap]: Sensor origin at (0.70, -0.54) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455831.791001864] [rviz2]: Trying to create a map of size 1 x 10 using 1 swatches
+[planner_server-5] [WARN] [1797455832.690014028] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455832.690092069] [global_costmap.global_costmap]: Sensor origin at (0.90, -1.32) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455832.690146945] [global_costmap.global_costmap]: Sensor origin at (0.82, -0.66) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455833.690093633] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455833.690210201] [global_costmap.global_costmap]: Sensor origin at (1.01, -1.44) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455833.690278472] [global_costmap.global_costmap]: Sensor origin at (0.92, -0.78) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455834.690060093] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455834.690185804] [global_costmap.global_costmap]: Sensor origin at (1.12, -1.56) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455834.690225299] [global_costmap.global_costmap]: Sensor origin at (1.03, -0.91) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455835.689998632] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455835.690044932] [global_costmap.global_costmap]: Sensor origin at (1.23, -1.69) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455835.690074429] [global_costmap.global_costmap]: Sensor origin at (1.15, -1.04) is out of map bounds (0.28, -0.67) to (0.30, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455836.690005298] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [INFO] [1797455836.690056650] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 13 X 24 at 0.050000 m/pix
+[planner_server-5] [WARN] [1797455836.690614738] [global_costmap.global_costmap]: Sensor origin at (1.34, -1.82) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455836.690649588] [global_costmap.global_costmap]: Sensor origin at (1.25, -1.16) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455836.740613799] [rviz2]: Trying to create a map of size 13 x 24 using 1 swatches
+[planner_server-5] [WARN] [1797455837.690023814] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455837.690084457] [global_costmap.global_costmap]: Sensor origin at (1.45, -1.95) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455837.690115851] [global_costmap.global_costmap]: Sensor origin at (1.36, -1.29) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455837.829063112] [rviz2]: Trying to create a map of size 13 x 24 using 1 swatches
+[planner_server-5] [WARN] [1797455838.690136736] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455838.690250823] [global_costmap.global_costmap]: Sensor origin at (1.57, -2.08) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455838.690320953] [global_costmap.global_costmap]: Sensor origin at (1.48, -1.43) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455839.689978506] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455839.690103633] [global_costmap.global_costmap]: Sensor origin at (1.68, -2.20) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455839.690196399] [global_costmap.global_costmap]: Sensor origin at (1.59, -1.55) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455840.690050235] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455840.690112457] [global_costmap.global_costmap]: Sensor origin at (1.78, -2.32) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455840.690164835] [global_costmap.global_costmap]: Sensor origin at (1.70, -1.67) is out of map bounds (0.28, -1.37) to (0.90, -0.19). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455841.687842402] [rviz2]: Trying to create a map of size 26 x 38 using 1 swatches
+[planner_server-5] [WARN] [1797455841.690102990] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [INFO] [1797455841.690146219] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 26 X 38 at 0.050000 m/pix
+[planner_server-5] [WARN] [1797455841.690302243] [global_costmap.global_costmap]: Sensor origin at (1.89, -2.45) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455841.690326785] [global_costmap.global_costmap]: Sensor origin at (1.81, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[rviz2-14] [INFO] [1797455841.726632332] [rviz2]: Trying to create a map of size 26 x 38 using 1 swatches
+[planner_server-5] [WARN] [1797455842.691997275] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455842.692049672] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455842.692079086] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.86) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455843.618733625] [head_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455843.619903358] [head_controller]: Accepted new action goal
+[planner_server-5] [WARN] [1797455843.692298885] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455843.692430336] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455843.692509789] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.86) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455843.906424536] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455843.906556284] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455843.906635983] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.86) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455844.908498746] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455844.908558425] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455844.908596358] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455845.757997372] [head_controller]: Goal reached, success!
+[planner_server-5] [WARN] [1797455845.906349279] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455845.906426493] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455845.906468730] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455846.906305068] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455846.906362038] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455846.906425408] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455847.906322969] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455847.906372496] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455847.906399591] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455848.906476706] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455848.906539791] [global_costmap.global_costmap]: Sensor origin at (1.94, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455848.906578214] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455849.909200950] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455849.909250936] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455849.909299553] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455850.906265567] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455850.906341381] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455850.906390877] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[move_group-15] [0m[INFO] [1797455851.768525783] [moveit_move_group_default_capabilities.clear_octomap_service_capability]: Clearing octomap...[0m
+[move_group-15] [0m[INFO] [1797455851.768611759] [moveit_move_group_default_capabilities.clear_octomap_service_capability]: Octomap cleared.[0m
+[planner_server-5] [WARN] [1797455851.906354876] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455851.906467456] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455851.906549803] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455852.769270739] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455852.769318988] [gripper_controller]: Accepted new action goal
+[planner_server-5] [WARN] [1797455852.907592608] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455852.907703029] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455852.907752745] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455853.906471678] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455853.906598891] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455853.906676708] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455854.906589007] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455854.906642730] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455854.906680642] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455855.086998612] [gripper_controller]: Goal reached, success!
+[move_group-15] [0m[INFO] [1797455855.767681222] [moveit_move_group_default_capabilities.move_action_capability]: Received request[0m
+[move_group-15] [0m[INFO] [1797455855.769648584] [moveit_move_group_default_capabilities.move_action_capability]: executing..[0m
+[move_group-15] [0m[INFO] [1797455855.774344331] [moveit_move_group_default_capabilities.move_action_capability]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.[0m
+[move_group-15] [33m[WARN] [1797455855.774415507] [moveit_move_group_capabilities_base.move_group_capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff[0m
+[move_group-15] [0m[INFO] [1797455855.774591983] [moveit_ros.plan_execution]: Planning attempt 1 of at most 1[0m
+[move_group-15] [0m[INFO] [1797455855.780511113] [moveit.ompl_planning.model_based_planning_context]: Planner configuration 'arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.[0m
+[planner_server-5] [WARN] [1797455855.906826043] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455855.906921737] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455855.906954743] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[move_group-15] [33m[WARN] [1797455855.956853323] [moveit_trajectory_processing.time_optimal_trajectory_generation]: Joint acceleration limits are not defined. Using the default 1 rad/s^2. You can define acceleration limits in the URDF or joint_limits.yaml.[0m
+[move_group-15] [0m[INFO] [1797455856.081924131] [moveit_ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01[0m
+[move_group-15] [0m[INFO] [1797455856.099280034] [moveit_ros.trajectory_execution_manager]: Starting trajectory execution ...[0m
+[move_group-15] [0m[INFO] [1797455856.103720167] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to /arm_controller[0m
+[gzserver-1] [INFO] [1797455856.104866388] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455856.105177709] [arm_controller]: Accepted new action goal
+[move_group-15] [0m[INFO] [1797455856.105647045] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: /arm_controller started execution[0m
+[move_group-15] [0m[INFO] [1797455856.105714245] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted![0m
+[planner_server-5] [WARN] [1797455856.906375477] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455856.906470562] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455856.906549835] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455857.906746195] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455857.906852599] [global_costmap.global_costmap]: Sensor origin at (1.95, -2.51) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455857.906927710] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.85) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455858.906393690] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455858.906521874] [global_costmap.global_costmap]: Sensor origin at (2.12, -2.29) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455858.906606497] [global_costmap.global_costmap]: Sensor origin at (1.75, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455859.640037568] [arm_controller]: Goal reached, success!
+[move_group-15] [0m[INFO] [1797455859.668785982] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller '/arm_controller' successfully finished[0m
+[move_group-15] [0m[INFO] [1797455859.669074268] [moveit_ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...[0m
+[move_group-15] [0m[INFO] [1797455859.670111612] [moveit_move_group_default_capabilities.move_action_capability]: Solution was found and executed.[0m
+[planner_server-5] [WARN] [1797455859.906366636] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455859.906445239] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455859.906488035] [global_costmap.global_costmap]: Sensor origin at (1.69, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[move_group-15] [0m[INFO] [1797455860.261106915] [moveit_move_group_default_capabilities.move_action_capability]: Received request[0m
+[move_group-15] [0m[INFO] [1797455860.263560849] [moveit_move_group_default_capabilities.move_action_capability]: executing..[0m
+[move_group-15] [0m[INFO] [1797455860.286298570] [moveit_move_group_default_capabilities.move_action_capability]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.[0m
+[move_group-15] [33m[WARN] [1797455860.286367207] [moveit_move_group_capabilities_base.move_group_capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff[0m
+[move_group-15] [0m[INFO] [1797455860.286381820] [moveit_ros.plan_execution]: Planning attempt 1 of at most 1[0m
+[move_group-15] [0m[INFO] [1797455860.291873198] [moveit.ompl_planning.model_based_planning_context]: Planner configuration 'arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.[0m
+[move_group-15] [0m[INFO] [1797455860.325199634] [moveit_ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01[0m
+[move_group-15] [0m[INFO] [1797455860.329323965] [moveit_ros.trajectory_execution_manager]: Starting trajectory execution ...[0m
+[move_group-15] [0m[INFO] [1797455860.329921616] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to /arm_controller[0m
+[move_group-15] [0m[INFO] [1797455860.330383710] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: /arm_controller started execution[0m
+[move_group-15] [0m[INFO] [1797455860.330404432] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted![0m
+[gzserver-1] [INFO] [1797455860.330194283] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455860.330240676] [arm_controller]: Accepted new action goal
+[planner_server-5] [WARN] [1797455860.906610311] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455860.906673385] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455860.906712002] [global_costmap.global_costmap]: Sensor origin at (1.69, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455861.906486677] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455861.906555099] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455861.906594631] [global_costmap.global_costmap]: Sensor origin at (1.70, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455862.906455015] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455862.906552994] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455862.906637808] [global_costmap.global_costmap]: Sensor origin at (1.70, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455863.906327206] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455863.906405325] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455863.906484319] [global_costmap.global_costmap]: Sensor origin at (1.69, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455864.475683396] [arm_controller]: Goal reached, success!
+[move_group-15] [0m[INFO] [1797455864.490846373] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller '/arm_controller' successfully finished[0m
+[move_group-15] [0m[INFO] [1797455864.499317827] [moveit_ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...[0m
+[move_group-15] [0m[INFO] [1797455864.509855150] [moveit_move_group_default_capabilities.move_action_capability]: Solution was found and executed.[0m
+[planner_server-5] [WARN] [1797455864.906678086] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455864.906737231] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455864.906773452] [global_costmap.global_costmap]: Sensor origin at (1.69, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455865.257977130] [gripper_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455865.258432395] [gripper_controller]: Accepted new action goal
+[planner_server-5] [WARN] [1797455865.906440741] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455865.906561037] [global_costmap.global_costmap]: Sensor origin at (2.14, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455865.906612016] [global_costmap.global_costmap]: Sensor origin at (1.69, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455866.906504528] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455866.906583409] [global_costmap.global_costmap]: Sensor origin at (2.15, -2.24) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455866.908034430] [global_costmap.global_costmap]: Sensor origin at (1.71, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455867.487488579] [gripper_controller]: Goal reached, success!
+[planner_server-5] [WARN] [1797455867.906310231] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455867.906383321] [global_costmap.global_costmap]: Sensor origin at (2.16, -2.25) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455867.906416591] [global_costmap.global_costmap]: Sensor origin at (1.72, -1.77) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[move_group-15] [0m[INFO] [1797455868.258571378] [moveit_move_group_default_capabilities.move_action_capability]: Received request[0m
+[move_group-15] [0m[INFO] [1797455868.258856294] [moveit_move_group_default_capabilities.move_action_capability]: executing..[0m
+[move_group-15] [0m[INFO] [1797455868.268667949] [moveit_move_group_default_capabilities.move_action_capability]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.[0m
+[move_group-15] [33m[WARN] [1797455868.268761752] [moveit_move_group_capabilities_base.move_group_capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff[0m
+[move_group-15] [0m[INFO] [1797455868.269266261] [moveit_ros.plan_execution]: Planning attempt 1 of at most 1[0m
+[move_group-15] [0m[INFO] [1797455868.269867646] [moveit_ros.fix_start_state_bounds]: Starting state is just outside bounds (joint 'arm_6_joint'). Assuming within bounds.[0m
+[move_group-15] [0m[INFO] [1797455868.271779198] [moveit.ompl_planning.model_based_planning_context]: Planner configuration 'arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.[0m
+[move_group-15] [0m[INFO] [1797455868.369183268] [moveit.ros_planning.planning_pipeline]: Planning adapters have added states at index positions: [ 0 ][0m
+[move_group-15] [0m[INFO] [1797455868.375518524] [moveit_ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01[0m
+[move_group-15] [0m[INFO] [1797455868.388807509] [moveit_ros.trajectory_execution_manager]: Starting trajectory execution ...[0m
+[move_group-15] [0m[INFO] [1797455868.390437776] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to /arm_controller[0m
+[gzserver-1] [INFO] [1797455868.390870564] [arm_controller]: Received new action goal
+[gzserver-1] [INFO] [1797455868.390948006] [arm_controller]: Accepted new action goal
+[move_group-15] [0m[INFO] [1797455868.391199032] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: /arm_controller started execution[0m
+[move_group-15] [0m[INFO] [1797455868.391221978] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted![0m
+[planner_server-5] [WARN] [1797455868.906375111] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455868.906474853] [global_costmap.global_costmap]: Sensor origin at (2.18, -2.25) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455868.906527020] [global_costmap.global_costmap]: Sensor origin at (1.73, -1.78) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455869.906332897] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455869.906394876] [global_costmap.global_costmap]: Sensor origin at (2.19, -2.26) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455869.906441282] [global_costmap.global_costmap]: Sensor origin at (1.75, -1.78) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455870.906424504] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455870.906543327] [global_costmap.global_costmap]: Sensor origin at (2.20, -2.26) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455870.906596212] [global_costmap.global_costmap]: Sensor origin at (1.76, -1.78) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455871.906380059] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455871.906662562] [global_costmap.global_costmap]: Sensor origin at (2.22, -2.26) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455871.906818665] [global_costmap.global_costmap]: Sensor origin at (1.78, -1.78) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[gzserver-1] [INFO] [1797455872.555527788] [arm_controller]: Goal reached, success!
+[move_group-15] [0m[INFO] [1797455872.587565267] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller '/arm_controller' successfully finished[0m
+[move_group-15] [0m[INFO] [1797455872.604634452] [moveit_ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...[0m
+[move_group-15] [0m[INFO] [1797455872.609124840] [moveit_move_group_default_capabilities.move_action_capability]: Solution was found and executed.[0m
+[planner_server-5] [WARN] [1797455872.906334222] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455872.906449857] [global_costmap.global_costmap]: Sensor origin at (2.23, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455872.906531553] [global_costmap.global_costmap]: Sensor origin at (1.79, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455873.906354200] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455873.906404788] [global_costmap.global_costmap]: Sensor origin at (2.25, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455873.906435076] [global_costmap.global_costmap]: Sensor origin at (1.80, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455874.906325707] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455874.906387225] [global_costmap.global_costmap]: Sensor origin at (2.27, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455874.906422168] [global_costmap.global_costmap]: Sensor origin at (1.82, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455875.114547896] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455875.114692474] [global_costmap.global_costmap]: Sensor origin at (2.28, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455875.114820576] [global_costmap.global_costmap]: Sensor origin at (1.82, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455876.115921599] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455876.115985978] [global_costmap.global_costmap]: Sensor origin at (2.28, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455876.116038535] [global_costmap.global_costmap]: Sensor origin at (1.83, -1.79) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455877.114676578] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455877.114823311] [global_costmap.global_costmap]: Sensor origin at (2.29, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455877.114902872] [global_costmap.global_costmap]: Sensor origin at (1.84, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455878.114475506] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455878.114571567] [global_costmap.global_costmap]: Sensor origin at (2.31, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455878.114631075] [global_costmap.global_costmap]: Sensor origin at (1.85, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455879.115096576] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455879.115173377] [global_costmap.global_costmap]: Sensor origin at (2.32, -2.27) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455879.115230829] [global_costmap.global_costmap]: Sensor origin at (1.86, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455880.114551819] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455880.114792678] [global_costmap.global_costmap]: Sensor origin at (2.34, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455880.114855087] [global_costmap.global_costmap]: Sensor origin at (1.88, -1.80) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455881.114455862] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455881.114522831] [global_costmap.global_costmap]: Sensor origin at (2.36, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455881.114558723] [global_costmap.global_costmap]: Sensor origin at (1.89, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455882.114528472] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455882.114602200] [global_costmap.global_costmap]: Sensor origin at (2.37, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455882.114644260] [global_costmap.global_costmap]: Sensor origin at (1.91, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455883.114466967] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455883.114551770] [global_costmap.global_costmap]: Sensor origin at (2.39, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455883.114598828] [global_costmap.global_costmap]: Sensor origin at (1.92, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455884.115754497] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455884.115852746] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455884.115919288] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455885.114516055] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455885.114612956] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455885.114699372] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455886.114886996] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455886.114986555] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455886.115027069] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455887.114438140] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455887.114536073] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455887.114601966] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455888.114578966] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455888.116297391] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455888.116344752] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455889.115327505] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455889.115413941] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455889.115468474] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455890.114506921] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455890.114646911] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455890.114743517] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455891.114566311] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455891.114700240] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455891.114780907] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455892.115302258] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[planner_server-5] [WARN] [1797455892.115354402] [global_costmap.global_costmap]: Sensor origin at (2.40, -2.28) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1797455892.115389643] [global_costmap.global_costmap]: Sensor origin at (1.93, -1.81) is out of map bounds (0.28, -2.07) to (1.55, -0.19). The costmap cannot raytrace for it.

@@ -1,0 +1,17 @@
+[INFO] [1797455851.223053536] [t03_moveit_grasp_node]: MoveGroup action candidates: /move_action, /move_group, /move_group/move_group
+[INFO] [1797455851.255398909] [t03_moveit_grasp_node]: T03 visual grasp node ready (MoveIt 2 action).
+[INFO] [1797455851.255721252] [t03_moveit_grasp_node]: MoveGroup action: /move_action
+[INFO] [1797455851.255947210] [t03_moveit_grasp_node]: Planning group=arm ee_link=arm_tool_link frame=base_link
+[INFO] [1797455851.692005623] [t03_moveit_grasp_node]: visual grasp triggered at distance 0.32
+[INFO] [1797455851.766479770] [t03_moveit_grasp_node]: TF head_front_camera_color_optical_frame -> base_link: cam=(0.23,0.02,1.13) point=(0.52,0.08,0.94) ray=(0.29,0.06,-0.19) depth_valid=True info_valid=True
+[INFO] [1797455851.766905461] [t03_moveit_grasp_node]: using REAL depth 3D point (full TF x/y/z trusted, z offset -0.06 -> z=0.88)
+[INFO] [1797455851.767146152] [t03_moveit_grasp_node]: object in base_link: (0.52, 0.08, 0.88)
+[INFO] [1797455851.770214706] [t03_moveit_grasp_node]: cleared octomap before arm planning
+[INFO] [1797455851.770527193] [t03_moveit_grasp_node]: visual grasp action requested: open -> pre-grasp -> grasp -> close -> lift
+[WARN] [1797455852.257854399] [t03_moveit_grasp_node]: Waiting for gripper action server ... [/move_action=True, /move_group=False, /move_group/move_group=False]
+[INFO] [1797455855.256007568] [t03_moveit_grasp_node]: gripper opened, error_code=0
+[INFO] [1797455859.757231857] [t03_moveit_grasp_node]: arm moved above object at (0.52, 0.08, 1.03), error_code=0
+[INFO] [1797455864.756259698] [t03_moveit_grasp_node]: arm moved to object at (0.52, 0.08, 0.88), error_code=0
+[INFO] [1797455867.755683881] [t03_moveit_grasp_node]: gripper closed, error_code=0
+[INFO] [1797455872.756401510] [t03_moveit_grasp_node]: arm lifted object at (0.52, 0.08, 1.13), error_code=0
+[INFO] [1797455872.757112447] [t03_moveit_grasp_node]: VISIBLE GRASP COMPLETE: object=(0.52, 0.08, 0.88) codes 0/0/0/0/0

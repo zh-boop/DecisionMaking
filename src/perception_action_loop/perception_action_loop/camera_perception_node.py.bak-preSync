@@ -1,0 +1,310 @@
+"""Camera-based perception node for T03 of the final project.
+
+This node uses the TIAGo head camera (a real robot sensor) and OpenCV colour
+segmentation to detect objects on a table. It subscribes to the RGB image and
+the aligned depth image of /head_front_camera, finds the largest red blob
+(coke can) or light blob (bowl), reads the real distance from the depth image,
+and publishes the object position in EXACTLY the same format as the laser
+perception node, so pointing_node and grasp_node need no changes:
+
+    /perception/target  (geometry_msgs/PointStamped)
+    /perception/status  (std_msgs/String)
+
+No cv_bridge is required: Image messages are decoded with numpy directly.
+OpenCV (opencv-python-headless) and numpy must be installed in the WSL Python.
+"""
+
+import math
+import time
+
+import numpy as np
+import cv2
+
+import rclpy
+from rclpy.node import Node
+
+from geometry_msgs.msg import PointStamped
+from sensor_msgs.msg import Image, CameraInfo
+from std_msgs.msg import String
+
+
+def decode_rgb(msg):
+    """Decode a sensor_msgs/Image (8-bit colour) into a BGR numpy array."""
+    height, width = msg.height, msg.width
+    step = msg.step if msg.step else width * 3
+    enc = msg.encoding.lower()
+    raw = np.frombuffer(msg.data, dtype=np.uint8).reshape(height, step)
+    if enc.startswith('bgra') or enc.startswith('rgba'):
+        channels = 4
+        arr = raw[:, :width * channels].reshape(height, width, channels)
+        if enc.startswith('rgba'):
+            return cv2.cvtColor(arr, cv2.COLOR_RGBA2BGR)
+        return cv2.cvtColor(arr, cv2.COLOR_BGRA2BGR)
+    channels = 3
+    arr = raw[:, :width * channels].reshape(height, width, channels)
+    if enc.startswith('rgb'):
+        return cv2.cvtColor(arr, cv2.COLOR_RGB2BGR)
+    return arr
+
+
+def decode_depth(msg):
+    """Decode a depth Image into a float32 metre map (NaN where invalid)."""
+    height, width = msg.height, msg.width
+    step = msg.step if msg.step else width * 2
+    enc = msg.encoding.lower()
+    if enc.startswith('32fc'):
+        raw = np.frombuffer(msg.data, dtype=np.float32).reshape(
+            height, step // 4)[:, :width]
+        depth = raw.copy()
+    elif enc.startswith('16uc'):
+        raw = np.frombuffer(msg.data, dtype=np.uint16).reshape(
+            height, step // 2)[:, :width]
+        depth = raw.astype(np.float32) / 1000.0
+    else:
+        return None
+    depth[~np.isfinite(depth)] = 0.0
+    depth[depth <= 0.0] = 0.0
+    return depth
+
+
+class CameraPerceptionNode(Node):
+    """Detect table-top objects from head-camera images using colour."""
+
+    def __init__(self):
+        super().__init__('t03_camera_perception_node')
+
+        self.declare_parameter('image_topic', '/head_front_camera/rgb/image_raw')
+        self.declare_parameter('depth_topic',
+                               '/head_front_camera/depth/image_raw')
+        self.declare_parameter('camera_info_topic',
+                               '/head_front_camera/camera_info')
+        self.declare_parameter('target_topic', '/perception/target')
+        self.declare_parameter('target3d_topic', '/perception/target3d')
+        self.declare_parameter('frame_id', 'base_link')
+        # Gazebo stamps head-camera images with base_link, but the backprojected
+        # pixel coordinates are really in the camera optical frame. Publish the
+        # 3D point with the real optical frame so TF2 can transform it properly.
+        self.declare_parameter('frame3d_id',
+                               'head_front_camera_color_optical_frame')
+        self.declare_parameter('min_area', 120)
+        self.declare_parameter('process_period', 0.25)
+        self.declare_parameter('assumed_object_height', 0.12)
+        self.declare_parameter('focal_fallback', 525.0)
+
+        self.image_topic = self.get_parameter('image_topic').value
+        self.depth_topic = self.get_parameter('depth_topic').value
+        self.info_topic = self.get_parameter('camera_info_topic').value
+        self.target_topic = self.get_parameter('target_topic').value
+        self.target3d_topic = self.get_parameter('target3d_topic').value
+        self.frame_id = self.get_parameter('frame_id').value
+        self.frame3d_id = self.get_parameter('frame3d_id').value
+        self.min_area = int(self.get_parameter('min_area').value)
+        self.process_period = float(self.get_parameter('process_period').value)
+        self.assumed_height = float(
+            self.get_parameter('assumed_object_height').value)
+        self.focal_fallback = float(
+            self.get_parameter('focal_fallback').value)
+
+        self.latest_depth = None
+        self.focal = None
+        self.focal_y = None
+        self.center_x = None
+        self.center_y = None
+        self.last_process = 0.0
+        self.last_3d_log = 0.0
+
+        self.target_pub = self.create_publisher(
+            PointStamped, self.target_topic, 10)
+        self.target3d_pub = self.create_publisher(
+            PointStamped, self.target3d_topic, 10)
+        self.status_pub = self.create_publisher(String, '/perception/status', 10)
+
+        self.image_sub = self.create_subscription(
+            Image, self.image_topic, self.image_callback, 10)
+        self.depth_sub = self.create_subscription(
+            Image, self.depth_topic, self.depth_callback, 10)
+        self.info_sub = self.create_subscription(
+            CameraInfo, self.info_topic, self.info_callback, 10)
+
+        self.get_logger().info(
+            'T03 camera perception ready on %s' % self.image_topic)
+        self.get_logger().info(
+            'Colour detection: red -> coke_can, light -> bowl')
+
+    def info_callback(self, msg):
+        if len(msg.k) >= 9:
+            self.focal = float(msg.k[0]) if msg.k[0] > 0 else None
+            self.focal_y = float(msg.k[4]) if msg.k[4] > 0 else None
+            self.center_x = float(msg.k[2])
+            self.center_y = float(msg.k[5])
+        elif len(msg.k) >= 5 and self.focal is None and msg.k[0] > 0:
+            self.focal = float(msg.k[0])
+        if self.focal is not None:
+            self.get_logger().info('Camera fx=%.1f fy=%s cx=%s cy=%s'
+                                   % (self.focal, self.focal_y,
+                                      self.center_x, self.center_y))
+
+    def depth_callback(self, msg):
+        self.latest_depth = decode_depth(msg)
+
+    def image_callback(self, msg):
+        now = time.time()
+        if now - self.last_process < self.process_period:
+            return
+        self.last_process = now
+
+        try:
+            bgr = decode_rgb(msg)
+        except Exception as exc:
+            self.get_logger().warn('Cannot decode image: %s' % exc)
+            return
+
+        height, width = bgr.shape[:2]
+        if self.focal is None:
+            self.focal = float(width) * 0.8
+
+        hsv = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)
+
+        # Red objects: the coke can. Two hue ranges wrap around 0/180.
+        red_low = cv2.inRange(hsv, (0, 110, 80), (12, 255, 255))
+        red_high = cv2.inRange(hsv, (168, 110, 80), (180, 255, 255))
+        red_mask = cv2.bitwise_or(red_low, red_high)
+
+        # Light, low-saturation objects: the bowl. Restrict to the central
+        # area so the white robot body near the image edges is ignored.
+        light_mask = cv2.inRange(hsv, (0, 0, 170), (180, 70, 255))
+        roi = np.zeros_like(light_mask)
+        x0, x1 = int(width * 0.20), int(width * 0.80)
+        y0, y1 = int(height * 0.25), int(height * 0.90)
+        roi[y0:y1, x0:x1] = 255
+        light_mask = cv2.bitwise_and(light_mask, roi)
+
+        red_blob = self.largest_blob(red_mask)
+        light_blob = self.largest_blob(light_mask)
+
+        blob = None
+        label = None
+        if red_blob and light_blob:
+            if red_blob[0] >= light_blob[0]:
+                blob, label = red_blob, 'coke_can (red)'
+            else:
+                blob, label = light_blob, 'bowl (light)'
+        elif red_blob:
+            blob, label = red_blob, 'coke_can (red)'
+        elif light_blob:
+            blob, label = light_blob, 'bowl (light)'
+
+        if blob is None:
+            self.status_pub.publish(String(data='no_object'))
+            return
+
+        area, cx, cy, box_h = blob
+        distance = self.read_depth(cx, cy, width, height, box_h)
+        lateral = (float(cx) - width / 2.0) * distance / self.focal
+
+        out = PointStamped()
+        out.header = msg.header
+        out.header.frame_id = self.frame_id
+        out.point.x = distance
+        out.point.y = lateral
+        out.point.z = 0.0
+        self.target_pub.publish(out)
+
+        # Always publish a 3D point. Prefer the measured depth and calibrated
+        # intrinsics, but fall back to the estimated distance / default focal
+        # length so the grasp node is never left without a target.
+        raw_depth = self.raw_depth_value(cx, cy, width, height)
+        focal = self.focal if self.focal else self.focal_fallback
+        fy = self.focal_y if self.focal_y else focal
+        px = self.center_x if self.center_x is not None else width / 2.0
+        py = self.center_y if self.center_y is not None else height / 2.0
+        depth3d = raw_depth if raw_depth is not None else distance
+        point3d = PointStamped()
+        point3d.header = msg.header
+        # The pixel backprojection is in the camera OPTICAL frame (x right,
+        # y down, z forward), not in base_link even though Gazebo stamps the
+        # image header as base_link. Label it with the real optical frame so
+        # TF2 can do a genuine camera -> base transformation downstream.
+        point3d.header.frame_id = self.frame3d_id
+        point3d.point.x = (float(cx) - px) * depth3d / focal
+        point3d.point.y = (float(cy) - py) * depth3d / fy
+        point3d.point.z = depth3d
+        self.target3d_pub.publish(point3d)
+
+        if time.monotonic() - self.last_3d_log > 5.0:
+            self.last_3d_log = time.monotonic()
+            self.get_logger().info(
+                '3D target in %s: (%.2f, %.2f, %.2f)'
+                % (point3d.header.frame_id, point3d.point.x,
+                   point3d.point.y, point3d.point.z))
+
+        status = ('object detected: %s x=%.2f y=%.2f distance=%.2f'
+                  % (label, distance, lateral, distance))
+        self.status_pub.publish(String(data=status))
+        self.get_logger().info(status)
+
+    def largest_blob(self, mask):
+        count, labels, stats, centroids = cv2.connectedComponentsWithStats(
+            mask, 8)
+        best = None
+        for index in range(1, count):
+            area = int(stats[index, cv2.CC_STAT_AREA])
+            if area < self.min_area:
+                continue
+            box_h = int(stats[index, cv2.CC_STAT_HEIGHT])
+            cx, cy = centroids[index]
+            if best is None or area > best[0]:
+                best = (area, float(cx), float(cy), box_h)
+        return best
+
+    def raw_depth_value(self, cx, cy, width, height):
+        """Return a valid measured depth at the blob centre, or None."""
+        if self.latest_depth is None:
+            return None
+        x = int(round(cx))
+        y = int(round(cy))
+        x0 = max(0, x - 3)
+        x1 = min(width, x + 4)
+        y0 = max(0, y - 3)
+        y1 = min(height, y + 4)
+        patch = self.latest_depth[y0:y1, x0:x1]
+        patch = patch[patch > 0.0]
+        if not patch.size:
+            return None
+        value = float(np.median(patch))
+        return value if 0.1 < value < 8.0 else None
+
+    def read_depth(self, cx, cy, width, height, box_h):
+        """Read the object distance from depth, with a size-based fallback."""
+        if self.latest_depth is not None:
+            x = int(round(cx))
+            y = int(round(cy))
+            x0 = max(0, x - 3)
+            x1 = min(width, x + 4)
+            y0 = max(0, y - 3)
+            y1 = min(height, y + 4)
+            patch = self.latest_depth[y0:y1, x0:x1]
+            patch = patch[patch > 0.0]
+            if patch.size:
+                value = float(np.median(patch))
+                if 0.1 < value < 8.0:
+                    return value
+        # Fallback: bigger blob -> closer object.
+        value = self.focal * self.assumed_height / max(box_h, 1)
+        return min(8.0, max(0.3, value))
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = CameraPerceptionNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()

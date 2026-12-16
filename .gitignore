@@ -7,3 +7,7 @@ logs/
 # One-click launch helper and its generated logs (not part of the submission)
 run_patrol.sh
 ssy236_run_logs/
+
+# Python bytecode caches
+__pycache__/
+*.pyc
