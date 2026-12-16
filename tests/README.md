@@ -10,8 +10,10 @@ project, built on top of the Assignment 04 TIAGo / Gazebo workspace:
   (the laser version is also kept), with pointing manipulation and a real
   `FollowJointTrajectory` grasp action.
 
-> **Video:** https://www.youtube.com/watch?v=YOUR_VIDEO_ID
-> (paste the YouTube link above after uploading the demonstration video)
+> **Videos:**
+> - T01 — https://youtu.be/vD5nOOQsYLk
+> - T02 — https://youtu.be/GxT_Z_UT1-Q
+> - T03 — https://youtu.be/C1kRyp5ftcg
 
 ---
 
@@ -150,27 +152,69 @@ facts injected by earlier runs persist; clear it with
 before verifying, otherwise the leftover facts enlarge the observation set and
 change the accuracy.
 
+**Do not use the A4 perception data to demonstrate T02.** The exploration tree
+in §7.4a is the information *source* for T01.3, but it writes only three
+observations into the KB in this world (`bowl → cafe_table`,
+`coke_can → table`, plus any leftover `spoon → table_x`) — one sample per
+object type. With leave-one-out, holding out the only sample of a type leaves
+no training data for that type, so every prediction is `<unknown>` and the
+accuracy is `0.000 (0/3)`. This is a sample-size limit, not a failure of the
+learning node. T02 must be demonstrated with the 10 controlled observations
+(2–4 per type, plus one noisy sample) that the verification script injects:
+
+```bash
+bash ~/ssy236_ws/tests/t_all_test.sh T02_learning T02_evaluation T02_bonus
+```
+
+or run the full check (all six ids) with:
+
+```bash
+bash ~/ssy236_ws/tests/t_all_test.sh
+```
+
+Both clear/seed the KB themselves, so run them **after** the T01.3 perception
+demo, not on top of it.
+
 ### 4.4 Connection to T01 (optional +2)
 `learning_node`'s `/learned_decision` is subscribed by the T01 inference node.
 It asserts `learned_location(Type, Location)` into Prolog at runtime and
 publishes `suggested_location(Type, Location)` on `/inferred_knowledge`.
 
-Run (assume the KB from T01 is already up):
+**Prerequisites (all three are required, or the topics below stay silent):**
+1. The **KB must be running first** — `learning_node` blocks waiting for
+   `/kb/get_fluent_assertions`, so without it nothing publishes.
+2. The **KB must contain `on` observations** (§7.2) — with an empty KB there is
+   nothing to learn from and no topic is published. Inject at least a few
+   `on` fluents, or run `t_all_test.sh` to seed them.
+3. To see `suggested_location` on `/inferred_knowledge`, the **T01 inference
+   node must also run** — it is the node that subscribes `/learned_decision`
+   and produces that output.
+
+Run in this order (source `~/ssy236_ws/install/setup.bash` in every terminal):
 
 ```bash
-# Terminal — learning node
-source ~/ssy236_ws/install/setup.bash
+# Terminal 1 — knowledge base (start FIRST, keep it running)
+ros2 launch kb_interface kb_interface.launch.py
+
+# Terminal 2 — learning node (start after the KB is ready)
 ros2 run learning_node learning_node
 
-# Terminal — learned decisions
+# Terminal 3 — T01 inference node (only needed for suggested_location)
+ros2 run prolog_reasoner inference_node
+
+# Terminal 4 — learned decisions
 ros2 topic echo /learned_decision
 
-# Terminal — evaluation (confusion matrix + accuracy)
+# Terminal 5 — evaluation (confusion matrix + accuracy)
 ros2 topic echo /learning_evaluation
 
-# Terminal — T01 connection result (suggested_location) + T01 inferences
+# Terminal 6 — T01 connection result (suggested_location) + T01 inferences
 ros2 topic echo /inferred_knowledge
 ```
+
+**PASS:** Terminal 4 prints `learned_location(...)`; Terminal 5 prints the
+confusion matrix with an `Accuracy = ...` line; Terminal 6 prints
+`suggested_location(...)`.
 
 ---
 
@@ -539,9 +583,14 @@ reports READY.
 This manual-drive step is the A4 exploration behaviour.
 
 **PASS:** the KB receives perception-written `on` fluents (visible in
-`~/ssy236_run_logs/kb.log` as `KB updated`), and G prints `likely_found(bowl,
-big_table)` / `likely_found(coke_can, cafe_table)` — derived from sensor data
-with no manual injection.
+`~/ssy236_run_logs/kb.log` as `KB updated`), and G prints `likely_found(...)`
+matching those fluents — e.g. `likely_found(bowl, cafe_table)` and
+`likely_found(coke_can, table)` in the submitted `custom_world`, where the bowl
+rests on the cafe table and the can on the plain table. The exact location
+names come from the real scene layout computed by `SymbolLibrary::on`, not from
+the static `prolog.pl` examples (which use `big_table`) — so a value that
+*differs* from the static file is positive evidence that the knowledge was
+derived at runtime from sensor data, with no manual injection.
 
 **Important:** (1) clear the KB first — otherwise `CheckExplorationDone`
 thinks the scene was already explored, skips straight to patrol and writes
@@ -625,11 +674,15 @@ simulation limitation in section 5.7).
 
 ## 8. Video
 
-A short demonstration video illustrates the system in action. The link is at
-the top of this README (replace the placeholder with the real YouTube URL).
-It shows: the inference node producing `likely_found(...)` including the
-`spoon → table_x` runtime-injection proof; the learning node's confusion
-matrix and `/learned_decision`; the `/inferred_knowledge` connection producing
-`suggested_location(...)`; and the T03 camera perception → pointing → real
-arm/gripper grasp pipeline, including the visible gripper closure and the
-`/grasp/action_status` PASS.
+Three short demonstration videos cover the three tasks (links at the top of
+this README):
+
+- **T01** (https://youtu.be/vD5nOOQsYLk): the Prolog inference node producing
+  `likely_found(...)`, including the `spoon → table_x` runtime-injection
+  non-hard-coding proof (and the perception-driven variant from §7.4a).
+- **T02** (https://youtu.be/GxT_Z_UT1-Q): the learning node's `/learned_decision`
+  and leave-one-out confusion matrix, plus the `/inferred_knowledge`
+  `suggested_location(...)` connection to T01.
+- **T03** (https://youtu.be/C1kRyp5ftcg): the head-camera perception → pointing
+  → grasp pipeline, including gripper closure and the `/grasp/action_status`
+  check.
